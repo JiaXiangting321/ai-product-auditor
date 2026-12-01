@@ -1,0 +1,454 @@
+{
+  "project": "auditor",
+  "title": "AI product auditor",
+  "subtitle": "Validated multimodal facts, hybrid rules and controlled releases",
+  "width_mm": 183,
+  "height_mm": 164,
+  "sections": [
+    {
+      "label": "a",
+      "title": "规则冻结与版本绑定",
+      "y": 144,
+      "right": "VERSIONED BUILD"
+    },
+    {
+      "label": "b",
+      "title": "材料审核与证据输出",
+      "y": 117,
+      "right": "HTTP / CLI → SHARED AUDITOR"
+    },
+    {
+      "label": "c",
+      "title": "反馈评估与受控发布",
+      "y": 43,
+      "right": "CONTROLLED ITERATION"
+    }
+  ],
+  "nodes": [
+    {
+      "id": "rules",
+      "x": 5,
+      "y": 125,
+      "w": 45,
+      "h": 14,
+      "title": "规则与运行配置",
+      "en": "Rules + prompts + dependencies",
+      "detail": "",
+      "tone": "blue"
+    },
+    {
+      "id": "build",
+      "x": 65,
+      "y": 125,
+      "w": 49,
+      "h": 14,
+      "title": "冻结构建",
+      "en": "Build + manifest + hashes",
+      "detail": "",
+      "tone": "blue"
+    },
+    {
+      "id": "artifact",
+      "x": 130,
+      "y": 125,
+      "w": 48,
+      "h": 14,
+      "title": "版本化规则产物",
+      "en": "Frozen rule artifact",
+      "detail": "",
+      "tone": "blue"
+    },
+    {
+      "id": "materials",
+      "x": 5,
+      "y": 97,
+      "w": 33,
+      "h": 15,
+      "title": "任务与原图",
+      "en": "Tasks & materials",
+      "detail": "包装 · 附签 · 证书",
+      "tone": "blue"
+    },
+    {
+      "id": "validate",
+      "x": 46,
+      "y": 97,
+      "w": 34,
+      "h": 15,
+      "title": "输入与版本校验",
+      "en": "Contract validation",
+      "detail": "材料 / 页码 / 路径",
+      "tone": "blue"
+    },
+    {
+      "id": "vision",
+      "x": 88,
+      "y": 97,
+      "w": 40,
+      "h": 15,
+      "title": "多模态材料理解",
+      "en": "Visual understanding",
+      "detail": "结构化事实 / 通用判断",
+      "tone": "teal"
+    },
+    {
+      "id": "facts",
+      "x": 136,
+      "y": 97,
+      "w": 42,
+      "h": 15,
+      "title": "响应结构校验",
+      "en": "Response validation",
+      "detail": "JSON / 字段与结构",
+      "tone": "teal"
+    },
+    {
+      "id": "result",
+      "x": 5,
+      "y": 55,
+      "w": 72,
+      "h": 20,
+      "title": "结果与证据校验",
+      "en": "Label / applicability / execution status",
+      "detail": "理由 · 材料 ID · 页码 · 区域 · trace",
+      "tone": "blue"
+    },
+    {
+      "id": "program",
+      "x": 91,
+      "y": 58,
+      "w": 39,
+      "h": 16,
+      "title": "程序规则分支",
+      "en": "Program-supported rules",
+      "detail": "19 条进阶规则",
+      "tone": "teal"
+    },
+    {
+      "id": "generic",
+      "x": 139,
+      "y": 58,
+      "w": 39,
+      "h": 16,
+      "title": "模型结果分支",
+      "en": "Model-result branch",
+      "detail": "41 条进阶规则",
+      "tone": "blue"
+    },
+    {
+      "id": "feedback",
+      "x": 5,
+      "y": 23,
+      "w": 29,
+      "h": 14,
+      "title": "绑定来源的反馈",
+      "en": "Baseline + evidence",
+      "detail": "",
+      "tone": "blue"
+    },
+    {
+      "id": "triage",
+      "x": 41,
+      "y": 23,
+      "w": 33,
+      "h": 14,
+      "title": "反馈决策",
+      "en": "Accept / reject / defer",
+      "detail": "",
+      "tone": "blue"
+    },
+    {
+      "id": "eval",
+      "x": 81,
+      "y": 23,
+      "w": 32,
+      "h": 14,
+      "title": "候选独立评估",
+      "en": "Repair + protection sets",
+      "detail": "",
+      "tone": "blue"
+    },
+    {
+      "id": "gate",
+      "x": 120,
+      "y": 23,
+      "w": 23,
+      "h": 14,
+      "title": "发布门槛",
+      "en": "Release gate",
+      "detail": "",
+      "tone": "blue"
+    },
+    {
+      "id": "release",
+      "x": 150,
+      "y": 23,
+      "w": 28,
+      "h": 14,
+      "title": "激活与回滚",
+      "en": "Activate / rollback",
+      "detail": "",
+      "tone": "blue"
+    }
+  ],
+  "edges": [
+    {
+      "points": [
+        [
+          50.8,
+          132
+        ],
+        [
+          64.2,
+          132
+        ]
+      ],
+      "kind": "execution",
+      "label": null,
+      "label_xy": null
+    },
+    {
+      "points": [
+        [
+          114.8,
+          132
+        ],
+        [
+          129.2,
+          132
+        ]
+      ],
+      "kind": "execution",
+      "label": null,
+      "label_xy": null
+    },
+    {
+      "points": [
+        [
+          154,
+          124.2
+        ],
+        [
+          154,
+          120
+        ],
+        [
+          63,
+          120
+        ],
+        [
+          63,
+          112.8
+        ]
+      ],
+      "kind": "knowledge",
+      "label": null,
+      "label_xy": null
+    },
+    {
+      "points": [
+        [
+          38.8,
+          104.5
+        ],
+        [
+          45.2,
+          104.5
+        ]
+      ],
+      "kind": "execution",
+      "label": null,
+      "label_xy": null
+    },
+    {
+      "points": [
+        [
+          80.8,
+          104.5
+        ],
+        [
+          87.2,
+          104.5
+        ]
+      ],
+      "kind": "execution",
+      "label": null,
+      "label_xy": null
+    },
+    {
+      "points": [
+        [
+          128.8,
+          104.5
+        ],
+        [
+          135.2,
+          104.5
+        ]
+      ],
+      "kind": "execution",
+      "label": null,
+      "label_xy": null
+    },
+    {
+      "points": [
+        [
+          157,
+          96.2
+        ],
+        [
+          157,
+          84
+        ],
+        [
+          110.5,
+          84
+        ],
+        [
+          110.5,
+          74.8
+        ]
+      ],
+      "kind": "execution",
+      "label": null,
+      "label_xy": null
+    },
+    {
+      "points": [
+        [
+          157,
+          84
+        ],
+        [
+          158.5,
+          84
+        ],
+        [
+          158.5,
+          74.8
+        ]
+      ],
+      "kind": "execution",
+      "label": null,
+      "label_xy": null
+    },
+    {
+      "points": [
+        [
+          110.5,
+          57.2
+        ],
+        [
+          110.5,
+          50
+        ],
+        [
+          41,
+          50
+        ],
+        [
+          41,
+          54.2
+        ]
+      ],
+      "kind": "execution",
+      "label": null,
+      "label_xy": null
+    },
+    {
+      "points": [
+        [
+          158.5,
+          57.2
+        ],
+        [
+          158.5,
+          50
+        ],
+        [
+          110.5,
+          50
+        ]
+      ],
+      "kind": "merge",
+      "label": null,
+      "label_xy": null
+    },
+    {
+      "points": [
+        [
+          34.8,
+          30
+        ],
+        [
+          40.2,
+          30
+        ]
+      ],
+      "kind": "execution",
+      "label": null,
+      "label_xy": null
+    },
+    {
+      "points": [
+        [
+          74.8,
+          30
+        ],
+        [
+          80.2,
+          30
+        ]
+      ],
+      "kind": "execution",
+      "label": null,
+      "label_xy": null
+    },
+    {
+      "points": [
+        [
+          113.8,
+          30
+        ],
+        [
+          119.2,
+          30
+        ]
+      ],
+      "kind": "execution",
+      "label": null,
+      "label_xy": null
+    },
+    {
+      "points": [
+        [
+          143.8,
+          30
+        ],
+        [
+          149.2,
+          30
+        ]
+      ],
+      "kind": "execution",
+      "label": null,
+      "label_xy": null
+    }
+  ],
+  "notes": [
+    {
+      "x": 130,
+      "y": 87,
+      "text": "按规则类型分派",
+      "size": 6.3
+    }
+  ],
+  "footer": {
+    "y": 6,
+    "h": 10,
+    "title": "版本追溯",
+    "text": "结论与证据独立评估  ·  核对实际 loaded_engine  ·  保留激活与回滚记录"
+  },
+  "legend": "实线：执行与数据传递    虚线：冻结版本约束",
+  "caption": "模型按规则返回事实或直接判断；通用结果分支不表示第二次模型调用。"
+}

@@ -1,0 +1,26 @@
+{
+  "project": "auditor",
+  "font": "Noto Sans SC",
+  "physical_size_mm": [
+    183,
+    164
+  ],
+  "backend": "Python / matplotlib",
+  "node_count": 15,
+  "text_overflows": [],
+  "text_overlaps": [],
+  "editable_svg_text": true,
+  "editable_pdf_fonttype": 42,
+  "png_dpi": 600,
+  "type": "architecture schematic, not a quantitative result figure",
+  "png_dimensions": [
+    4322,
+    3874
+  ],
+  "svg_text_nodes": 53,
+  "pdf_font_embedding": "CID TrueType; embedded and Unicode mapped; no parser warnings",
+  "pdf_text_selectable": true,
+  "visual_review": "Inspected labels, hierarchy, connector routing, colour contrast and whitespace.",
+  "accepted_preflight_warning": "No TIFF export: intended delivery is a repository schematic with SVG/PDF and 600dpi PNG, not a journal submission.",
+  "source_scope": "Current implementation; no quantitative data plotted. Generic auditor model-result branch is not an extra model call."
+}

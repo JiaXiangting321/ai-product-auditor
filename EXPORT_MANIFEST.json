@@ -2655,8 +2655,8 @@
     },
     {
       "path": "README.md",
-      "bytes": 2223,
-      "sha256": "396b55fd2ba5d8de29a324f96e075b6bf6c2b368d87f9296453f92a2e4a57102"
+      "bytes": 7664,
+      "sha256": "9381f387538fb7c6720769e109103694cd71b14d49b9b2d7f272bd72b6a70f6b"
     },
     {
       "path": "auditor/README.md",
@@ -4865,13 +4865,70 @@
     },
     {
       "path": "docs/PROJECT_OVERVIEW.md",
-      "bytes": 6077,
-      "sha256": "35b5771ca88899ca400e8a748c7e9667f21555a8853f7114f5924b3e95e0a5e1"
+      "bytes": 6116,
+      "sha256": "ca9b0af59c79776cf30aff8adb8e2e6268de8bd3b5ab843eee99e948271b1ace"
+    },
+    {
+      "path": "docs/figures/README.md",
+      "bytes": 1848,
+      "sha256": "04692e1e07472a48b58e5b129e89fe7cca930878f8137e7001a4167a52c5e36d"
+    },
+    {
+      "path": "docs/figures/layout_qa.json",
+      "bytes": 350,
+      "sha256": "c30295671930ba60099ee1bcde36dc9d82f222ba1026adb67b8adabffa542bf8"
+    },
+    {
+      "path": "docs/figures/prepare_fonts.py",
+      "bytes": 2030,
+      "sha256": "1b9a8e4c43eaaf9c9ba133e282c0ca95f688f49e6c9de0eb0b8f24ce3b8d22aa"
+    },
+    {
+      "path": "docs/figures/qa_notes.json",
+      "bytes": 931,
+      "sha256": "f68e68e3908754155178150e3814cf14e28b80db98989c8af345e4821f14dfbf"
+    },
+    {
+      "path": "docs/figures/render.py",
+      "bytes": 7172,
+      "sha256": "128530898a61150b74385b5787605f3d774e12def6b47ab6bc98cfcc9e9a8850"
+    },
+    {
+      "path": "docs/figures/requirements.txt",
+      "bytes": 186,
+      "sha256": "1473b00b56cabee2363985d5adbafb9f763d93f6697fa490cdcca8ef6ec1d054"
+    },
+    {
+      "path": "docs/figures/source_preflight.json",
+      "bytes": 2499,
+      "sha256": "d1ce61ef9e1a6414af98fa31085ee52145acad00b1254c822e1120d759eff803"
+    },
+    {
+      "path": "docs/figures/workflow.pdf",
+      "bytes": 56017,
+      "sha256": "0402e88337f8902d4e99bcce407477bfe80bafa7c8060d4a9d04bd2152f10ddb"
+    },
+    {
+      "path": "docs/figures/workflow.png",
+      "bytes": 805580,
+      "sha256": "051712e6de3cdba9bb7e2eb1d9ca8a06770cda7683dd703dae4b1d64f438ee36"
+    },
+    {
+      "path": "docs/figures/workflow.svg",
+      "bytes": 28464,
+      "sha256": "32a7b304aaf8ca29b211ede160fe321a3611af663c9a59240df3d6e99b33ff55"
+    },
+    {
+      "path": "docs/figures/workflow_spec.json",
+      "bytes": 7860,
+      "sha256": "b8cc30dae253cc1f2b0eaf49e98d19e3551c15ac93e798411e8a47496bfdd9fd"
     },
     {
       "path": "validation/summary.json",
       "bytes": 2463,
       "sha256": "413e9ec02e6ab618dc0dde5a74cdba049717837a7e9046a50f59f68b2b57547b"
     }
-  ]
+  ],
+  "documentation_updated_at": "2026-12-01T05:50:07.488148+00:00",
+  "documentation_update": "Expanded project README and source-backed workflow with editable SVG/PDF, 600dpi PNG and reproducible plotting source."
 }

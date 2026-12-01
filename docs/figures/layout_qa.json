@@ -1,0 +1,16 @@
+{
+  "project": "auditor",
+  "font": "Noto Sans SC",
+  "physical_size_mm": [
+    183,
+    164
+  ],
+  "backend": "Python / matplotlib",
+  "node_count": 15,
+  "text_overflows": [],
+  "text_overlaps": [],
+  "editable_svg_text": true,
+  "editable_pdf_fonttype": 42,
+  "png_dpi": 600,
+  "type": "architecture schematic, not a quantitative result figure"
+}
