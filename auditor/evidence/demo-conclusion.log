@@ -1,0 +1,4 @@
+bash [package]/run.sh evaluate --plugin conclusion --inputs [package]/demo/inputs/tasks.jsonl --outputs [verification directory]/demo/predictions.jsonl --references [package]/demo/scoring/references.jsonl --out [verification directory]/demo/conclusion.json
+
+
+exit 0

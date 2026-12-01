@@ -1,0 +1,339 @@
+{
+  "metric_policy": "Planned denominator; see linked historical archive by dataset ID",
+  "groups": {
+    "R005@3.0": [
+      {
+        "dataset": "luna-advanced-36-001",
+        "scope": "historical real API plan; failures included",
+        "rule_version": "3.0",
+        "engine_sha256": [
+          "sha256:4a5ee7007611b7cfef855a25c79cc075e6b5405231b8fef94414c691aa33f8ef"
+        ],
+        "official": false,
+        "all": 4,
+        "correct": 2,
+        "accuracy": 0.5,
+        "machine_review_rate": 0.75,
+        "quality": 0.5499999999999999,
+        "error": 1,
+        "invalid": 0,
+        "missing": 0
+      }
+    ],
+    "R010@3.0": [
+      {
+        "dataset": "luna-advanced-36-001",
+        "scope": "historical real API plan; failures included",
+        "rule_version": "3.0",
+        "engine_sha256": [
+          "sha256:4a5ee7007611b7cfef855a25c79cc075e6b5405231b8fef94414c691aa33f8ef"
+        ],
+        "official": false,
+        "all": 4,
+        "correct": 3,
+        "accuracy": 0.75,
+        "machine_review_rate": 0.5,
+        "quality": 0.7249999999999999,
+        "error": 1,
+        "invalid": 0,
+        "missing": 0
+      }
+    ],
+    "R014@3.0": [
+      {
+        "dataset": "luna-advanced-36-001",
+        "scope": "historical real API plan; failures included",
+        "rule_version": "3.0",
+        "engine_sha256": [
+          "sha256:4a5ee7007611b7cfef855a25c79cc075e6b5405231b8fef94414c691aa33f8ef"
+        ],
+        "official": false,
+        "all": 4,
+        "correct": 2,
+        "accuracy": 0.5,
+        "machine_review_rate": 0.25,
+        "quality": 0.44999999999999996,
+        "error": 2,
+        "invalid": 0,
+        "missing": 0
+      }
+    ],
+    "R021@3.0": [
+      {
+        "dataset": "luna-advanced-36-001",
+        "scope": "historical real API plan; failures included",
+        "rule_version": "3.0",
+        "engine_sha256": [
+          "sha256:4a5ee7007611b7cfef855a25c79cc075e6b5405231b8fef94414c691aa33f8ef"
+        ],
+        "official": false,
+        "all": 4,
+        "correct": 0,
+        "accuracy": 0.0,
+        "machine_review_rate": 0.0,
+        "quality": 0.0,
+        "error": 3,
+        "invalid": 0,
+        "missing": 0
+      }
+    ],
+    "R026@3.0": [
+      {
+        "dataset": "luna-advanced-36-001",
+        "scope": "historical real API plan; failures included",
+        "rule_version": "3.0",
+        "engine_sha256": [
+          "sha256:4a5ee7007611b7cfef855a25c79cc075e6b5405231b8fef94414c691aa33f8ef"
+        ],
+        "official": false,
+        "all": 4,
+        "correct": 2,
+        "accuracy": 0.5,
+        "machine_review_rate": 0.5,
+        "quality": 0.5,
+        "error": 2,
+        "invalid": 0,
+        "missing": 0
+      }
+    ],
+    "R035@3.0": [
+      {
+        "dataset": "luna-advanced-36-001",
+        "scope": "historical real API plan; failures included",
+        "rule_version": "3.0",
+        "engine_sha256": [
+          "sha256:4a5ee7007611b7cfef855a25c79cc075e6b5405231b8fef94414c691aa33f8ef"
+        ],
+        "official": false,
+        "all": 4,
+        "correct": 3,
+        "accuracy": 0.75,
+        "machine_review_rate": 0.75,
+        "quality": 0.7499999999999999,
+        "error": 0,
+        "invalid": 0,
+        "missing": 0
+      },
+      {
+        "dataset": "luna-r035-one-001",
+        "scope": "historical real API plan; failures included",
+        "rule_version": "3.0",
+        "engine_sha256": [
+          "sha256:eaaa5276a5da79093f8d8235e3972d66ef69bf4b5dfe2f4f18e65f50b58d7395"
+        ],
+        "official": false,
+        "all": 1,
+        "correct": 1,
+        "accuracy": 1.0,
+        "machine_review_rate": 1.0,
+        "quality": 1.0,
+        "error": 0,
+        "invalid": 0,
+        "missing": 0
+      }
+    ],
+    "R041@3.0": [
+      {
+        "dataset": "luna-advanced-36-001",
+        "scope": "historical real API plan; failures included",
+        "rule_version": "3.0",
+        "engine_sha256": [
+          "sha256:4a5ee7007611b7cfef855a25c79cc075e6b5405231b8fef94414c691aa33f8ef"
+        ],
+        "official": false,
+        "all": 4,
+        "correct": 1,
+        "accuracy": 0.25,
+        "machine_review_rate": 0.5,
+        "quality": 0.27499999999999997,
+        "error": 2,
+        "invalid": 0,
+        "missing": 0
+      }
+    ],
+    "R048@3.0": [
+      {
+        "dataset": "luna-advanced-36-001",
+        "scope": "historical real API plan; failures included",
+        "rule_version": "3.0",
+        "engine_sha256": [
+          "sha256:4a5ee7007611b7cfef855a25c79cc075e6b5405231b8fef94414c691aa33f8ef"
+        ],
+        "official": false,
+        "all": 4,
+        "correct": 2,
+        "accuracy": 0.5,
+        "machine_review_rate": 0.5,
+        "quality": 0.5499999999999999,
+        "error": 2,
+        "invalid": 0,
+        "missing": 0
+      },
+      {
+        "dataset": "luna-f08-priority-two-001",
+        "scope": "historical real API plan; failures included",
+        "rule_version": "3.0",
+        "engine_sha256": [
+          "sha256:b25e9860d4e3eabdc9ec5ee5ae918e196bd3e27346991fbc92aafc1bc00d4c3b"
+        ],
+        "official": false,
+        "all": 1,
+        "correct": 1,
+        "accuracy": 1.0,
+        "machine_review_rate": 1.0,
+        "quality": 1.0,
+        "error": 0,
+        "invalid": 0,
+        "missing": 0
+      }
+    ],
+    "R060@3.0": [
+      {
+        "dataset": "luna-advanced-36-001",
+        "scope": "historical real API plan; failures included",
+        "rule_version": "3.0",
+        "engine_sha256": [
+          "sha256:4a5ee7007611b7cfef855a25c79cc075e6b5405231b8fef94414c691aa33f8ef"
+        ],
+        "official": false,
+        "all": 4,
+        "correct": 0,
+        "accuracy": 0.0,
+        "machine_review_rate": 0.0,
+        "quality": 0.0,
+        "error": 2,
+        "invalid": 0,
+        "missing": 0
+      },
+      {
+        "dataset": "luna-r060-two-001",
+        "scope": "historical real API plan; failures included",
+        "rule_version": "3.0",
+        "engine_sha256": [
+          "sha256:eaaa5276a5da79093f8d8235e3972d66ef69bf4b5dfe2f4f18e65f50b58d7395"
+        ],
+        "official": false,
+        "all": 2,
+        "correct": 2,
+        "accuracy": 1.0,
+        "machine_review_rate": 1.0,
+        "quality": 1.0,
+        "error": 0,
+        "invalid": 0,
+        "missing": 0
+      }
+    ],
+    "R050@3.0": [
+      {
+        "dataset": "luna-full-001",
+        "scope": "historical real API plan; failures included",
+        "rule_version": "3.0",
+        "engine_sha256": [
+          "sha256:a9156b60f3ecf8ef4f51c0caf63f0c57515e684a0ec7da60e26dbbb9f5e2a047"
+        ],
+        "official": false,
+        "all": 8,
+        "correct": 5,
+        "accuracy": 0.625,
+        "machine_review_rate": 0.875,
+        "quality": 0.6875,
+        "error": 1,
+        "invalid": 0,
+        "missing": 0
+      }
+    ],
+    "R039@3.0": [
+      {
+        "dataset": "luna-f07-three-001",
+        "scope": "historical real API plan; failures included",
+        "rule_version": "3.0",
+        "engine_sha256": [
+          "sha256:952ea588b5e3b9880a920e8b4d2cdaeea2cb96d3c6fcfea37380961b6f51e2ee"
+        ],
+        "official": false,
+        "all": 1,
+        "correct": 1,
+        "accuracy": 1.0,
+        "machine_review_rate": 0.0,
+        "quality": 1.0,
+        "error": 0,
+        "invalid": 0,
+        "missing": 0
+      }
+    ],
+    "R040@3.0": [
+      {
+        "dataset": "luna-f07-three-001",
+        "scope": "historical real API plan; failures included",
+        "rule_version": "3.0",
+        "engine_sha256": [
+          "sha256:952ea588b5e3b9880a920e8b4d2cdaeea2cb96d3c6fcfea37380961b6f51e2ee"
+        ],
+        "official": false,
+        "all": 1,
+        "correct": 0,
+        "accuracy": 0.0,
+        "machine_review_rate": 0.0,
+        "quality": 0.0,
+        "error": 1,
+        "invalid": 0,
+        "missing": 0
+      },
+      {
+        "dataset": "luna-r040-pair-001",
+        "scope": "historical real API plan; failures included",
+        "rule_version": "3.0",
+        "engine_sha256": [
+          "sha256:dfa7c78c73502993a4654cc2e2ed414fa89800ee99830dbb67cd80249e534056"
+        ],
+        "official": false,
+        "all": 2,
+        "correct": 1,
+        "accuracy": 0.5,
+        "machine_review_rate": 0.5,
+        "quality": 0.6499999999999999,
+        "error": 1,
+        "invalid": 0,
+        "missing": 0
+      }
+    ],
+    "R042@3.0": [
+      {
+        "dataset": "luna-f07-three-001",
+        "scope": "historical real API plan; failures included",
+        "rule_version": "3.0",
+        "engine_sha256": [
+          "sha256:952ea588b5e3b9880a920e8b4d2cdaeea2cb96d3c6fcfea37380961b6f51e2ee"
+        ],
+        "official": false,
+        "all": 1,
+        "correct": 0,
+        "accuracy": 0.0,
+        "machine_review_rate": 0.0,
+        "quality": 0.0,
+        "error": 0,
+        "invalid": 0,
+        "missing": 0
+      }
+    ],
+    "R043@3.0": [
+      {
+        "dataset": "luna-f08-priority-two-001",
+        "scope": "historical real API plan; failures included",
+        "rule_version": "3.0",
+        "engine_sha256": [
+          "sha256:b25e9860d4e3eabdc9ec5ee5ae918e196bd3e27346991fbc92aafc1bc00d4c3b"
+        ],
+        "official": false,
+        "all": 1,
+        "correct": 1,
+        "accuracy": 1.0,
+        "machine_review_rate": 1.0,
+        "quality": 1.0,
+        "error": 0,
+        "invalid": 0,
+        "missing": 0
+      }
+    ]
+  }
+}

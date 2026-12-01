@@ -1,0 +1,10 @@
+{
+  "model": null,
+  "timeout_seconds": 90,
+  "max_tokens": 10000,
+  "token_limit_field": "max_tokens",
+  "image_detail": "high",
+  "response_format_json": true,
+  "request_options": {},
+  "cache": true
+}

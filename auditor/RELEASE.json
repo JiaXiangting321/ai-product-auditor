@@ -1,0 +1,104 @@
+{
+  "candidate": "rc2-rule-hardening-006",
+  "paid_calls": 0,
+  "official": false,
+  "build_versions": 62,
+  "build_hash": "d39befd0218f732c55b02debac207e45e889e82df2abe00996fe2a06ab7c315d",
+  "engine": "sha256:92c51fa76d7f483000531865d7dd4cfd1304d6a75fe0100d5b3322de21cb45d3",
+  "advanced_rules": 60,
+  "advanced_execution": {
+    "generic_model": 41,
+    "program": 19
+  },
+  "execution_cases": 137,
+  "demo_cases": 18,
+  "planned_annotations": 3,
+  "boundaries": {
+    "F07": {
+      "planned": 34,
+      "correct": 34
+    },
+    "F08": {
+      "planned": 38,
+      "correct": 38
+    }
+  },
+  "test_count": 74,
+  "client_python": "3.10.12",
+  "pillow": "9.0.1",
+  "product_operations": 16,
+  "browser_clicks": 10,
+  "evidence_metrics": {
+    "needs_review": 67,
+    "verified_text_and_region": 3
+  },
+  "archived_live_rule_ids": 14,
+  "release": [
+    {
+      "action": "baseline",
+      "build_hash": "1edb9516469fae2061ab4baffbd4ad8d616b946f9b0fb6a45e3a6ba85dc61a1b",
+      "loaded_engine": "sha256:4d733c1700014e7044ec0245d38158e3904bd0e01c382bf343b5ba99753eef30",
+      "runtime_hash": "52b075530083cd7322d9542e692beab3ad7737f427c69857fb30665eda33c6d8",
+      "label": "reject",
+      "output": "loaded-baseline.jsonl",
+      "paid_calls": 0
+    },
+    {
+      "action": "activated",
+      "build_hash": "9edc254638c34b9643ab14573edc1c9caf85c86f47cb34b006ac2a1231b8a18f",
+      "loaded_engine": "sha256:92c51fa76d7f483000531865d7dd4cfd1304d6a75fe0100d5b3322de21cb45d3",
+      "runtime_hash": "52b075530083cd7322d9542e692beab3ad7737f427c69857fb30665eda33c6d8",
+      "label": "pass",
+      "output": "loaded-activated.jsonl",
+      "paid_calls": 0
+    },
+    {
+      "action": "rolled_back",
+      "build_hash": "1edb9516469fae2061ab4baffbd4ad8d616b946f9b0fb6a45e3a6ba85dc61a1b",
+      "loaded_engine": "sha256:4d733c1700014e7044ec0245d38158e3904bd0e01c382bf343b5ba99753eef30",
+      "runtime_hash": "52b075530083cd7322d9542e692beab3ad7737f427c69857fb30665eda33c6d8",
+      "label": "reject",
+      "output": "loaded-rolled_back.jsonl",
+      "paid_calls": 0
+    },
+    {
+      "action": "negative_candidate_refused",
+      "build_hash": "1edb9516469fae2061ab4baffbd4ad8d616b946f9b0fb6a45e3a6ba85dc61a1b",
+      "loaded_engine": "sha256:4d733c1700014e7044ec0245d38158e3904bd0e01c382bf343b5ba99753eef30",
+      "runtime_hash": "52b075530083cd7322d9542e692beab3ad7737f427c69857fb30665eda33c6d8",
+      "label": "reject",
+      "output": "loaded-negative_candidate_refused.jsonl",
+      "paid_calls": 0
+    }
+  ],
+  "id": "RC3",
+  "parent": {
+    "id": "RC2",
+    "zip_sha256": "9138a4cef24afbf22f14518511c9f3003372850ee38b284be96075add1fa39d0"
+  },
+  "model_config": {
+    "model": "gpt-6.1-terra",
+    "timeout_seconds": 90,
+    "max_tokens": 10000,
+    "token_limit_field": "max_completion_tokens",
+    "image_detail": "high",
+    "response_format_json": false,
+    "request_options": {
+      "reasoning_effort": "none"
+    },
+    "cache": true
+  },
+  "live_evaluation": {
+    "model": "gpt-6.1-terra",
+    "correct": 64,
+    "units": 64,
+    "quality": 1.0,
+    "requests": 80,
+    "estimated_usd": 0.398924,
+    "source": "evidence/terra-64/manifest.json",
+    "replay": "evidence/terra-64/receipt.json"
+  },
+  "sealed_build": "build/artifact_manifest.json",
+  "protocol_version": "1.3.1",
+  "active_pointer_modified": false
+}

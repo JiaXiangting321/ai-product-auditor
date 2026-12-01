@@ -1,0 +1,444 @@
+{
+  "compared_to": "frozen RC1 ZIP 1932984247cf85587006594e6f7b498081af63249ee89fea6eba45870185d44b",
+  "scope": "Rule-definition JSONL row differences per rule/version from RC1 to RC2; excludes code/config/prompt changes and does not measure editor sessions.",
+  "historical_edit_sessions": "unknown; no complete per-rule editing history",
+  "rule_source_sha256_before": "6f0f6e59de8d7aee9faf8e2c8e849098eb4d95042a0f5722b674990c8d9dd849",
+  "rule_source_sha256_after": "6f0f6e59de8d7aee9faf8e2c8e849098eb4d95042a0f5722b674990c8d9dd849",
+  "entries": {
+    "B001@3.0": {
+      "rule_definition_changed": false,
+      "separate_change_classes": [
+        "RC2 build and runtime dependency map",
+        "shared versioned extraction or annotation/export changes as applicable; see build job dependencies"
+      ]
+    },
+    "B001@3.1": {
+      "rule_definition_changed": false,
+      "separate_change_classes": [
+        "RC2 build and runtime dependency map",
+        "shared versioned extraction or annotation/export changes as applicable; see build job dependencies"
+      ]
+    },
+    "R001@3.0": {
+      "rule_definition_changed": false,
+      "separate_change_classes": [
+        "RC2 build and runtime dependency map",
+        "shared versioned extraction or annotation/export changes as applicable; see build job dependencies"
+      ]
+    },
+    "R002@3.0": {
+      "rule_definition_changed": false,
+      "separate_change_classes": [
+        "RC2 build and runtime dependency map",
+        "shared versioned extraction or annotation/export changes as applicable; see build job dependencies"
+      ]
+    },
+    "R003@3.0": {
+      "rule_definition_changed": false,
+      "separate_change_classes": [
+        "RC2 build and runtime dependency map",
+        "shared versioned extraction or annotation/export changes as applicable; see build job dependencies"
+      ]
+    },
+    "R004@3.0": {
+      "rule_definition_changed": false,
+      "separate_change_classes": [
+        "RC2 build and runtime dependency map",
+        "shared versioned extraction or annotation/export changes as applicable; see build job dependencies"
+      ]
+    },
+    "R005@3.0": {
+      "rule_definition_changed": false,
+      "separate_change_classes": [
+        "RC2 build and runtime dependency map",
+        "shared versioned extraction or annotation/export changes as applicable; see build job dependencies"
+      ]
+    },
+    "R006@3.0": {
+      "rule_definition_changed": false,
+      "separate_change_classes": [
+        "RC2 build and runtime dependency map",
+        "shared versioned extraction or annotation/export changes as applicable; see build job dependencies"
+      ]
+    },
+    "R007@3.0": {
+      "rule_definition_changed": false,
+      "separate_change_classes": [
+        "RC2 build and runtime dependency map",
+        "shared versioned extraction or annotation/export changes as applicable; see build job dependencies"
+      ]
+    },
+    "R008@3.0": {
+      "rule_definition_changed": false,
+      "separate_change_classes": [
+        "RC2 build and runtime dependency map",
+        "shared versioned extraction or annotation/export changes as applicable; see build job dependencies"
+      ]
+    },
+    "R009@3.0": {
+      "rule_definition_changed": false,
+      "separate_change_classes": [
+        "RC2 build and runtime dependency map",
+        "shared versioned extraction or annotation/export changes as applicable; see build job dependencies"
+      ]
+    },
+    "R010@3.0": {
+      "rule_definition_changed": false,
+      "separate_change_classes": [
+        "RC2 build and runtime dependency map",
+        "shared versioned extraction or annotation/export changes as applicable; see build job dependencies"
+      ]
+    },
+    "R011@3.0": {
+      "rule_definition_changed": false,
+      "separate_change_classes": [
+        "RC2 build and runtime dependency map",
+        "shared versioned extraction or annotation/export changes as applicable; see build job dependencies"
+      ]
+    },
+    "R012@3.0": {
+      "rule_definition_changed": false,
+      "separate_change_classes": [
+        "RC2 build and runtime dependency map",
+        "shared versioned extraction or annotation/export changes as applicable; see build job dependencies"
+      ]
+    },
+    "R013@3.0": {
+      "rule_definition_changed": false,
+      "separate_change_classes": [
+        "RC2 build and runtime dependency map",
+        "shared versioned extraction or annotation/export changes as applicable; see build job dependencies"
+      ]
+    },
+    "R014@3.0": {
+      "rule_definition_changed": false,
+      "separate_change_classes": [
+        "RC2 build and runtime dependency map",
+        "shared versioned extraction or annotation/export changes as applicable; see build job dependencies"
+      ]
+    },
+    "R015@3.0": {
+      "rule_definition_changed": false,
+      "separate_change_classes": [
+        "RC2 build and runtime dependency map",
+        "shared versioned extraction or annotation/export changes as applicable; see build job dependencies"
+      ]
+    },
+    "R016@3.0": {
+      "rule_definition_changed": false,
+      "separate_change_classes": [
+        "RC2 build and runtime dependency map",
+        "shared versioned extraction or annotation/export changes as applicable; see build job dependencies"
+      ]
+    },
+    "R017@3.0": {
+      "rule_definition_changed": false,
+      "separate_change_classes": [
+        "RC2 build and runtime dependency map",
+        "shared versioned extraction or annotation/export changes as applicable; see build job dependencies"
+      ]
+    },
+    "R018@3.0": {
+      "rule_definition_changed": false,
+      "separate_change_classes": [
+        "RC2 build and runtime dependency map",
+        "shared versioned extraction or annotation/export changes as applicable; see build job dependencies"
+      ]
+    },
+    "R019@3.0": {
+      "rule_definition_changed": false,
+      "separate_change_classes": [
+        "RC2 build and runtime dependency map",
+        "shared versioned extraction or annotation/export changes as applicable; see build job dependencies"
+      ]
+    },
+    "R020@3.0": {
+      "rule_definition_changed": false,
+      "separate_change_classes": [
+        "RC2 build and runtime dependency map",
+        "shared versioned extraction or annotation/export changes as applicable; see build job dependencies"
+      ]
+    },
+    "R021@3.0": {
+      "rule_definition_changed": false,
+      "separate_change_classes": [
+        "RC2 build and runtime dependency map",
+        "shared versioned extraction or annotation/export changes as applicable; see build job dependencies"
+      ]
+    },
+    "R022@3.0": {
+      "rule_definition_changed": false,
+      "separate_change_classes": [
+        "RC2 build and runtime dependency map",
+        "shared versioned extraction or annotation/export changes as applicable; see build job dependencies"
+      ]
+    },
+    "R023@3.0": {
+      "rule_definition_changed": false,
+      "separate_change_classes": [
+        "RC2 build and runtime dependency map",
+        "shared versioned extraction or annotation/export changes as applicable; see build job dependencies"
+      ]
+    },
+    "R024@3.0": {
+      "rule_definition_changed": false,
+      "separate_change_classes": [
+        "RC2 build and runtime dependency map",
+        "shared versioned extraction or annotation/export changes as applicable; see build job dependencies"
+      ]
+    },
+    "R025@3.0": {
+      "rule_definition_changed": false,
+      "separate_change_classes": [
+        "RC2 build and runtime dependency map",
+        "shared versioned extraction or annotation/export changes as applicable; see build job dependencies"
+      ]
+    },
+    "R026@3.0": {
+      "rule_definition_changed": false,
+      "separate_change_classes": [
+        "RC2 build and runtime dependency map",
+        "shared versioned extraction or annotation/export changes as applicable; see build job dependencies"
+      ]
+    },
+    "R027@3.0": {
+      "rule_definition_changed": false,
+      "separate_change_classes": [
+        "RC2 build and runtime dependency map",
+        "shared versioned extraction or annotation/export changes as applicable; see build job dependencies"
+      ]
+    },
+    "R028@3.0": {
+      "rule_definition_changed": false,
+      "separate_change_classes": [
+        "RC2 build and runtime dependency map",
+        "shared versioned extraction or annotation/export changes as applicable; see build job dependencies"
+      ]
+    },
+    "R029@3.0": {
+      "rule_definition_changed": false,
+      "separate_change_classes": [
+        "RC2 build and runtime dependency map",
+        "shared versioned extraction or annotation/export changes as applicable; see build job dependencies"
+      ]
+    },
+    "R030@3.0": {
+      "rule_definition_changed": false,
+      "separate_change_classes": [
+        "RC2 build and runtime dependency map",
+        "shared versioned extraction or annotation/export changes as applicable; see build job dependencies"
+      ]
+    },
+    "R031@3.0": {
+      "rule_definition_changed": false,
+      "separate_change_classes": [
+        "RC2 build and runtime dependency map",
+        "shared versioned extraction or annotation/export changes as applicable; see build job dependencies"
+      ]
+    },
+    "R032@3.0": {
+      "rule_definition_changed": false,
+      "separate_change_classes": [
+        "RC2 build and runtime dependency map",
+        "shared versioned extraction or annotation/export changes as applicable; see build job dependencies"
+      ]
+    },
+    "R033@3.0": {
+      "rule_definition_changed": false,
+      "separate_change_classes": [
+        "RC2 build and runtime dependency map",
+        "shared versioned extraction or annotation/export changes as applicable; see build job dependencies"
+      ]
+    },
+    "R034@3.0": {
+      "rule_definition_changed": false,
+      "separate_change_classes": [
+        "RC2 build and runtime dependency map",
+        "shared versioned extraction or annotation/export changes as applicable; see build job dependencies"
+      ]
+    },
+    "R035@3.0": {
+      "rule_definition_changed": false,
+      "separate_change_classes": [
+        "RC2 build and runtime dependency map",
+        "shared versioned extraction or annotation/export changes as applicable; see build job dependencies"
+      ]
+    },
+    "R036@3.0": {
+      "rule_definition_changed": false,
+      "separate_change_classes": [
+        "RC2 build and runtime dependency map",
+        "shared versioned extraction or annotation/export changes as applicable; see build job dependencies"
+      ]
+    },
+    "R037@3.0": {
+      "rule_definition_changed": false,
+      "separate_change_classes": [
+        "RC2 build and runtime dependency map",
+        "shared versioned extraction or annotation/export changes as applicable; see build job dependencies"
+      ]
+    },
+    "R038@3.0": {
+      "rule_definition_changed": false,
+      "separate_change_classes": [
+        "RC2 build and runtime dependency map",
+        "shared versioned extraction or annotation/export changes as applicable; see build job dependencies"
+      ]
+    },
+    "R039@3.0": {
+      "rule_definition_changed": false,
+      "separate_change_classes": [
+        "RC2 build and runtime dependency map",
+        "shared versioned extraction or annotation/export changes as applicable; see build job dependencies"
+      ]
+    },
+    "R040@3.0": {
+      "rule_definition_changed": false,
+      "separate_change_classes": [
+        "RC2 build and runtime dependency map",
+        "shared versioned extraction or annotation/export changes as applicable; see build job dependencies"
+      ]
+    },
+    "R041@3.0": {
+      "rule_definition_changed": false,
+      "separate_change_classes": [
+        "RC2 build and runtime dependency map",
+        "shared versioned extraction or annotation/export changes as applicable; see build job dependencies"
+      ]
+    },
+    "R042@3.0": {
+      "rule_definition_changed": false,
+      "separate_change_classes": [
+        "rule-specific R042 prompt moved into artifact",
+        "RC2 build and runtime dependency map",
+        "shared versioned extraction or annotation/export changes as applicable; see build job dependencies"
+      ]
+    },
+    "R043@3.0": {
+      "rule_definition_changed": false,
+      "separate_change_classes": [
+        "RC2 build and runtime dependency map",
+        "shared versioned extraction or annotation/export changes as applicable; see build job dependencies"
+      ]
+    },
+    "R044@3.0": {
+      "rule_definition_changed": false,
+      "separate_change_classes": [
+        "RC2 build and runtime dependency map",
+        "shared versioned extraction or annotation/export changes as applicable; see build job dependencies"
+      ]
+    },
+    "R045@3.0": {
+      "rule_definition_changed": false,
+      "separate_change_classes": [
+        "RC2 build and runtime dependency map",
+        "shared versioned extraction or annotation/export changes as applicable; see build job dependencies"
+      ]
+    },
+    "R046@3.0": {
+      "rule_definition_changed": false,
+      "separate_change_classes": [
+        "RC2 build and runtime dependency map",
+        "shared versioned extraction or annotation/export changes as applicable; see build job dependencies"
+      ]
+    },
+    "R047@3.0": {
+      "rule_definition_changed": false,
+      "separate_change_classes": [
+        "RC2 build and runtime dependency map",
+        "shared versioned extraction or annotation/export changes as applicable; see build job dependencies"
+      ]
+    },
+    "R048@3.0": {
+      "rule_definition_changed": false,
+      "separate_change_classes": [
+        "RC2 build and runtime dependency map",
+        "shared versioned extraction or annotation/export changes as applicable; see build job dependencies"
+      ]
+    },
+    "R049@3.0": {
+      "rule_definition_changed": false,
+      "separate_change_classes": [
+        "RC2 build and runtime dependency map",
+        "shared versioned extraction or annotation/export changes as applicable; see build job dependencies"
+      ]
+    },
+    "R050@3.0": {
+      "rule_definition_changed": false,
+      "separate_change_classes": [
+        "RC2 build and runtime dependency map",
+        "shared versioned extraction or annotation/export changes as applicable; see build job dependencies"
+      ]
+    },
+    "R051@3.0": {
+      "rule_definition_changed": false,
+      "separate_change_classes": [
+        "RC2 build and runtime dependency map",
+        "shared versioned extraction or annotation/export changes as applicable; see build job dependencies"
+      ]
+    },
+    "R052@3.0": {
+      "rule_definition_changed": false,
+      "separate_change_classes": [
+        "RC2 build and runtime dependency map",
+        "shared versioned extraction or annotation/export changes as applicable; see build job dependencies"
+      ]
+    },
+    "R053@3.0": {
+      "rule_definition_changed": false,
+      "separate_change_classes": [
+        "RC2 build and runtime dependency map",
+        "shared versioned extraction or annotation/export changes as applicable; see build job dependencies"
+      ]
+    },
+    "R054@3.0": {
+      "rule_definition_changed": false,
+      "separate_change_classes": [
+        "RC2 build and runtime dependency map",
+        "shared versioned extraction or annotation/export changes as applicable; see build job dependencies"
+      ]
+    },
+    "R055@3.0": {
+      "rule_definition_changed": false,
+      "separate_change_classes": [
+        "RC2 build and runtime dependency map",
+        "shared versioned extraction or annotation/export changes as applicable; see build job dependencies"
+      ]
+    },
+    "R056@3.0": {
+      "rule_definition_changed": false,
+      "separate_change_classes": [
+        "RC2 build and runtime dependency map",
+        "shared versioned extraction or annotation/export changes as applicable; see build job dependencies"
+      ]
+    },
+    "R057@3.0": {
+      "rule_definition_changed": false,
+      "separate_change_classes": [
+        "RC2 build and runtime dependency map",
+        "shared versioned extraction or annotation/export changes as applicable; see build job dependencies"
+      ]
+    },
+    "R058@3.0": {
+      "rule_definition_changed": false,
+      "separate_change_classes": [
+        "RC2 build and runtime dependency map",
+        "shared versioned extraction or annotation/export changes as applicable; see build job dependencies"
+      ]
+    },
+    "R059@3.0": {
+      "rule_definition_changed": false,
+      "separate_change_classes": [
+        "RC2 build and runtime dependency map",
+        "shared versioned extraction or annotation/export changes as applicable; see build job dependencies"
+      ]
+    },
+    "R060@3.0": {
+      "rule_definition_changed": false,
+      "separate_change_classes": [
+        "RC2 build and runtime dependency map",
+        "shared versioned extraction or annotation/export changes as applicable; see build job dependencies"
+      ]
+    }
+  }
+}

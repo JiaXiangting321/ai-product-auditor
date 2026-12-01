@@ -1,0 +1,20 @@
+{
+  "output": {
+    "annotation_id": "local-r035-line",
+    "audit_unit_id": "u4681920aca631b890823a1ccc9cf268d",
+    "material_id": "m8e598ba7d07396e6e4c2b42d26dfbe2d",
+    "page_index": 1,
+    "value": "保持干燥",
+    "status": "value",
+    "bbox": [
+      0.09,
+      0.216,
+      0.179,
+      0.245
+    ],
+    "label": "pass"
+  },
+  "mock_requests": 1,
+  "source_sha256": "cbc4d17698f072499c1a7a2812307217667f347664b4d1b52abcd04b33ba5818",
+  "source": "archived genuine response replay"
+}

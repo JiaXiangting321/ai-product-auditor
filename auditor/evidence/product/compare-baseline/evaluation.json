@@ -1,0 +1,143 @@
+{
+  "protocol_version": "1.3.1",
+  "scope": "local_fixture",
+  "groups": {
+    "R042@3.0": {
+      "all": 1,
+      "correct": 0,
+      "label_only_correct": 0,
+      "applicability_correct": 1,
+      "binary_correct": 0,
+      "binary_truth": 1,
+      "pass": 0,
+      "reject": 1,
+      "ambiguous": 0,
+      "error": 0,
+      "invalid": 0,
+      "missing": 0,
+      "extraneous": 0,
+      "unidentified_invalid_records": 0,
+      "accuracy": 0.0,
+      "label_only_accuracy": 0.0,
+      "applicability_accuracy": 1.0,
+      "machine_review_rate": 1.0,
+      "machine_accuracy": 0.0,
+      "correct_decisive_coverage": 0.0,
+      "quality": 0.0,
+      "correct_ids": [],
+      "outcomes": {
+        "fixture-042-day-30": "reject"
+      },
+      "issues": {},
+      "label_confusion_matrix": {
+        "pass": {
+          "pass": 0,
+          "reject": 1,
+          "ambiguous": 0,
+          "error": 0,
+          "invalid": 0,
+          "missing": 0
+        },
+        "reject": {
+          "pass": 0,
+          "reject": 0,
+          "ambiguous": 0,
+          "error": 0,
+          "invalid": 0,
+          "missing": 0
+        },
+        "ambiguous": {
+          "pass": 0,
+          "reject": 0,
+          "ambiguous": 0,
+          "error": 0,
+          "invalid": 0,
+          "missing": 0
+        }
+      },
+      "protocol_version": "1.3.1"
+    }
+  },
+  "total": {
+    "all": 1,
+    "correct": 0,
+    "label_only_correct": 0,
+    "applicability_correct": 1,
+    "binary_correct": 0,
+    "binary_truth": 1,
+    "pass": 0,
+    "reject": 1,
+    "ambiguous": 0,
+    "error": 0,
+    "invalid": 0,
+    "missing": 0,
+    "extraneous": 0,
+    "unidentified_invalid_records": 0,
+    "accuracy": 0.0,
+    "label_only_accuracy": 0.0,
+    "applicability_accuracy": 1.0,
+    "machine_review_rate": 1.0,
+    "machine_accuracy": 0.0,
+    "correct_decisive_coverage": 0.0,
+    "quality": 0.0,
+    "correct_ids": [],
+    "outcomes": {
+      "fixture-042-day-30": "reject"
+    },
+    "issues": {},
+    "label_confusion_matrix": {
+      "pass": {
+        "pass": 0,
+        "reject": 1,
+        "ambiguous": 0,
+        "error": 0,
+        "invalid": 0,
+        "missing": 0
+      },
+      "reject": {
+        "pass": 0,
+        "reject": 0,
+        "ambiguous": 0,
+        "error": 0,
+        "invalid": 0,
+        "missing": 0
+      },
+      "ambiguous": {
+        "pass": 0,
+        "reject": 0,
+        "ambiguous": 0,
+        "error": 0,
+        "invalid": 0,
+        "missing": 0
+      }
+    },
+    "protocol_version": "1.3.1"
+  },
+  "evidence": {
+    "completed_valid_outputs": 1,
+    "outputs_with_evidence": 1,
+    "page_references": 2,
+    "boxed_references": 2,
+    "image_content_auto_verified": false
+  },
+  "incorrect_units": [
+    {
+      "audit_unit_id": "fixture-042-day-30",
+      "rule_id": "R042",
+      "rule_version": "3.0",
+      "expected_label": "pass",
+      "expected_applicability": "applicable",
+      "outcome": "reject",
+      "predicted_applicability": "applicable",
+      "error_code": null,
+      "reason": "生产日 2032-01-30，末日 2032-02-29（不含），审核日 2032-02-29。"
+    }
+  ],
+  "decisive_evidence": {
+    "label_correct": 0,
+    "reviewed": 0,
+    "label_correct_decisive_evidence_incorrect": [],
+    "pending_ids": [],
+    "cases": []
+  }
+}

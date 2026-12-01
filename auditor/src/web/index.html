@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>AI 商品审核官</title>
+  <link rel="stylesheet" href="/style.css">
+  <script src="/app.js" defer></script>
+</head>
+<body>
+  <header class="masthead">
+    <div class="brand"><span class="brand-icon" aria-hidden="true">✓</span>AI 商品审核官</div>
+    <span id="model-status" class="model-status"></span>
+  </header>
+  <main>
+    <section class="toolbar" aria-label="任务选择">
+      <div class="control"><label for="rule-filter">规则</label><select id="rule-filter"></select></div>
+      <div class="control task-control"><label for="task-select">公开审核单元</label><select id="task-select"></select></div>
+      <button id="run" class="primary" type="button" disabled>运行审核</button>
+    </section>
+    <section id="number-comparison" class="card" aria-labelledby="number-comparison-title" hidden>
+      <h2 id="number-comparison-title">跨图编号比对</h2>
+      <div id="number-views"></div>
+    </section>
+    <section id="exports" class="card" aria-label="评估与导出" hidden>
+      <h2>评估与导出</h2>
+      <nav id="export-links" aria-label="评估与导出文件"></nav>
+    </section>
+    <div class="workspace">
+      <section class="card evidence-card" aria-labelledby="material-title">
+        <div class="panel-heading">
+          <h1 id="material-title">材料原图</h1>
+          <div class="zoom">
+            <label class="sr-only" for="zoom">图像缩放</label>
+            <select id="zoom">
+              <option value="100">适合窗口</option>
+              <option value="125">125%</option>
+              <option value="150">150%</option>
+              <option value="200">200%</option>
+            </select>
+          </div>
+        </div>
+        <div id="materials" class="materials"></div>
+        <div id="viewer" class="viewer">
+          <div id="image-frame" class="image-frame" hidden>
+            <img id="material-image" alt="">
+            <div id="evidence-box" class="evidence-box" hidden></div>
+          </div>
+          <p id="viewer-message" class="viewer-message" hidden></p>
+        </div>
+        <div id="location" class="location" aria-live="polite">选择一条证据可定位到原图。</div>
+        <figure id="crop-preview" hidden>
+          <figcaption>证据裁图</figcaption>
+          <canvas id="evidence-crop" aria-label="当前证据框裁图"></canvas>
+        </figure>
+      </section>
+      <aside class="review">
+        <section class="card review-card" aria-labelledby="result-heading">
+          <div class="panel-heading"><h2 id="result-heading">审核结果</h2><span id="verdict" class="verdict" hidden></span></div>
+          <div class="result-body">
+            <p id="reason" class="reason" role="status">选择审核单元，点击运行审核。</p>
+            <div id="findings"></div>
+            <ul id="weight-calculation" aria-label="重量差值判定" hidden></ul>
+            <p id="runtime" class="runtime" hidden></p>
+          </div>
+        </section>
+        <section class="card detail-card" aria-labelledby="declaration-heading">
+          <div class="panel-heading"><h2 id="declaration-heading">商品申报</h2><span id="rule-version" class="rule-chip"></span></div>
+          <dl id="declaration"></dl>
+          <details>
+            <summary>规则原文<span id="rule-title"></span></summary>
+            <div id="rule-text" class="rule-text"></div>
+          </details>
+        </section>
+      </aside>
+    </div>
+  </main>
+</body>
+</html>

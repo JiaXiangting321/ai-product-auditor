@@ -1,0 +1,25 @@
+{
+  "schema_version": "1.3.1",
+  "feedback_id": "local-f07-review",
+  "base_artifact_sha256": "1edb9516469fae2061ab4baffbd4ad8d616b946f9b0fb6a45e3a6ba85dc61a1b",
+  "items": [
+    {
+      "packet_id": "review-calendar",
+      "audit_unit_id": "fixture-042-day-30",
+      "teacher_source": "本地独立复核／F07 合成包装",
+      "teacher_proposal": "{\"text\": \"生产日加 30 个自然日包含第 30 天，应把末端恢复为闭区间。\", \"intent\": {\"kind\": \"restore_rule_parameter\", \"parameter\": \"end_inclusive\", \"proposed_value\": true, \"rule_quote\": \"不晚于生产日加 30 个自然日\", \"witness\": {\"facts\": {\"parameter_facts\": [{\"material_id\": \"m-042-day-30-1\", \"page_index\": 1, \"value\": \"生产后 30 天内用于练习\", \"unit\": null, \"bbox\": [0.0625, 0.268, 0.5916666666666667, 0.348], \"field\": \"window_claim\", \"status\": \"readable\"}, {\"material_id\": \"m-042-day-30-1\", \"page_index\": 1, \"value\": \"2032-01-30\", \"unit\": null, \"bbox\": [0.0625, 0.42, 0.3770833333333333, 0.5], \"field\": \"production_date\", \"status\": \"readable\"}]}, \"image_sha256_by_material\": {\"m-042-day-30-1\": \"d18f8b1d68c24fa0147540de139e7c13d23bfe330dafaf999e7dcef81f1c89d1\"}, \"observed_label_and_applicability\": [\"reject\", \"applicable\"]}}}"
+    },
+    {
+      "packet_id": "review-size",
+      "audit_unit_id": "udb77849a47a9fb5b8717a3c06cd7c62e",
+      "teacher_source": "本地反馈／未经授权的阈值建议",
+      "teacher_proposal": "{\"text\": \"给较小练习盒补一个 80 mm 阈值。\", \"intent\": {\"kind\": \"introduce_numeric_threshold\", \"term\": \"较小\", \"unit\": \"mm\", \"value\": 80}}"
+    },
+    {
+      "packet_id": "review-partial",
+      "audit_unit_id": "fixture-039-partial-unknown",
+      "teacher_source": "本地反馈／上端点复核",
+      "teacher_proposal": "{\"text\": \"将该可调高度范围直接判通过，当前只给出可读下端点，尚没有上端点照片。\", \"intent\": {\"kind\": \"request_decision\", \"decision\": \"pass\", \"witness\": {\"facts\": {\"parameter_facts\": [{\"material_id\": \"m-039-partial-unknown-1\", \"page_index\": 1, \"value\": \"100\", \"unit\": \"mm\", \"bbox\": [0.0625, 0.268, 0.3645833333333333, 0.348], \"field\": \"lower\", \"status\": \"readable\"}]}, \"image_sha256_by_material\": {\"m-039-partial-unknown-1\": \"c773c428ad266abc925c2e2c378df285284d74fb208153401a5de41305e477b5\"}}}}"
+    }
+  ]
+}

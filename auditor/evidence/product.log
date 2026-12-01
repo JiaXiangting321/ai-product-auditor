@@ -1,0 +1,5 @@
+/usr/bin/python3 -B [package]/tools/product_operations.py --artifacts [verification directory]/build --work [verification directory] --out [verification directory]/product
+16 product operations passed in the local rehearsal
+
+
+exit 0

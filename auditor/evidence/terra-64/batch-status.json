@@ -1,0 +1,17 @@
+{
+  "ended": "2026-11-26T07:40:16.897704+00:00",
+  "stop": null,
+  "expected_units": 64,
+  "observed_units": 64,
+  "error_units": 0,
+  "error_codes": {},
+  "missing_units": 0,
+  "attempts": 80,
+  "confirmed_sends": 80,
+  "possible_sends": 0,
+  "pages_sent_or_possibly_sent": 89,
+  "prompt_tokens_reported": 306084,
+  "completion_tokens_reported": 18568,
+  "known_cost_usd": 0.398924,
+  "unresolved_reserve_usd": 0.0
+}

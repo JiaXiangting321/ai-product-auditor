@@ -1,0 +1,120 @@
+{
+  "paid_api_calls": 0,
+  "paid_api_usd": 0,
+  "transport": "loopback simulated gateway",
+  "real_usage": null,
+  "demo": {
+    "archived_real_response": 8,
+    "synthetic_facts": 1,
+    "diagnostic_trace+source_review": 2,
+    "frozen_trace+source_review": 4,
+    "frozen_trace": 7
+  },
+  "annotations": {
+    "frozen_trace": 5,
+    "frozen_trace+source_review": 1
+  },
+  "execution_matrix": {
+    "archived_real_response": 17,
+    "diagnostic_trace+source_review": 2,
+    "frozen_trace+source_review": 3,
+    "synthetic_facts": 72,
+    "simulated_gateway_contract_only": 43
+  },
+  "demo_response_provenance": [
+    {
+      "audit_unit_id": "u14129f61966bfaacbad5c11c46f15163",
+      "caption": "R041 恰好 1%",
+      "source": "archived_real_response"
+    },
+    {
+      "audit_unit_id": "u17f44a82b05c59f1e26fa8ae1db5b87f",
+      "caption": "R005 主图与补图",
+      "source": "archived_real_response"
+    },
+    {
+      "audit_unit_id": "u4681920aca631b890823a1ccc9cf268d",
+      "caption": "R035 保持干燥",
+      "source": "archived_real_response"
+    },
+    {
+      "audit_unit_id": "udb77849a47a9fb5b8717a3c06cd7c62e",
+      "caption": "R060 外包装型号",
+      "source": "archived_real_response"
+    },
+    {
+      "audit_unit_id": "ud44e8c596056467ca54e3aafeaa127e5",
+      "caption": "R040 明示零值",
+      "source": "archived_real_response",
+      "archived_request_id": "req_21269eaefa964dce95d92bd9f4b99b07"
+    },
+    {
+      "audit_unit_id": "uee70b6bb87f647429bd4256fe355a885",
+      "caption": "R040 遮挡",
+      "source": "archived_real_response",
+      "archived_request_id": "req_c74c098aa106481f93f86b002b61d6d1"
+    },
+    {
+      "audit_unit_id": "u12dda2fb08df4f368719960dcae29034",
+      "caption": "R043 首页缺编号",
+      "source": "archived_real_response",
+      "archived_request_id": "req_399296ba171e400193a5dd5082942530"
+    },
+    {
+      "audit_unit_id": "u5c3f07605bcf130f5e7c7b910dba8682",
+      "caption": "R048 撤回当天",
+      "source": "archived_real_response",
+      "archived_request_id": "req_6de3d310933e45389976c50fa6fbdc3e"
+    },
+    {
+      "audit_unit_id": "fixture-042-day-30",
+      "caption": "R042 第 30 天",
+      "source": "synthetic_facts"
+    },
+    {
+      "audit_unit_id": "uac91f4ce0dc62737d577c5fd11a7404d",
+      "caption": "R050",
+      "source": "archived_visual_facts_with_reviewed_corrections"
+    },
+    {
+      "audit_unit_id": "u6e21a72241891c3527cfd935c5333af2",
+      "caption": "R050",
+      "source": "archived_visual_facts_with_reviewed_corrections"
+    },
+    {
+      "audit_unit_id": "u68bac81b7ba652fe53b6874064c2fb3a",
+      "caption": "R050",
+      "source": "archived_visual_facts_with_reviewed_corrections"
+    },
+    {
+      "audit_unit_id": "u46f4eef4925130c6033afa097059bf3a",
+      "caption": "R050",
+      "source": "archived_visual_facts_with_reviewed_corrections"
+    },
+    {
+      "audit_unit_id": "uf5ae3e503008d3547346b90c12b2fe15",
+      "caption": "R050",
+      "source": "archived_visual_facts_with_reviewed_corrections"
+    },
+    {
+      "audit_unit_id": "u463143f504a9b3bb8fb5fb712fd216b5",
+      "caption": "B001",
+      "source": "archived_visual_facts_with_reviewed_corrections"
+    },
+    {
+      "audit_unit_id": "uacad3509c7458635ad08e059c417da11",
+      "caption": "B001",
+      "source": "archived_visual_facts_with_reviewed_corrections"
+    },
+    {
+      "audit_unit_id": "uf2a3e6a350a73203392741fcddc25a7d",
+      "caption": "B001",
+      "source": "archived_visual_facts_with_reviewed_corrections"
+    },
+    {
+      "audit_unit_id": "ud5b9c34d79020154ed1df6b10b81b388",
+      "caption": "B001",
+      "source": "archived_visual_facts_with_reviewed_corrections"
+    }
+  ]
+}

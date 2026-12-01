@@ -1,0 +1,6 @@
+{"plugins":[
+  {"id":"local-fixture","version":"2.1","entry":"examples.py:evaluate"},
+  {"id":"fixture-failure","version":"1.0","entry":"examples.py:failure"},
+  {"id":"fixture-timeout","version":"1.0","entry":"examples.py:slow"},
+  {"id":"fixture-mutation","version":"1.0","entry":"examples.py:mutation"}
+]}

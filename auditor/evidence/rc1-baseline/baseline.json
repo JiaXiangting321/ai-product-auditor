@@ -1,0 +1,68 @@
+{
+  "gateway_missing": {
+    "error": "gateway_not_configured",
+    "call_count": 0
+  },
+  "sop": [
+    [
+      "3.0",
+      [
+        "短边边界 100 mm，按本版本载体条款执行"
+      ],
+      "必须改善"
+    ],
+    [
+      "3.1",
+      [
+        "短边边界 80 mm，按本版本载体条款执行"
+      ],
+      "必须改善"
+    ]
+  ],
+  "cache": [
+    {
+      "rule": "3.0",
+      "call_count": 2,
+      "keys": [
+        "b73b89c2f3cda4fdff3f2e63ce6f9a024067e5dbe222d01f3ab7c5277b322500",
+        "4e4968fa7fe4d901ba746aa7d2d9dde6f19f5bb317aa1805928ab3e388c15ed7"
+      ]
+    },
+    {
+      "rule": "3.1",
+      "call_count": 0,
+      "keys": [
+        "b73b89c2f3cda4fdff3f2e63ce6f9a024067e5dbe222d01f3ab7c5277b322500",
+        "4e4968fa7fe4d901ba746aa7d2d9dde6f19f5bb317aa1805928ab3e388c15ed7"
+      ]
+    }
+  ],
+  "migration": {
+    "build": {
+      "built": 2,
+      "reused": 0,
+      "failed": 0
+    },
+    "before": {
+      "R042@3.0": "a068fed9d6ba45ca17aa9f80aa1c6bfdc0b5fad9454e50751987b991ca405ce4",
+      "R050@3.0": "e3448753d4db8e219eb9b3063d01b376a49e79925fbc3ee74bac681bac861f4a"
+    },
+    "after": {
+      "R042@3.0": "3514b7fd4cab5c12c5a5849e0eb67d6bc6f914ab3c14688dc3f57be9e74754a2",
+      "R050@3.0": "1c45a9ae0dedb608c5adc3e30447065f5d0c9375f67a9510ad890b1b1f7bb6c2"
+    }
+  },
+  "annotation": {
+    "error": "annotation_target_unresolved",
+    "rows": 0
+  },
+  "ledger": {
+    "rows": 60,
+    "unknown_edits_marked": 0,
+    "broken_state_links": 60
+  },
+  "external_plugin": {
+    "exit": 2
+  },
+  "paid_calls": 0
+}

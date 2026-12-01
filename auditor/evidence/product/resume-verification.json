@@ -1,0 +1,14 @@
+{
+  "interrupted_id": "05c7d1d800e9e91f221cdddc75c2bf83b3194d44f415693b533dd3f48c773725",
+  "attempts": 2,
+  "preserved_completed": {
+    "34c0178fd94b6221e47a01f90be4d4475ef22a6310d216610c9b0e1bcc4d9b1c": "ef519931005117feb23038c7331812cfb05fc98004c52d8a03bc5e4b3569ca90",
+    "fc841559982334be7a496fb063065b4981cd05c3198f89a9874063fbabbb1e67": "0f49bfb6834cf050a31359d61bdc0b0b75467da0f6082358a2fb643819b7e21d"
+  },
+  "kill_returncode": -15,
+  "results": {
+    "built": 60,
+    "reused": 2,
+    "failed": 0
+  }
+}

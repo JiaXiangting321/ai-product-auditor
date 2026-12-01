@@ -1,0 +1,21 @@
+Local audit: http://127.0.0.1:45551
+127.0.0.1 - - [26/Nov/2026 15:48:11] "GET / HTTP/1.1" 200 -
+127.0.0.1 - - [26/Nov/2026 15:48:11] "GET /style.css HTTP/1.1" 200 -
+127.0.0.1 - - [26/Nov/2026 15:48:11] "GET /app.js HTTP/1.1" 200 -
+127.0.0.1 - - [26/Nov/2026 15:48:11] "GET /api/tasks HTTP/1.1" 200 -
+127.0.0.1 - - [26/Nov/2026 15:48:11] "GET /favicon.ico HTTP/1.1" 404 -
+127.0.0.1 - - [26/Nov/2026 15:48:11] "GET /api/material?unit=u14129f61966bfaacbad5c11c46f15163&material=m1b6c1f3622616109dcc0f7987ff90e25&page=1 HTTP/1.1" 200 -
+127.0.0.1 - - [26/Nov/2026 15:48:11] "POST /api/audit HTTP/1.1" 200 -
+127.0.0.1 - - [26/Nov/2026 15:48:11] "GET /api/material?unit=u14129f61966bfaacbad5c11c46f15163&material=md3d4e23c8e67dd4ad1441c751bd28b83&page=1 HTTP/1.1" 200 -
+127.0.0.1 - - [26/Nov/2026 15:48:11] "GET /api/material?unit=u17f44a82b05c59f1e26fa8ae1db5b87f&material=mbecbb3adb80ae545e4f87c78c9119afb&page=1 HTTP/1.1" 200 -
+127.0.0.1 - - [26/Nov/2026 15:48:11] "POST /api/audit HTTP/1.1" 200 -
+127.0.0.1 - - [26/Nov/2026 15:48:11] "GET /api/material?unit=u17f44a82b05c59f1e26fa8ae1db5b87f&material=m74eedcc88b79f802cc76e4a2997e5d5b&page=1 HTTP/1.1" 200 -
+127.0.0.1 - - [26/Nov/2026 15:48:12] "GET /api/material?unit=u4681920aca631b890823a1ccc9cf268d&material=m8e598ba7d07396e6e4c2b42d26dfbe2d&page=1 HTTP/1.1" 200 -
+127.0.0.1 - - [26/Nov/2026 15:48:12] "POST /api/audit HTTP/1.1" 200 -
+127.0.0.1 - - [26/Nov/2026 15:48:12] "GET /api/material?unit=udb77849a47a9fb5b8717a3c06cd7c62e&material=m2ad6bbcfeaa7e45f4d33fb56b62d6b9e&page=1 HTTP/1.1" 200 -
+127.0.0.1 - - [26/Nov/2026 15:48:12] "POST /api/audit HTTP/1.1" 200 -
+127.0.0.1 - - [26/Nov/2026 15:48:13] "GET /api/material?unit=u12dda2fb08df4f368719960dcae29034&material=mb845411ecce1535d858b5521&page=1 HTTP/1.1" 200 -
+127.0.0.1 - - [26/Nov/2026 15:48:13] "POST /api/audit HTTP/1.1" 200 -
+127.0.0.1 - - [26/Nov/2026 15:48:13] "GET /api/material?unit=u12dda2fb08df4f368719960dcae29034&material=m0a2a89d6d23205d032ebf061&page=1 HTTP/1.1" 200 -
+127.0.0.1 - - [26/Nov/2026 15:48:13] "GET /api/material?unit=u5c3f07605bcf130f5e7c7b910dba8682&material=m1803ea72e1ef4c4b2efecea7f96ce671&page=1 HTTP/1.1" 200 -
+127.0.0.1 - - [26/Nov/2026 15:48:13] "POST /api/audit HTTP/1.1" 200 -

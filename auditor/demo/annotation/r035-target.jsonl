@@ -1,0 +1,1 @@
+{"annotation_id": "local-r035-line", "audit_unit_id": "u4681920aca631b890823a1ccc9cf268d", "material_id": "m8e598ba7d07396e6e4c2b42d26dfbe2d", "page_index": 1, "target": "提取指定材料中中文防潮提示语的完整文字，不包含字段名。不可读时 value=null，框选该行或其遮挡区域。", "value_type": "string_or_null", "normalization": "unicode_nfkc_strip", "bbox_format": "normalized_xyxy"}

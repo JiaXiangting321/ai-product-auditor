@@ -1,0 +1,1635 @@
+{
+  "base_and_key_required": true,
+  "unconfigured": "gateway_not_configured",
+  "missing_key": "api_key_missing",
+  "unconfigured_requests": 0,
+  "missing_key_requests": 0,
+  "mock_requests": 4,
+  "traces": [
+    {
+      "audit_unit_id": "u463143f504a9b3bb8fb5fb712fd216b5",
+      "rule_id": "B001",
+      "rule_version": "3.0",
+      "trace_id": "74794a43c6434fb7a13fe5660a1ba37a",
+      "artifact_version": "sha256:92c51fa76d7f483000531865d7dd4cfd1304d6a75fe0100d5b3322de21cb45d3",
+      "model": "gpt-6.1-terra",
+      "calls": [
+        {
+          "material_id": "m6f83f5ef9962ad129b652d20409e8bd2",
+          "page_index": 1,
+          "model": "gpt-6.1-terra",
+          "rule_id": "B001",
+          "rule_version": "3.0",
+          "image_sha256": "3a3e9eb4bc4a2a10981b23799d4ca30110bb74ae604fcf118f3a25833b8fa68d",
+          "call_count": 1,
+          "usage": null,
+          "request_ms": 3.85,
+          "cache_hit": false,
+          "status": "completed",
+          "cache_key": "9ad6c96ff5b6ae60cb97326b2ed34ec472f0bd79eb0094fa6d54d9fb89690f25",
+          "transport": {
+            "route": "direct",
+            "failure_stage": null,
+            "stages": {
+              "connect": {
+                "status": "completed",
+                "ms": 1.09
+              },
+              "send_request": {
+                "status": "completed",
+                "ms": 0.14
+              },
+              "wait_response_headers": {
+                "status": "completed",
+                "ms": 2.34
+              },
+              "read_response_body": {
+                "status": "completed",
+                "ms": 0.06
+              },
+              "proxy_connect": {
+                "status": "not_applicable",
+                "ms": null
+              },
+              "tls": {
+                "status": "not_applicable",
+                "ms": null
+              }
+            }
+          },
+          "http_status": 200
+        },
+        {
+          "material_id": "mea46a9b7bc28c8286695db47316bd69a",
+          "page_index": 1,
+          "model": "gpt-6.1-terra",
+          "rule_id": "B001",
+          "rule_version": "3.0",
+          "image_sha256": "7cd2a74f3c93a9e8ae23c9ca74013cbb673a2f2dc291327cc8d1a34a0e6091cf",
+          "call_count": 1,
+          "usage": null,
+          "request_ms": 2.52,
+          "cache_hit": false,
+          "status": "completed",
+          "cache_key": "ed80274bd50e0508160f6978fae9ac940b973f734548cf4eb8973681e29449ae",
+          "transport": {
+            "route": "direct",
+            "failure_stage": null,
+            "stages": {
+              "connect": {
+                "status": "completed",
+                "ms": 0.12
+              },
+              "send_request": {
+                "status": "completed",
+                "ms": 0.14
+              },
+              "wait_response_headers": {
+                "status": "completed",
+                "ms": 2.1
+              },
+              "read_response_body": {
+                "status": "completed",
+                "ms": 0.05
+              },
+              "proxy_connect": {
+                "status": "not_applicable",
+                "ms": null
+              },
+              "tls": {
+                "status": "not_applicable",
+                "ms": null
+              }
+            }
+          },
+          "http_status": 200
+        }
+      ],
+      "observations": [
+        {
+          "material_id": "m6f83f5ef9962ad129b652d20409e8bd2",
+          "page_index": 1,
+          "facts": {
+            "coverage": "complete",
+            "region": [
+              0.049,
+              0.083,
+              0.952,
+              0.923
+            ],
+            "objects": [
+              {
+                "kind": "label",
+                "coverage": "complete",
+                "bbox": [
+                  0.465,
+                  0.282,
+                  0.91,
+                  0.446
+                ],
+                "validity": "active",
+                "validity_bbox": null,
+                "fields": {
+                  "model": {
+                    "status": "readable",
+                    "value": "EDU-753",
+                    "line": "型号：EDU-753",
+                    "bbox": [
+                      0.476,
+                      0.302,
+                      0.634,
+                      0.33
+                    ]
+                  },
+                  "number": {
+                    "status": "readable",
+                    "value": "QLAB-753826",
+                    "line": "材料编号：QLAB-753826",
+                    "bbox": [
+                      0.476,
+                      0.369,
+                      0.728,
+                      0.398
+                    ]
+                  }
+                },
+                "carrier": "tag",
+                "connection": "attached",
+                "connection_bbox": [
+                  0.381,
+                  0.294,
+                  0.469,
+                  0.319
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "material_id": "mea46a9b7bc28c8286695db47316bd69a",
+          "page_index": 1,
+          "facts": {
+            "coverage": "complete",
+            "region": [
+              0.049,
+              0.083,
+              0.952,
+              0.922
+            ],
+            "objects": [
+              {
+                "kind": "certificate",
+                "coverage": "complete",
+                "bbox": [
+                  0.073,
+                  0.213,
+                  0.778,
+                  0.512
+                ],
+                "validity": "active",
+                "validity_bbox": null,
+                "fields": {
+                  "number": {
+                    "status": "readable",
+                    "value": "QLAB-753826",
+                    "line": "材料编号： QLAB-753826",
+                    "bbox": [
+                      0.083,
+                      0.232,
+                      0.338,
+                      0.261
+                    ]
+                  },
+                  "models": {
+                    "status": "readable",
+                    "value": "EDU-753",
+                    "line": "覆盖型号： EDU-753",
+                    "bbox": [
+                      0.083,
+                      0.299,
+                      0.287,
+                      0.329
+                    ]
+                  },
+                  "start": {
+                    "status": "readable",
+                    "value": "2029-01-01",
+                    "line": "有效起始日： 2029-01-01",
+                    "bbox": [
+                      0.083,
+                      0.366,
+                      0.332,
+                      0.396
+                    ]
+                  },
+                  "end": {
+                    "status": "readable",
+                    "value": "2029-07-12",
+                    "line": "有效截止日： 2029-07-12",
+                    "bbox": [
+                      0.083,
+                      0.432,
+                      0.332,
+                      0.463
+                    ]
+                  }
+                }
+              }
+            ]
+          }
+        }
+      ],
+      "rule_parameters": {
+        "declaration_field": "package_longest_edge_mm",
+        "threshold_mm": 100
+      },
+      "execution_status": "completed",
+      "latency_ms": 11.55,
+      "call_count": 2,
+      "findings": [
+        {
+          "label": "pass",
+          "code": "requirements_met",
+          "reason": "包装同签字段、证明及有效期满足要求。",
+          "evidence": [
+            {
+              "material_id": "m6f83f5ef9962ad129b652d20409e8bd2",
+              "page_index": 1,
+              "fact": "附签，未见作废标记",
+              "rule_quote": "同一材料中若存在多份重复标签或多页证明文件，应保留全部有效可见证据。同一包装的多份未作废标签存在不同的“材料编号”值，或两份未标注作废的同号证明文件有效期不同，视为材料冲突，判为 ambiguous。清楚标注“作废”的旧标签或旧文件不作为有效证据，也不能单独用于满足要求。",
+              "bbox": [
+                0.465,
+                0.282,
+                0.91,
+                0.446
+              ]
+            },
+            {
+              "material_id": "m6f83f5ef9962ad129b652d20409e8bd2",
+              "page_index": 1,
+              "fact": "型号：EDU-753",
+              "rule_quote": "包装上应清晰展示一个“型号”字段和一个“材料编号”字段。型号经总则规定的型号归一化后，应与商品申报型号一致。材料编号应采用 QLAB- 后接 6 位十进制数字的形式，前缀必须大写；不得缺位、多位或使用相似字母代替数字。",
+              "bbox": [
+                0.476,
+                0.302,
+                0.634,
+                0.33
+              ]
+            },
+            {
+              "material_id": "m6f83f5ef9962ad129b652d20409e8bd2",
+              "page_index": 1,
+              "fact": "材料编号：QLAB-753826",
+              "rule_quote": "包装上应清晰展示一个“型号”字段和一个“材料编号”字段。型号经总则规定的型号归一化后，应与商品申报型号一致。材料编号应采用 QLAB- 后接 6 位十进制数字的形式，前缀必须大写；不得缺位、多位或使用相似字母代替数字。",
+              "bbox": [
+                0.476,
+                0.369,
+                0.728,
+                0.398
+              ]
+            },
+            {
+              "material_id": "m6f83f5ef9962ad129b652d20409e8bd2",
+              "page_index": 1,
+              "fact": "附签，可见附签与包装连接",
+              "rule_quote": "上述两个字段应出现在同一张标签上。包装最长边不小于 100 毫米时，标签应印制或粘贴在外包装上。包装最长边小于 100 毫米时，可使用固定在包装上的附签；实拍图必须同时显示附签与该包装的连接关系。不能仅凭单独附签照片确认符合。包装尺寸只读取申报值，不从照片测量。",
+              "bbox": [
+                0.381,
+                0.294,
+                0.469,
+                0.319
+              ]
+            }
+          ]
+        },
+        {
+          "label": "pass",
+          "code": "requirements_met",
+          "reason": "包装同签字段、证明及有效期满足要求。",
+          "evidence": [
+            {
+              "material_id": "mea46a9b7bc28c8286695db47316bd69a",
+              "page_index": 1,
+              "fact": "证明文件，未见作废标记",
+              "rule_quote": "同一材料中若存在多份重复标签或多页证明文件，应保留全部有效可见证据。同一包装的多份未作废标签存在不同的“材料编号”值，或两份未标注作废的同号证明文件有效期不同，视为材料冲突，判为 ambiguous。清楚标注“作废”的旧标签或旧文件不作为有效证据，也不能单独用于满足要求。",
+              "bbox": [
+                0.073,
+                0.213,
+                0.778,
+                0.512
+              ]
+            },
+            {
+              "material_id": "mea46a9b7bc28c8286695db47316bd69a",
+              "page_index": 1,
+              "fact": "材料编号： QLAB-753826",
+              "rule_quote": "证明文件应具有“材料编号”“覆盖型号”“有效起始日”“有效截止日”四个字段。材料编号应与包装或符合第 2 项要求的附签上的编号一致。覆盖型号可以列出多个完整型号，必须包含申报型号；不接受通配符、系列简称或外观相似替代。型号比较按总则执行。",
+              "bbox": [
+                0.083,
+                0.232,
+                0.338,
+                0.261
+              ]
+            },
+            {
+              "material_id": "mea46a9b7bc28c8286695db47316bd69a",
+              "page_index": 1,
+              "fact": "覆盖型号： EDU-753",
+              "rule_quote": "证明文件应具有“材料编号”“覆盖型号”“有效起始日”“有效截止日”四个字段。材料编号应与包装或符合第 2 项要求的附签上的编号一致。覆盖型号可以列出多个完整型号，必须包含申报型号；不接受通配符、系列简称或外观相似替代。型号比较按总则执行。",
+              "bbox": [
+                0.083,
+                0.299,
+                0.287,
+                0.329
+              ]
+            },
+            {
+              "material_id": "mea46a9b7bc28c8286695db47316bd69a",
+              "page_index": 1,
+              "fact": "有效起始日： 2029-01-01",
+              "rule_quote": "有效起始日不得晚于有效截止日，审核基准日期应位于该有效期间内，包含起止日。缺失日期、非法日期或已经明确超出有效期间，均属于不符合要求；已提交文件中的日期因图像质量无法读清时，按证据不足处理。",
+              "bbox": [
+                0.083,
+                0.366,
+                0.332,
+                0.396
+              ]
+            },
+            {
+              "material_id": "mea46a9b7bc28c8286695db47316bd69a",
+              "page_index": 1,
+              "fact": "有效截止日： 2029-07-12",
+              "rule_quote": "有效起始日不得晚于有效截止日，审核基准日期应位于该有效期间内，包含起止日。缺失日期、非法日期或已经明确超出有效期间，均属于不符合要求；已提交文件中的日期因图像质量无法读清时，按证据不足处理。",
+              "bbox": [
+                0.083,
+                0.432,
+                0.332,
+                0.463
+              ]
+            }
+          ]
+        },
+        {
+          "label": "pass",
+          "code": "observation",
+          "reason": "已核验可见标签或证明字段。",
+          "evidence": [
+            {
+              "material_id": "m6f83f5ef9962ad129b652d20409e8bd2",
+              "page_index": 1,
+              "fact": "附签，未见作废标记",
+              "rule_quote": "同一材料中若存在多份重复标签或多页证明文件，应保留全部有效可见证据。同一包装的多份未作废标签存在不同的“材料编号”值，或两份未标注作废的同号证明文件有效期不同，视为材料冲突，判为 ambiguous。清楚标注“作废”的旧标签或旧文件不作为有效证据，也不能单独用于满足要求。",
+              "bbox": [
+                0.465,
+                0.282,
+                0.91,
+                0.446
+              ]
+            },
+            {
+              "material_id": "m6f83f5ef9962ad129b652d20409e8bd2",
+              "page_index": 1,
+              "fact": "型号：EDU-753",
+              "rule_quote": "包装上应清晰展示一个“型号”字段和一个“材料编号”字段。型号经总则规定的型号归一化后，应与商品申报型号一致。材料编号应采用 QLAB- 后接 6 位十进制数字的形式，前缀必须大写；不得缺位、多位或使用相似字母代替数字。",
+              "bbox": [
+                0.476,
+                0.302,
+                0.634,
+                0.33
+              ]
+            },
+            {
+              "material_id": "m6f83f5ef9962ad129b652d20409e8bd2",
+              "page_index": 1,
+              "fact": "材料编号：QLAB-753826",
+              "rule_quote": "包装上应清晰展示一个“型号”字段和一个“材料编号”字段。型号经总则规定的型号归一化后，应与商品申报型号一致。材料编号应采用 QLAB- 后接 6 位十进制数字的形式，前缀必须大写；不得缺位、多位或使用相似字母代替数字。",
+              "bbox": [
+                0.476,
+                0.369,
+                0.728,
+                0.398
+              ]
+            },
+            {
+              "material_id": "m6f83f5ef9962ad129b652d20409e8bd2",
+              "page_index": 1,
+              "fact": "附签，可见附签与包装连接",
+              "rule_quote": "上述两个字段应出现在同一张标签上。包装最长边不小于 100 毫米时，标签应印制或粘贴在外包装上。包装最长边小于 100 毫米时，可使用固定在包装上的附签；实拍图必须同时显示附签与该包装的连接关系。不能仅凭单独附签照片确认符合。包装尺寸只读取申报值，不从照片测量。",
+              "bbox": [
+                0.381,
+                0.294,
+                0.469,
+                0.319
+              ]
+            }
+          ]
+        },
+        {
+          "label": "pass",
+          "code": "observation",
+          "reason": "已核验可见标签或证明字段。",
+          "evidence": [
+            {
+              "material_id": "mea46a9b7bc28c8286695db47316bd69a",
+              "page_index": 1,
+              "fact": "证明文件，未见作废标记",
+              "rule_quote": "同一材料中若存在多份重复标签或多页证明文件，应保留全部有效可见证据。同一包装的多份未作废标签存在不同的“材料编号”值，或两份未标注作废的同号证明文件有效期不同，视为材料冲突，判为 ambiguous。清楚标注“作废”的旧标签或旧文件不作为有效证据，也不能单独用于满足要求。",
+              "bbox": [
+                0.073,
+                0.213,
+                0.778,
+                0.512
+              ]
+            },
+            {
+              "material_id": "mea46a9b7bc28c8286695db47316bd69a",
+              "page_index": 1,
+              "fact": "材料编号： QLAB-753826",
+              "rule_quote": "证明文件应具有“材料编号”“覆盖型号”“有效起始日”“有效截止日”四个字段。材料编号应与包装或符合第 2 项要求的附签上的编号一致。覆盖型号可以列出多个完整型号，必须包含申报型号；不接受通配符、系列简称或外观相似替代。型号比较按总则执行。",
+              "bbox": [
+                0.083,
+                0.232,
+                0.338,
+                0.261
+              ]
+            },
+            {
+              "material_id": "mea46a9b7bc28c8286695db47316bd69a",
+              "page_index": 1,
+              "fact": "覆盖型号： EDU-753",
+              "rule_quote": "证明文件应具有“材料编号”“覆盖型号”“有效起始日”“有效截止日”四个字段。材料编号应与包装或符合第 2 项要求的附签上的编号一致。覆盖型号可以列出多个完整型号，必须包含申报型号；不接受通配符、系列简称或外观相似替代。型号比较按总则执行。",
+              "bbox": [
+                0.083,
+                0.299,
+                0.287,
+                0.329
+              ]
+            },
+            {
+              "material_id": "mea46a9b7bc28c8286695db47316bd69a",
+              "page_index": 1,
+              "fact": "有效起始日： 2029-01-01",
+              "rule_quote": "有效起始日不得晚于有效截止日，审核基准日期应位于该有效期间内，包含起止日。缺失日期、非法日期或已经明确超出有效期间，均属于不符合要求；已提交文件中的日期因图像质量无法读清时，按证据不足处理。",
+              "bbox": [
+                0.083,
+                0.366,
+                0.332,
+                0.396
+              ]
+            },
+            {
+              "material_id": "mea46a9b7bc28c8286695db47316bd69a",
+              "page_index": 1,
+              "fact": "有效截止日： 2029-07-12",
+              "rule_quote": "有效起始日不得晚于有效截止日，审核基准日期应位于该有效期间内，包含起止日。缺失日期、非法日期或已经明确超出有效期间，均属于不符合要求；已提交文件中的日期因图像质量无法读清时，按证据不足处理。",
+              "bbox": [
+                0.083,
+                0.432,
+                0.332,
+                0.463
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "audit_unit_id": "same-page-v31",
+      "rule_id": "B001",
+      "rule_version": "3.1",
+      "trace_id": "3e389e64e2d0477195c6210fc6c4231a",
+      "artifact_version": "sha256:92c51fa76d7f483000531865d7dd4cfd1304d6a75fe0100d5b3322de21cb45d3",
+      "model": "gpt-6.1-terra",
+      "calls": [
+        {
+          "material_id": "m6f83f5ef9962ad129b652d20409e8bd2",
+          "page_index": 1,
+          "model": "gpt-6.1-terra",
+          "rule_id": "B001",
+          "rule_version": "3.1",
+          "image_sha256": "3a3e9eb4bc4a2a10981b23799d4ca30110bb74ae604fcf118f3a25833b8fa68d",
+          "call_count": 1,
+          "usage": null,
+          "request_ms": 2.95,
+          "cache_hit": false,
+          "status": "completed",
+          "cache_key": "6a4a38606c424314a692b6a46b0f6fe62fa9c7284eb336329a4af4c2865ab9f9",
+          "transport": {
+            "route": "direct",
+            "failure_stage": null,
+            "stages": {
+              "connect": {
+                "status": "completed",
+                "ms": 0.12
+              },
+              "send_request": {
+                "status": "completed",
+                "ms": 0.13
+              },
+              "wait_response_headers": {
+                "status": "completed",
+                "ms": 2.56
+              },
+              "read_response_body": {
+                "status": "completed",
+                "ms": 0.04
+              },
+              "proxy_connect": {
+                "status": "not_applicable",
+                "ms": null
+              },
+              "tls": {
+                "status": "not_applicable",
+                "ms": null
+              }
+            }
+          },
+          "http_status": 200
+        },
+        {
+          "material_id": "mea46a9b7bc28c8286695db47316bd69a",
+          "page_index": 1,
+          "model": "gpt-6.1-terra",
+          "rule_id": "B001",
+          "rule_version": "3.1",
+          "image_sha256": "7cd2a74f3c93a9e8ae23c9ca74013cbb673a2f2dc291327cc8d1a34a0e6091cf",
+          "call_count": 1,
+          "usage": null,
+          "request_ms": 1.62,
+          "cache_hit": false,
+          "status": "completed",
+          "cache_key": "83652c61b1b2b3fba5a2cdbc41e00764af67cd848a06b944e98b9c63ab60228c",
+          "transport": {
+            "route": "direct",
+            "failure_stage": null,
+            "stages": {
+              "connect": {
+                "status": "completed",
+                "ms": 0.12
+              },
+              "send_request": {
+                "status": "completed",
+                "ms": 0.14
+              },
+              "wait_response_headers": {
+                "status": "completed",
+                "ms": 1.21
+              },
+              "read_response_body": {
+                "status": "completed",
+                "ms": 0.06
+              },
+              "proxy_connect": {
+                "status": "not_applicable",
+                "ms": null
+              },
+              "tls": {
+                "status": "not_applicable",
+                "ms": null
+              }
+            }
+          },
+          "http_status": 200
+        }
+      ],
+      "observations": [
+        {
+          "material_id": "m6f83f5ef9962ad129b652d20409e8bd2",
+          "page_index": 1,
+          "facts": {
+            "coverage": "complete",
+            "region": [
+              0.049,
+              0.083,
+              0.952,
+              0.923
+            ],
+            "objects": [
+              {
+                "kind": "label",
+                "coverage": "complete",
+                "bbox": [
+                  0.465,
+                  0.282,
+                  0.91,
+                  0.446
+                ],
+                "validity": "active",
+                "validity_bbox": null,
+                "fields": {
+                  "model": {
+                    "status": "readable",
+                    "value": "EDU-753",
+                    "line": "型号：EDU-753",
+                    "bbox": [
+                      0.476,
+                      0.302,
+                      0.634,
+                      0.33
+                    ]
+                  },
+                  "number": {
+                    "status": "readable",
+                    "value": "QLAB-753826",
+                    "line": "材料编号：QLAB-753826",
+                    "bbox": [
+                      0.476,
+                      0.369,
+                      0.728,
+                      0.398
+                    ]
+                  }
+                },
+                "carrier": "tag",
+                "connection": "attached",
+                "connection_bbox": [
+                  0.381,
+                  0.294,
+                  0.469,
+                  0.319
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "material_id": "mea46a9b7bc28c8286695db47316bd69a",
+          "page_index": 1,
+          "facts": {
+            "coverage": "complete",
+            "region": [
+              0.049,
+              0.083,
+              0.952,
+              0.922
+            ],
+            "objects": [
+              {
+                "kind": "certificate",
+                "coverage": "complete",
+                "bbox": [
+                  0.073,
+                  0.213,
+                  0.778,
+                  0.512
+                ],
+                "validity": "active",
+                "validity_bbox": null,
+                "fields": {
+                  "number": {
+                    "status": "readable",
+                    "value": "QLAB-753826",
+                    "line": "材料编号： QLAB-753826",
+                    "bbox": [
+                      0.083,
+                      0.232,
+                      0.338,
+                      0.261
+                    ]
+                  },
+                  "models": {
+                    "status": "readable",
+                    "value": "EDU-753",
+                    "line": "覆盖型号： EDU-753",
+                    "bbox": [
+                      0.083,
+                      0.299,
+                      0.287,
+                      0.329
+                    ]
+                  },
+                  "start": {
+                    "status": "readable",
+                    "value": "2029-01-01",
+                    "line": "有效起始日： 2029-01-01",
+                    "bbox": [
+                      0.083,
+                      0.366,
+                      0.332,
+                      0.396
+                    ]
+                  },
+                  "end": {
+                    "status": "readable",
+                    "value": "2029-07-12",
+                    "line": "有效截止日： 2029-07-12",
+                    "bbox": [
+                      0.083,
+                      0.432,
+                      0.332,
+                      0.463
+                    ]
+                  }
+                }
+              }
+            ]
+          }
+        }
+      ],
+      "rule_parameters": {
+        "declaration_field": "package_longest_edge_mm",
+        "threshold_mm": 80
+      },
+      "execution_status": "completed",
+      "latency_ms": 8.72,
+      "call_count": 2,
+      "findings": [
+        {
+          "label": "reject",
+          "code": "tag_above_size_limit",
+          "reason": "申报最长边 90 mm 达到 80 mm 阈值，字段须位于外包装。",
+          "evidence": [
+            {
+              "material_id": "m6f83f5ef9962ad129b652d20409e8bd2",
+              "page_index": 1,
+              "fact": "附签，可见附签与包装连接",
+              "rule_quote": "上述两个字段应出现在同一张标签上。包装最长边不小于 80 毫米时，标签应印制或粘贴在外包装上。包装最长边小于 80 毫米时，可使用固定在包装上的附签；实拍图必须同时显示附签与该包装的连接关系。不能仅凭单独附签照片确认符合。包装尺寸只读取申报值，不从照片测量。",
+              "bbox": [
+                0.381,
+                0.294,
+                0.469,
+                0.319
+              ]
+            }
+          ]
+        },
+        {
+          "label": "pass",
+          "code": "observation",
+          "reason": "已核验可见标签或证明字段。",
+          "evidence": [
+            {
+              "material_id": "m6f83f5ef9962ad129b652d20409e8bd2",
+              "page_index": 1,
+              "fact": "附签，未见作废标记",
+              "rule_quote": "同一材料中若存在多份重复标签或多页证明文件，应保留全部有效可见证据。同一包装的多份未作废标签存在不同的“材料编号”值，或两份未标注作废的同号证明文件有效期不同，视为材料冲突，判为 ambiguous。清楚标注“作废”的旧标签或旧文件不作为有效证据，也不能单独用于满足要求。",
+              "bbox": [
+                0.465,
+                0.282,
+                0.91,
+                0.446
+              ]
+            },
+            {
+              "material_id": "m6f83f5ef9962ad129b652d20409e8bd2",
+              "page_index": 1,
+              "fact": "型号：EDU-753",
+              "rule_quote": "包装上应清晰展示一个“型号”字段和一个“材料编号”字段。型号经总则规定的型号归一化后，应与商品申报型号一致。材料编号应采用 QLAB- 后接 6 位十进制数字的形式，前缀必须大写；不得缺位、多位或使用相似字母代替数字。",
+              "bbox": [
+                0.476,
+                0.302,
+                0.634,
+                0.33
+              ]
+            },
+            {
+              "material_id": "m6f83f5ef9962ad129b652d20409e8bd2",
+              "page_index": 1,
+              "fact": "材料编号：QLAB-753826",
+              "rule_quote": "包装上应清晰展示一个“型号”字段和一个“材料编号”字段。型号经总则规定的型号归一化后，应与商品申报型号一致。材料编号应采用 QLAB- 后接 6 位十进制数字的形式，前缀必须大写；不得缺位、多位或使用相似字母代替数字。",
+              "bbox": [
+                0.476,
+                0.369,
+                0.728,
+                0.398
+              ]
+            },
+            {
+              "material_id": "m6f83f5ef9962ad129b652d20409e8bd2",
+              "page_index": 1,
+              "fact": "附签，可见附签与包装连接",
+              "rule_quote": "上述两个字段应出现在同一张标签上。包装最长边不小于 80 毫米时，标签应印制或粘贴在外包装上。包装最长边小于 80 毫米时，可使用固定在包装上的附签；实拍图必须同时显示附签与该包装的连接关系。不能仅凭单独附签照片确认符合。包装尺寸只读取申报值，不从照片测量。",
+              "bbox": [
+                0.381,
+                0.294,
+                0.469,
+                0.319
+              ]
+            }
+          ]
+        },
+        {
+          "label": "pass",
+          "code": "observation",
+          "reason": "已核验可见标签或证明字段。",
+          "evidence": [
+            {
+              "material_id": "mea46a9b7bc28c8286695db47316bd69a",
+              "page_index": 1,
+              "fact": "证明文件，未见作废标记",
+              "rule_quote": "同一材料中若存在多份重复标签或多页证明文件，应保留全部有效可见证据。同一包装的多份未作废标签存在不同的“材料编号”值，或两份未标注作废的同号证明文件有效期不同，视为材料冲突，判为 ambiguous。清楚标注“作废”的旧标签或旧文件不作为有效证据，也不能单独用于满足要求。",
+              "bbox": [
+                0.073,
+                0.213,
+                0.778,
+                0.512
+              ]
+            },
+            {
+              "material_id": "mea46a9b7bc28c8286695db47316bd69a",
+              "page_index": 1,
+              "fact": "材料编号： QLAB-753826",
+              "rule_quote": "证明文件应具有“材料编号”“覆盖型号”“有效起始日”“有效截止日”四个字段。材料编号应与包装或符合第 2 项要求的附签上的编号一致。覆盖型号可以列出多个完整型号，必须包含申报型号；不接受通配符、系列简称或外观相似替代。型号比较按总则执行。",
+              "bbox": [
+                0.083,
+                0.232,
+                0.338,
+                0.261
+              ]
+            },
+            {
+              "material_id": "mea46a9b7bc28c8286695db47316bd69a",
+              "page_index": 1,
+              "fact": "覆盖型号： EDU-753",
+              "rule_quote": "证明文件应具有“材料编号”“覆盖型号”“有效起始日”“有效截止日”四个字段。材料编号应与包装或符合第 2 项要求的附签上的编号一致。覆盖型号可以列出多个完整型号，必须包含申报型号；不接受通配符、系列简称或外观相似替代。型号比较按总则执行。",
+              "bbox": [
+                0.083,
+                0.299,
+                0.287,
+                0.329
+              ]
+            },
+            {
+              "material_id": "mea46a9b7bc28c8286695db47316bd69a",
+              "page_index": 1,
+              "fact": "有效起始日： 2029-01-01",
+              "rule_quote": "有效起始日不得晚于有效截止日，审核基准日期应位于该有效期间内，包含起止日。缺失日期、非法日期或已经明确超出有效期间，均属于不符合要求；已提交文件中的日期因图像质量无法读清时，按证据不足处理。",
+              "bbox": [
+                0.083,
+                0.366,
+                0.332,
+                0.396
+              ]
+            },
+            {
+              "material_id": "mea46a9b7bc28c8286695db47316bd69a",
+              "page_index": 1,
+              "fact": "有效截止日： 2029-07-12",
+              "rule_quote": "有效起始日不得晚于有效截止日，审核基准日期应位于该有效期间内，包含起止日。缺失日期、非法日期或已经明确超出有效期间，均属于不符合要求；已提交文件中的日期因图像质量无法读清时，按证据不足处理。",
+              "bbox": [
+                0.083,
+                0.432,
+                0.332,
+                0.463
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "audit_unit_id": "same-page-repeat-v30",
+      "rule_id": "B001",
+      "rule_version": "3.0",
+      "trace_id": "907a133921994bf0b11f7de407b4d564",
+      "artifact_version": "sha256:92c51fa76d7f483000531865d7dd4cfd1304d6a75fe0100d5b3322de21cb45d3",
+      "model": "gpt-6.1-terra",
+      "calls": [
+        {
+          "material_id": "m6f83f5ef9962ad129b652d20409e8bd2",
+          "page_index": 1,
+          "model": "gpt-6.1-terra",
+          "rule_id": "B001",
+          "rule_version": "3.0",
+          "image_sha256": "3a3e9eb4bc4a2a10981b23799d4ca30110bb74ae604fcf118f3a25833b8fa68d",
+          "call_count": 0,
+          "usage": null,
+          "request_ms": null,
+          "cache_hit": true,
+          "status": "completed",
+          "cache_key": "9ad6c96ff5b6ae60cb97326b2ed34ec472f0bd79eb0094fa6d54d9fb89690f25"
+        },
+        {
+          "material_id": "mea46a9b7bc28c8286695db47316bd69a",
+          "page_index": 1,
+          "model": "gpt-6.1-terra",
+          "rule_id": "B001",
+          "rule_version": "3.0",
+          "image_sha256": "7cd2a74f3c93a9e8ae23c9ca74013cbb673a2f2dc291327cc8d1a34a0e6091cf",
+          "call_count": 0,
+          "usage": null,
+          "request_ms": null,
+          "cache_hit": true,
+          "status": "completed",
+          "cache_key": "ed80274bd50e0508160f6978fae9ac940b973f734548cf4eb8973681e29449ae"
+        }
+      ],
+      "observations": [
+        {
+          "material_id": "m6f83f5ef9962ad129b652d20409e8bd2",
+          "page_index": 1,
+          "facts": {
+            "coverage": "complete",
+            "region": [
+              0.049,
+              0.083,
+              0.952,
+              0.923
+            ],
+            "objects": [
+              {
+                "kind": "label",
+                "coverage": "complete",
+                "bbox": [
+                  0.465,
+                  0.282,
+                  0.91,
+                  0.446
+                ],
+                "validity": "active",
+                "validity_bbox": null,
+                "fields": {
+                  "model": {
+                    "status": "readable",
+                    "value": "EDU-753",
+                    "line": "型号：EDU-753",
+                    "bbox": [
+                      0.476,
+                      0.302,
+                      0.634,
+                      0.33
+                    ]
+                  },
+                  "number": {
+                    "status": "readable",
+                    "value": "QLAB-753826",
+                    "line": "材料编号：QLAB-753826",
+                    "bbox": [
+                      0.476,
+                      0.369,
+                      0.728,
+                      0.398
+                    ]
+                  }
+                },
+                "carrier": "tag",
+                "connection": "attached",
+                "connection_bbox": [
+                  0.381,
+                  0.294,
+                  0.469,
+                  0.319
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "material_id": "mea46a9b7bc28c8286695db47316bd69a",
+          "page_index": 1,
+          "facts": {
+            "coverage": "complete",
+            "region": [
+              0.049,
+              0.083,
+              0.952,
+              0.922
+            ],
+            "objects": [
+              {
+                "kind": "certificate",
+                "coverage": "complete",
+                "bbox": [
+                  0.073,
+                  0.213,
+                  0.778,
+                  0.512
+                ],
+                "validity": "active",
+                "validity_bbox": null,
+                "fields": {
+                  "number": {
+                    "status": "readable",
+                    "value": "QLAB-753826",
+                    "line": "材料编号： QLAB-753826",
+                    "bbox": [
+                      0.083,
+                      0.232,
+                      0.338,
+                      0.261
+                    ]
+                  },
+                  "models": {
+                    "status": "readable",
+                    "value": "EDU-753",
+                    "line": "覆盖型号： EDU-753",
+                    "bbox": [
+                      0.083,
+                      0.299,
+                      0.287,
+                      0.329
+                    ]
+                  },
+                  "start": {
+                    "status": "readable",
+                    "value": "2029-01-01",
+                    "line": "有效起始日： 2029-01-01",
+                    "bbox": [
+                      0.083,
+                      0.366,
+                      0.332,
+                      0.396
+                    ]
+                  },
+                  "end": {
+                    "status": "readable",
+                    "value": "2029-07-12",
+                    "line": "有效截止日： 2029-07-12",
+                    "bbox": [
+                      0.083,
+                      0.432,
+                      0.332,
+                      0.463
+                    ]
+                  }
+                }
+              }
+            ]
+          }
+        }
+      ],
+      "rule_parameters": {
+        "declaration_field": "package_longest_edge_mm",
+        "threshold_mm": 100
+      },
+      "execution_status": "completed",
+      "latency_ms": 1.54,
+      "call_count": 0,
+      "findings": [
+        {
+          "label": "pass",
+          "code": "requirements_met",
+          "reason": "包装同签字段、证明及有效期满足要求。",
+          "evidence": [
+            {
+              "material_id": "m6f83f5ef9962ad129b652d20409e8bd2",
+              "page_index": 1,
+              "fact": "附签，未见作废标记",
+              "rule_quote": "同一材料中若存在多份重复标签或多页证明文件，应保留全部有效可见证据。同一包装的多份未作废标签存在不同的“材料编号”值，或两份未标注作废的同号证明文件有效期不同，视为材料冲突，判为 ambiguous。清楚标注“作废”的旧标签或旧文件不作为有效证据，也不能单独用于满足要求。",
+              "bbox": [
+                0.465,
+                0.282,
+                0.91,
+                0.446
+              ]
+            },
+            {
+              "material_id": "m6f83f5ef9962ad129b652d20409e8bd2",
+              "page_index": 1,
+              "fact": "型号：EDU-753",
+              "rule_quote": "包装上应清晰展示一个“型号”字段和一个“材料编号”字段。型号经总则规定的型号归一化后，应与商品申报型号一致。材料编号应采用 QLAB- 后接 6 位十进制数字的形式，前缀必须大写；不得缺位、多位或使用相似字母代替数字。",
+              "bbox": [
+                0.476,
+                0.302,
+                0.634,
+                0.33
+              ]
+            },
+            {
+              "material_id": "m6f83f5ef9962ad129b652d20409e8bd2",
+              "page_index": 1,
+              "fact": "材料编号：QLAB-753826",
+              "rule_quote": "包装上应清晰展示一个“型号”字段和一个“材料编号”字段。型号经总则规定的型号归一化后，应与商品申报型号一致。材料编号应采用 QLAB- 后接 6 位十进制数字的形式，前缀必须大写；不得缺位、多位或使用相似字母代替数字。",
+              "bbox": [
+                0.476,
+                0.369,
+                0.728,
+                0.398
+              ]
+            },
+            {
+              "material_id": "m6f83f5ef9962ad129b652d20409e8bd2",
+              "page_index": 1,
+              "fact": "附签，可见附签与包装连接",
+              "rule_quote": "上述两个字段应出现在同一张标签上。包装最长边不小于 100 毫米时，标签应印制或粘贴在外包装上。包装最长边小于 100 毫米时，可使用固定在包装上的附签；实拍图必须同时显示附签与该包装的连接关系。不能仅凭单独附签照片确认符合。包装尺寸只读取申报值，不从照片测量。",
+              "bbox": [
+                0.381,
+                0.294,
+                0.469,
+                0.319
+              ]
+            }
+          ]
+        },
+        {
+          "label": "pass",
+          "code": "requirements_met",
+          "reason": "包装同签字段、证明及有效期满足要求。",
+          "evidence": [
+            {
+              "material_id": "mea46a9b7bc28c8286695db47316bd69a",
+              "page_index": 1,
+              "fact": "证明文件，未见作废标记",
+              "rule_quote": "同一材料中若存在多份重复标签或多页证明文件，应保留全部有效可见证据。同一包装的多份未作废标签存在不同的“材料编号”值，或两份未标注作废的同号证明文件有效期不同，视为材料冲突，判为 ambiguous。清楚标注“作废”的旧标签或旧文件不作为有效证据，也不能单独用于满足要求。",
+              "bbox": [
+                0.073,
+                0.213,
+                0.778,
+                0.512
+              ]
+            },
+            {
+              "material_id": "mea46a9b7bc28c8286695db47316bd69a",
+              "page_index": 1,
+              "fact": "材料编号： QLAB-753826",
+              "rule_quote": "证明文件应具有“材料编号”“覆盖型号”“有效起始日”“有效截止日”四个字段。材料编号应与包装或符合第 2 项要求的附签上的编号一致。覆盖型号可以列出多个完整型号，必须包含申报型号；不接受通配符、系列简称或外观相似替代。型号比较按总则执行。",
+              "bbox": [
+                0.083,
+                0.232,
+                0.338,
+                0.261
+              ]
+            },
+            {
+              "material_id": "mea46a9b7bc28c8286695db47316bd69a",
+              "page_index": 1,
+              "fact": "覆盖型号： EDU-753",
+              "rule_quote": "证明文件应具有“材料编号”“覆盖型号”“有效起始日”“有效截止日”四个字段。材料编号应与包装或符合第 2 项要求的附签上的编号一致。覆盖型号可以列出多个完整型号，必须包含申报型号；不接受通配符、系列简称或外观相似替代。型号比较按总则执行。",
+              "bbox": [
+                0.083,
+                0.299,
+                0.287,
+                0.329
+              ]
+            },
+            {
+              "material_id": "mea46a9b7bc28c8286695db47316bd69a",
+              "page_index": 1,
+              "fact": "有效起始日： 2029-01-01",
+              "rule_quote": "有效起始日不得晚于有效截止日，审核基准日期应位于该有效期间内，包含起止日。缺失日期、非法日期或已经明确超出有效期间，均属于不符合要求；已提交文件中的日期因图像质量无法读清时，按证据不足处理。",
+              "bbox": [
+                0.083,
+                0.366,
+                0.332,
+                0.396
+              ]
+            },
+            {
+              "material_id": "mea46a9b7bc28c8286695db47316bd69a",
+              "page_index": 1,
+              "fact": "有效截止日： 2029-07-12",
+              "rule_quote": "有效起始日不得晚于有效截止日，审核基准日期应位于该有效期间内，包含起止日。缺失日期、非法日期或已经明确超出有效期间，均属于不符合要求；已提交文件中的日期因图像质量无法读清时，按证据不足处理。",
+              "bbox": [
+                0.083,
+                0.432,
+                0.332,
+                0.463
+              ]
+            }
+          ]
+        },
+        {
+          "label": "pass",
+          "code": "observation",
+          "reason": "已核验可见标签或证明字段。",
+          "evidence": [
+            {
+              "material_id": "m6f83f5ef9962ad129b652d20409e8bd2",
+              "page_index": 1,
+              "fact": "附签，未见作废标记",
+              "rule_quote": "同一材料中若存在多份重复标签或多页证明文件，应保留全部有效可见证据。同一包装的多份未作废标签存在不同的“材料编号”值，或两份未标注作废的同号证明文件有效期不同，视为材料冲突，判为 ambiguous。清楚标注“作废”的旧标签或旧文件不作为有效证据，也不能单独用于满足要求。",
+              "bbox": [
+                0.465,
+                0.282,
+                0.91,
+                0.446
+              ]
+            },
+            {
+              "material_id": "m6f83f5ef9962ad129b652d20409e8bd2",
+              "page_index": 1,
+              "fact": "型号：EDU-753",
+              "rule_quote": "包装上应清晰展示一个“型号”字段和一个“材料编号”字段。型号经总则规定的型号归一化后，应与商品申报型号一致。材料编号应采用 QLAB- 后接 6 位十进制数字的形式，前缀必须大写；不得缺位、多位或使用相似字母代替数字。",
+              "bbox": [
+                0.476,
+                0.302,
+                0.634,
+                0.33
+              ]
+            },
+            {
+              "material_id": "m6f83f5ef9962ad129b652d20409e8bd2",
+              "page_index": 1,
+              "fact": "材料编号：QLAB-753826",
+              "rule_quote": "包装上应清晰展示一个“型号”字段和一个“材料编号”字段。型号经总则规定的型号归一化后，应与商品申报型号一致。材料编号应采用 QLAB- 后接 6 位十进制数字的形式，前缀必须大写；不得缺位、多位或使用相似字母代替数字。",
+              "bbox": [
+                0.476,
+                0.369,
+                0.728,
+                0.398
+              ]
+            },
+            {
+              "material_id": "m6f83f5ef9962ad129b652d20409e8bd2",
+              "page_index": 1,
+              "fact": "附签，可见附签与包装连接",
+              "rule_quote": "上述两个字段应出现在同一张标签上。包装最长边不小于 100 毫米时，标签应印制或粘贴在外包装上。包装最长边小于 100 毫米时，可使用固定在包装上的附签；实拍图必须同时显示附签与该包装的连接关系。不能仅凭单独附签照片确认符合。包装尺寸只读取申报值，不从照片测量。",
+              "bbox": [
+                0.381,
+                0.294,
+                0.469,
+                0.319
+              ]
+            }
+          ]
+        },
+        {
+          "label": "pass",
+          "code": "observation",
+          "reason": "已核验可见标签或证明字段。",
+          "evidence": [
+            {
+              "material_id": "mea46a9b7bc28c8286695db47316bd69a",
+              "page_index": 1,
+              "fact": "证明文件，未见作废标记",
+              "rule_quote": "同一材料中若存在多份重复标签或多页证明文件，应保留全部有效可见证据。同一包装的多份未作废标签存在不同的“材料编号”值，或两份未标注作废的同号证明文件有效期不同，视为材料冲突，判为 ambiguous。清楚标注“作废”的旧标签或旧文件不作为有效证据，也不能单独用于满足要求。",
+              "bbox": [
+                0.073,
+                0.213,
+                0.778,
+                0.512
+              ]
+            },
+            {
+              "material_id": "mea46a9b7bc28c8286695db47316bd69a",
+              "page_index": 1,
+              "fact": "材料编号： QLAB-753826",
+              "rule_quote": "证明文件应具有“材料编号”“覆盖型号”“有效起始日”“有效截止日”四个字段。材料编号应与包装或符合第 2 项要求的附签上的编号一致。覆盖型号可以列出多个完整型号，必须包含申报型号；不接受通配符、系列简称或外观相似替代。型号比较按总则执行。",
+              "bbox": [
+                0.083,
+                0.232,
+                0.338,
+                0.261
+              ]
+            },
+            {
+              "material_id": "mea46a9b7bc28c8286695db47316bd69a",
+              "page_index": 1,
+              "fact": "覆盖型号： EDU-753",
+              "rule_quote": "证明文件应具有“材料编号”“覆盖型号”“有效起始日”“有效截止日”四个字段。材料编号应与包装或符合第 2 项要求的附签上的编号一致。覆盖型号可以列出多个完整型号，必须包含申报型号；不接受通配符、系列简称或外观相似替代。型号比较按总则执行。",
+              "bbox": [
+                0.083,
+                0.299,
+                0.287,
+                0.329
+              ]
+            },
+            {
+              "material_id": "mea46a9b7bc28c8286695db47316bd69a",
+              "page_index": 1,
+              "fact": "有效起始日： 2029-01-01",
+              "rule_quote": "有效起始日不得晚于有效截止日，审核基准日期应位于该有效期间内，包含起止日。缺失日期、非法日期或已经明确超出有效期间，均属于不符合要求；已提交文件中的日期因图像质量无法读清时，按证据不足处理。",
+              "bbox": [
+                0.083,
+                0.366,
+                0.332,
+                0.396
+              ]
+            },
+            {
+              "material_id": "mea46a9b7bc28c8286695db47316bd69a",
+              "page_index": 1,
+              "fact": "有效截止日： 2029-07-12",
+              "rule_quote": "有效起始日不得晚于有效截止日，审核基准日期应位于该有效期间内，包含起止日。缺失日期、非法日期或已经明确超出有效期间，均属于不符合要求；已提交文件中的日期因图像质量无法读清时，按证据不足处理。",
+              "bbox": [
+                0.083,
+                0.432,
+                0.332,
+                0.463
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "audit_unit_id": "same-page-repeat-v31",
+      "rule_id": "B001",
+      "rule_version": "3.1",
+      "trace_id": "f8c5b346b0fb43c2aac170c998490ed4",
+      "artifact_version": "sha256:92c51fa76d7f483000531865d7dd4cfd1304d6a75fe0100d5b3322de21cb45d3",
+      "model": "gpt-6.1-terra",
+      "calls": [
+        {
+          "material_id": "m6f83f5ef9962ad129b652d20409e8bd2",
+          "page_index": 1,
+          "model": "gpt-6.1-terra",
+          "rule_id": "B001",
+          "rule_version": "3.1",
+          "image_sha256": "3a3e9eb4bc4a2a10981b23799d4ca30110bb74ae604fcf118f3a25833b8fa68d",
+          "call_count": 0,
+          "usage": null,
+          "request_ms": null,
+          "cache_hit": true,
+          "status": "completed",
+          "cache_key": "6a4a38606c424314a692b6a46b0f6fe62fa9c7284eb336329a4af4c2865ab9f9"
+        },
+        {
+          "material_id": "mea46a9b7bc28c8286695db47316bd69a",
+          "page_index": 1,
+          "model": "gpt-6.1-terra",
+          "rule_id": "B001",
+          "rule_version": "3.1",
+          "image_sha256": "7cd2a74f3c93a9e8ae23c9ca74013cbb673a2f2dc291327cc8d1a34a0e6091cf",
+          "call_count": 0,
+          "usage": null,
+          "request_ms": null,
+          "cache_hit": true,
+          "status": "completed",
+          "cache_key": "83652c61b1b2b3fba5a2cdbc41e00764af67cd848a06b944e98b9c63ab60228c"
+        }
+      ],
+      "observations": [
+        {
+          "material_id": "m6f83f5ef9962ad129b652d20409e8bd2",
+          "page_index": 1,
+          "facts": {
+            "coverage": "complete",
+            "region": [
+              0.049,
+              0.083,
+              0.952,
+              0.923
+            ],
+            "objects": [
+              {
+                "kind": "label",
+                "coverage": "complete",
+                "bbox": [
+                  0.465,
+                  0.282,
+                  0.91,
+                  0.446
+                ],
+                "validity": "active",
+                "validity_bbox": null,
+                "fields": {
+                  "model": {
+                    "status": "readable",
+                    "value": "EDU-753",
+                    "line": "型号：EDU-753",
+                    "bbox": [
+                      0.476,
+                      0.302,
+                      0.634,
+                      0.33
+                    ]
+                  },
+                  "number": {
+                    "status": "readable",
+                    "value": "QLAB-753826",
+                    "line": "材料编号：QLAB-753826",
+                    "bbox": [
+                      0.476,
+                      0.369,
+                      0.728,
+                      0.398
+                    ]
+                  }
+                },
+                "carrier": "tag",
+                "connection": "attached",
+                "connection_bbox": [
+                  0.381,
+                  0.294,
+                  0.469,
+                  0.319
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "material_id": "mea46a9b7bc28c8286695db47316bd69a",
+          "page_index": 1,
+          "facts": {
+            "coverage": "complete",
+            "region": [
+              0.049,
+              0.083,
+              0.952,
+              0.922
+            ],
+            "objects": [
+              {
+                "kind": "certificate",
+                "coverage": "complete",
+                "bbox": [
+                  0.073,
+                  0.213,
+                  0.778,
+                  0.512
+                ],
+                "validity": "active",
+                "validity_bbox": null,
+                "fields": {
+                  "number": {
+                    "status": "readable",
+                    "value": "QLAB-753826",
+                    "line": "材料编号： QLAB-753826",
+                    "bbox": [
+                      0.083,
+                      0.232,
+                      0.338,
+                      0.261
+                    ]
+                  },
+                  "models": {
+                    "status": "readable",
+                    "value": "EDU-753",
+                    "line": "覆盖型号： EDU-753",
+                    "bbox": [
+                      0.083,
+                      0.299,
+                      0.287,
+                      0.329
+                    ]
+                  },
+                  "start": {
+                    "status": "readable",
+                    "value": "2029-01-01",
+                    "line": "有效起始日： 2029-01-01",
+                    "bbox": [
+                      0.083,
+                      0.366,
+                      0.332,
+                      0.396
+                    ]
+                  },
+                  "end": {
+                    "status": "readable",
+                    "value": "2029-07-12",
+                    "line": "有效截止日： 2029-07-12",
+                    "bbox": [
+                      0.083,
+                      0.432,
+                      0.332,
+                      0.463
+                    ]
+                  }
+                }
+              }
+            ]
+          }
+        }
+      ],
+      "rule_parameters": {
+        "declaration_field": "package_longest_edge_mm",
+        "threshold_mm": 80
+      },
+      "execution_status": "completed",
+      "latency_ms": 1.26,
+      "call_count": 0,
+      "findings": [
+        {
+          "label": "reject",
+          "code": "tag_above_size_limit",
+          "reason": "申报最长边 90 mm 达到 80 mm 阈值，字段须位于外包装。",
+          "evidence": [
+            {
+              "material_id": "m6f83f5ef9962ad129b652d20409e8bd2",
+              "page_index": 1,
+              "fact": "附签，可见附签与包装连接",
+              "rule_quote": "上述两个字段应出现在同一张标签上。包装最长边不小于 80 毫米时，标签应印制或粘贴在外包装上。包装最长边小于 80 毫米时，可使用固定在包装上的附签；实拍图必须同时显示附签与该包装的连接关系。不能仅凭单独附签照片确认符合。包装尺寸只读取申报值，不从照片测量。",
+              "bbox": [
+                0.381,
+                0.294,
+                0.469,
+                0.319
+              ]
+            }
+          ]
+        },
+        {
+          "label": "pass",
+          "code": "observation",
+          "reason": "已核验可见标签或证明字段。",
+          "evidence": [
+            {
+              "material_id": "m6f83f5ef9962ad129b652d20409e8bd2",
+              "page_index": 1,
+              "fact": "附签，未见作废标记",
+              "rule_quote": "同一材料中若存在多份重复标签或多页证明文件，应保留全部有效可见证据。同一包装的多份未作废标签存在不同的“材料编号”值，或两份未标注作废的同号证明文件有效期不同，视为材料冲突，判为 ambiguous。清楚标注“作废”的旧标签或旧文件不作为有效证据，也不能单独用于满足要求。",
+              "bbox": [
+                0.465,
+                0.282,
+                0.91,
+                0.446
+              ]
+            },
+            {
+              "material_id": "m6f83f5ef9962ad129b652d20409e8bd2",
+              "page_index": 1,
+              "fact": "型号：EDU-753",
+              "rule_quote": "包装上应清晰展示一个“型号”字段和一个“材料编号”字段。型号经总则规定的型号归一化后，应与商品申报型号一致。材料编号应采用 QLAB- 后接 6 位十进制数字的形式，前缀必须大写；不得缺位、多位或使用相似字母代替数字。",
+              "bbox": [
+                0.476,
+                0.302,
+                0.634,
+                0.33
+              ]
+            },
+            {
+              "material_id": "m6f83f5ef9962ad129b652d20409e8bd2",
+              "page_index": 1,
+              "fact": "材料编号：QLAB-753826",
+              "rule_quote": "包装上应清晰展示一个“型号”字段和一个“材料编号”字段。型号经总则规定的型号归一化后，应与商品申报型号一致。材料编号应采用 QLAB- 后接 6 位十进制数字的形式，前缀必须大写；不得缺位、多位或使用相似字母代替数字。",
+              "bbox": [
+                0.476,
+                0.369,
+                0.728,
+                0.398
+              ]
+            },
+            {
+              "material_id": "m6f83f5ef9962ad129b652d20409e8bd2",
+              "page_index": 1,
+              "fact": "附签，可见附签与包装连接",
+              "rule_quote": "上述两个字段应出现在同一张标签上。包装最长边不小于 80 毫米时，标签应印制或粘贴在外包装上。包装最长边小于 80 毫米时，可使用固定在包装上的附签；实拍图必须同时显示附签与该包装的连接关系。不能仅凭单独附签照片确认符合。包装尺寸只读取申报值，不从照片测量。",
+              "bbox": [
+                0.381,
+                0.294,
+                0.469,
+                0.319
+              ]
+            }
+          ]
+        },
+        {
+          "label": "pass",
+          "code": "observation",
+          "reason": "已核验可见标签或证明字段。",
+          "evidence": [
+            {
+              "material_id": "mea46a9b7bc28c8286695db47316bd69a",
+              "page_index": 1,
+              "fact": "证明文件，未见作废标记",
+              "rule_quote": "同一材料中若存在多份重复标签或多页证明文件，应保留全部有效可见证据。同一包装的多份未作废标签存在不同的“材料编号”值，或两份未标注作废的同号证明文件有效期不同，视为材料冲突，判为 ambiguous。清楚标注“作废”的旧标签或旧文件不作为有效证据，也不能单独用于满足要求。",
+              "bbox": [
+                0.073,
+                0.213,
+                0.778,
+                0.512
+              ]
+            },
+            {
+              "material_id": "mea46a9b7bc28c8286695db47316bd69a",
+              "page_index": 1,
+              "fact": "材料编号： QLAB-753826",
+              "rule_quote": "证明文件应具有“材料编号”“覆盖型号”“有效起始日”“有效截止日”四个字段。材料编号应与包装或符合第 2 项要求的附签上的编号一致。覆盖型号可以列出多个完整型号，必须包含申报型号；不接受通配符、系列简称或外观相似替代。型号比较按总则执行。",
+              "bbox": [
+                0.083,
+                0.232,
+                0.338,
+                0.261
+              ]
+            },
+            {
+              "material_id": "mea46a9b7bc28c8286695db47316bd69a",
+              "page_index": 1,
+              "fact": "覆盖型号： EDU-753",
+              "rule_quote": "证明文件应具有“材料编号”“覆盖型号”“有效起始日”“有效截止日”四个字段。材料编号应与包装或符合第 2 项要求的附签上的编号一致。覆盖型号可以列出多个完整型号，必须包含申报型号；不接受通配符、系列简称或外观相似替代。型号比较按总则执行。",
+              "bbox": [
+                0.083,
+                0.299,
+                0.287,
+                0.329
+              ]
+            },
+            {
+              "material_id": "mea46a9b7bc28c8286695db47316bd69a",
+              "page_index": 1,
+              "fact": "有效起始日： 2029-01-01",
+              "rule_quote": "有效起始日不得晚于有效截止日，审核基准日期应位于该有效期间内，包含起止日。缺失日期、非法日期或已经明确超出有效期间，均属于不符合要求；已提交文件中的日期因图像质量无法读清时，按证据不足处理。",
+              "bbox": [
+                0.083,
+                0.366,
+                0.332,
+                0.396
+              ]
+            },
+            {
+              "material_id": "mea46a9b7bc28c8286695db47316bd69a",
+              "page_index": 1,
+              "fact": "有效截止日： 2029-07-12",
+              "rule_quote": "有效起始日不得晚于有效截止日，审核基准日期应位于该有效期间内，包含起止日。缺失日期、非法日期或已经明确超出有效期间，均属于不符合要求；已提交文件中的日期因图像质量无法读清时，按证据不足处理。",
+              "bbox": [
+                0.083,
+                0.432,
+                0.332,
+                0.463
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "labels": [
+    "pass",
+    "reject",
+    "pass",
+    "reject"
+  ],
+  "paid_api_calls": 0
+}

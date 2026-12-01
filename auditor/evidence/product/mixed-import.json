@@ -1,0 +1,11 @@
+{
+  "id": "0e95705b7a1440a5be5fe78ac504a50e",
+  "imported": 2,
+  "issues": [
+    {
+      "line": 2,
+      "code": "invalid_rule",
+      "reason": "Malformed JSON"
+    }
+  ]
+}

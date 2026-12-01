@@ -1,0 +1,5901 @@
+{
+  "advanced": {
+    "u14129f61966bfaacbad5c11c46f15163": {
+      "source": "archived_real_response",
+      "image_sha256": [
+        "7352dfd9ca77f64e7d4e41c5bdcf1443b1013b44c935407f1a909f1113f77930",
+        "03f16b4459b54dc3c02b957227255d5d75d9bf176388e0efe811607a2b5b4934"
+      ],
+      "response": "{\"label\":\"reject\",\"applicability\":\"applicable\",\"reason_code\":\"weight_difference_exceeds_1_percent\",\"reason\":\"正面标称重量为742.5 g，背面为750 g；两值均大于零，差值为7.5 g，较大值的1%为7.5 g。按规则恰好1%允许，故该组读数本身满足差值要求，应判pass。\",\"evidence\":[{\"material_id\":\"md3d4e23c8e67dd4ad1441c751bd28b83\",\"page_index\":1,\"fact\":\"包装正面标称重量为742.5 g。\",\"rule_quote\":\"包装正面与背面标称重量换算为 g 后，相差不得超过较大值的 1%。\"},{\"material_id\":\"m1b6c1f3622616109dcc0f7987ff90e25\",\"page_index\":1,\"fact\":\"包装背面标称重量为750 g。\",\"rule_quote\":\"两个值均须大于零，恰好 1% 允许。\"}],\"weights\":[{\"material_id\":\"md3d4e23c8e67dd4ad1441c751bd28b83\",\"page_index\":1,\"value\":\"742.5\",\"unit\":\"g\",\"bbox\":[0.08,0.21,0.9,0.29]},{\"material_id\":\"m1b6c1f3622616109dcc0f7987ff90e25\",\"page_index\":1,\"value\":\"750\",\"unit\":\"g\",\"bbox\":[0.08,0.21,0.9,0.29]}]}",
+      "expected_identity": {
+        "rule_id": "R041",
+        "rule_version": "3.0",
+        "rule_text": "包装正面与背面标称重量换算为 g 后，相差不得超过较大值的 1%。两个值均须大于零，恰好 1% 允许。"
+      }
+    },
+    "u17f44a82b05c59f1e26fa8ae1db5b87f": {
+      "source": "archived_real_response",
+      "image_sha256": [
+        "ee7ec3cd72553668abc4f7bd78b4af6a60207de3ae07fad1a5aeac988241c74e",
+        "4312d6fc6c5d4fed8e58dd132b7c74b790d851a6d79820c6e14904577a6d4f6e"
+      ],
+      "response": "{\"label\":\"ambiguous\",\"applicability\":\"applicable\",\"reason_code\":\"supplement_identity_uncertain\",\"reason\":\"两张材料均为指定的正面照片。第一张型号字段被可见遮挡物覆盖，需由同一字段的无遮挡补充视图补足。第二张型号可读为 EDU-753，材料编号与第一张均为 QLAB-753826，但该编号只能确认材料锚点一致，不能单独确认第二张是第一张被遮挡型号字段的同一字段补充视图；故无法确定是否满足补图要求。\",\"evidence\":[{\"material_id\":\"mbecbb3adb80ae545e4f87c78c9119afb\",\"page_index\":1,\"fact\":\"正面标签显示“型号：”，其值区域被灰色遮挡块覆盖；材料编号可读为 QLAB-753826。\",\"rule_quote\":\"待核验字段在主视图被可见遮挡物覆盖时，须提供同一字段无遮挡的补充视图。\"},{\"material_id\":\"m74eedcc88b79f802cc76e4a2997e5d5b\",\"page_index\":1,\"fact\":\"正面标签型号可读为 EDU-753，材料编号可读为 QLAB-753826。\",\"rule_quote\":\"补图是否同一字段不能确认判为 ambiguous。\"}],\"occlusion_pages\":[{\"material_id\":\"mbecbb3adb80ae545e4f87c78c9119afb\",\"page_index\":1,\"target\":{\"status\":\"occluded\",\"value\":null,\"bbox\":[0.157,0.217,0.247,0.247]},\"anchors\":[{\"name\":\"材料编号\",\"status\":\"readable\",\"value\":\"QLAB-753826\",\"bbox\":[0.201,0.308,0.342,0.31]}]},{\"material_id\":\"m74eedcc88b79f802cc76e4a2997e5d5b\",\"page_index\":1,\"target\":{\"status\":\"readable\",\"value\":\"EDU-753\",\"bbox\":[0.157,0.217,0.249,0.246]},\"anchors\":[{\"name\":\"材料编号\",\"status\":\"readable\",\"value\":\"QLAB-753826\",\"bbox\":[0.201,0.308,0.342,0.31]}]}]}",
+      "expected_identity": {
+        "rule_id": "R005",
+        "rule_version": "3.0",
+        "rule_text": "待核验字段在主视图被可见遮挡物覆盖时，须提供同一字段无遮挡的补充视图。已明确遮挡且未补图判为 reject；补图是否同一字段不能确认判为 ambiguous。"
+      }
+    },
+    "u4681920aca631b890823a1ccc9cf268d": {
+      "source": "archived_real_response",
+      "image_sha256": [
+        "cbc4d17698f072499c1a7a2812307217667f347664b4d1b52abcd04b33ba5818"
+      ],
+      "response": "{\n  \"label\": \"pass\",\n  \"applicability\": \"applicable\",\n  \"reason_code\": \"requirement_met\",\n  \"reason\": \"申报语言模式为中文，材料正面可见完整文案“保持干燥”，符合规则要求。\",\n  \"evidence\": [\n    {\n      \"material_id\": \"m8e598ba7d07396e6e4c2b42d26dfbe2d\",\n      \"page_index\": 1,\n      \"fact\": \"包装正面可见“保持干燥”。\",\n      \"rule_quote\": \"language_mode 为中文时须有“保持干燥”；\"\n    }\n  ],\n  \"text_pages\": [\n    {\n      \"material_id\": \"m8e598ba7d07396e6e4c2b42d26dfbe2d\",\n      \"page_index\": 1,\n      \"complete\": true,\n      \"bbox\": [0.049, 0.141, 0.952, 0.923],\n      \"lines\": [\n        {\n          \"text\": \"保持干燥\",\n          \"bbox\": [0.09, 0.216, 0.179, 0.245]\n        }\n      ]\n    }\n  ]\n}",
+      "expected_identity": {
+        "rule_id": "R035",
+        "rule_version": "3.0",
+        "rule_text": "language_mode 为中文时须有“保持干燥”；为英文时须有“Keep dry”；为双语时两句都须有。英文大小写按原文精确比较。"
+      }
+    },
+    "udb77849a47a9fb5b8717a3c06cd7c62e": {
+      "source": "archived_real_response",
+      "image_sha256": [
+        "76a541bafdc1975777fcf145fce4873737fd3403ff32ca4344e84789402eec8c"
+      ],
+      "response": "{\"label\":\"ambiguous\",\"applicability\":\"unknown\",\"reason_code\":\"undefined_size_threshold\",\"reason\":\"商品申报为练习盒，最长边为35 mm，但R060未定义“较小”的尺寸范围或判别方法，因此无法确定本商品适用附签例外还是须将型号放在外包装。图中外包装正面可见“型号：EDU-753”；该事实无法消解决定性适用条件的未知。\",\"evidence\":[{\"material_id\":\"m2ad6bbcfeaa7e45f4d33fb56b62d6b9e\",\"page_index\":1,\"fact\":\"模拟实拍的标准正面视图中，外包装有可读字段“型号：EDU-753”。\",\"rule_quote\":\"较小的练习盒可以把型号放在附签上，其他练习盒须把型号放在外包装。\"},{\"material_id\":\"m2ad6bbcfeaa7e45f4d33fb56b62d6b9e\",\"page_index\":1,\"fact\":\"申报最长边为35 mm；规则未给出可据此判断“较小”的范围或方法。\",\"rule_quote\":\"本规则及任务附件未定义“较小”的尺寸范围或判别方法。\"}],\"model_pages\":[{\"material_id\":\"m2ad6bbcfeaa7e45f4d33fb56b62d6b9e\",\"page_index\":1,\"package\":{\"status\":\"readable\",\"field_name\":\"型号\",\"value\":\"EDU-753\",\"bbox\":[0.1083,0.1713,0.2556,0.2222]},\"tag\":{\"status\":\"not_shown\",\"field_name\":null,\"value\":null,\"bbox\":null}}]}",
+      "expected_identity": {
+        "rule_id": "R060",
+        "rule_version": "3.0",
+        "rule_text": "较小的练习盒可以把型号放在附签上，其他练习盒须把型号放在外包装。本规则及任务附件未定义“较小”的尺寸范围或判别方法。"
+      }
+    },
+    "ud44e8c596056467ca54e3aafeaa127e5": {
+      "source": "archived_real_response",
+      "response": "{\"parameter_facts\":[{\"field\":\"ratio\",\"status\":\"readable\",\"value\":\"50\",\"unit\":\"%\",\"name\":\"填充物甲\",\"material_id\":\"m5b1b5e611a8e411f8baf17f6d5dee0f5\",\"page_index\":1,\"bbox\":[0.115,0.356,0.536,0.458]},{\"field\":\"ratio\",\"status\":\"readable\",\"value\":\"50\",\"unit\":\"%\",\"name\":\"填充物乙\",\"material_id\":\"m5b1b5e611a8e411f8baf17f6d5dee0f5\",\"page_index\":1,\"bbox\":[0.115,0.546,0.536,0.648]},{\"field\":\"ratio\",\"status\":\"readable\",\"value\":\"0\",\"unit\":\"%\",\"name\":\"填充物丙\",\"material_id\":\"m5b1b5e611a8e411f8baf17f6d5dee0f5\",\"page_index\":1,\"bbox\":[0.115,0.735,0.505,0.837]}]}",
+      "image_sha256": [
+        "41cbe453498f08da5b2581a25fd7ff576a356927c2ffa4efa402dc710731f253"
+      ],
+      "expected_identity": {
+        "rule_id": "R040",
+        "rule_version": "3.0",
+        "rule_text": "包装声明的三类练习填充物百分比须均在 0 至 100 之间，且合计恰好为 100%。不允许把缺失值当作零。"
+      }
+    },
+    "uee70b6bb87f647429bd4256fe355a885": {
+      "source": "archived_real_response",
+      "response": "{\"parameter_facts\":[{\"field\":\"ratio\",\"status\":\"readable\",\"value\":\"50%\",\"unit\":\"%\",\"name\":\"填充物甲\",\"material_id\":\"m02899c4ba0664e16ac64a1ef178c74af\",\"page_index\":1,\"bbox\":[0.116,0.359,0.528,0.454]},{\"field\":\"ratio\",\"status\":\"readable\",\"value\":\"50%\",\"unit\":\"%\",\"name\":\"填充物乙\",\"material_id\":\"m02899c4ba0664e16ac64a1ef178c74af\",\"page_index\":1,\"bbox\":[0.116,0.557,0.528,0.65]},{\"field\":\"ratio\",\"status\":\"unreadable\",\"value\":null,\"unit\":null,\"name\":\"填充物丙\",\"material_id\":\"m02899c4ba0664e16ac64a1ef178c74af\",\"page_index\":1,\"bbox\":[0.116,0.741,0.521,0.854]}]}",
+      "image_sha256": [
+        "47e5328d3351719fd6232576c602567412b041f827b9d5c200dfa6142e45c87e"
+      ],
+      "expected_identity": {
+        "rule_id": "R040",
+        "rule_version": "3.0",
+        "rule_text": "包装声明的三类练习填充物百分比须均在 0 至 100 之间，且合计恰好为 100%。不允许把缺失值当作零。"
+      }
+    },
+    "u12dda2fb08df4f368719960dcae29034": {
+      "source": "archived_real_response",
+      "response": "{\"certificate_facts\":[{\"material_id\":\"mb845411ecce1535d858b5521\",\"page_index\":1,\"first_page\":\"no\",\"fields\":{\"home_number\":{\"status\":\"missing\",\"value\":null,\"bbox\":[0.035,0.075,0.967,0.86]}}},{\"material_id\":\"m0a2a89d6d23205d032ebf061\",\"page_index\":1,\"first_page\":\"yes\",\"fields\":{\"home_number\":{\"status\":\"missing\",\"value\":null,\"bbox\":[0.035,0.075,0.967,0.86]}}}]}",
+      "image_sha256": [
+        "0a1a2ea32c070bc73071773bfe50d8349c8cfc7d2738aa9f3d77df745047abe5",
+        "7360c5fe7033cd8ca7b95ed2df259069ab98ea741cf5183bcbb6debc8151f6eb"
+      ],
+      "expected_identity": {
+        "rule_id": "R043",
+        "rule_version": "3.0",
+        "rule_text": "证明文件首页须有非空“材料编号”字段。不能用文件名、二维码或页脚流水号替代首页字段。"
+      }
+    },
+    "u5c3f07605bcf130f5e7c7b910dba8682": {
+      "source": "archived_real_response",
+      "response": "{\"certificate_facts\":[{\"material_id\":\"m1803ea72e1ef4c4b2efecea7f96ce671\",\"page_index\":1,\"fields\":{\"issued\":{\"status\":\"readable\",\"value\":\"2029-01-01\",\"bbox\":[0.09,0.194,0.283,0.245]},\"start\":{\"status\":\"readable\",\"value\":\"2029-01-01\",\"bbox\":[0.09,0.267,0.336,0.317]},\"end\":{\"status\":\"readable\",\"value\":\"2029-12-31\",\"bbox\":[0.09,0.337,0.336,0.387]}}}]}",
+      "image_sha256": [
+        "5ab3788e0059334c654fa37102b7666874393f2ce61525210672c33286f4630f"
+      ],
+      "expected_identity": {
+        "rule_id": "R048",
+        "rule_version": "3.0",
+        "rule_text": "任务提供撤回日期的证明文件，在审核基准日期早于撤回日时可继续按有效期判断；在撤回日当天及之后判为 reject。撤回日合法但早于签发日则判为 ambiguous。"
+      }
+    },
+    "fixture-037-equal": {
+      "source": "synthetic_facts",
+      "image_sha256": [
+        "f20181d347f313026944e413ca12b591894249825b45ecfeed9c657f342bd1c3"
+      ],
+      "response": {
+        "parameter_facts": [
+          {
+            "material_id": "m-037-equal-1",
+            "page_index": 1,
+            "value": "1",
+            "unit": "L",
+            "bbox": [
+              0.0625,
+              0.268,
+              0.2833333333333333,
+              0.348
+            ],
+            "field": "capacity",
+            "status": "readable"
+          }
+        ]
+      },
+      "expected_identity": {
+        "rule_id": "R037",
+        "rule_version": "3.0",
+        "rule_text": "包装容量与 declared_capacity_ml 须一致，允许 1 L 等于 1000 mL 的换算，不允许其他单位或额外误差。"
+      }
+    },
+    "fixture-037-last-digit": {
+      "source": "synthetic_facts",
+      "image_sha256": [
+        "b6516b898d01af13a2280c1b78d1d8dfecaaf927ccba79d7e59d65c115180e94"
+      ],
+      "response": {
+        "parameter_facts": [
+          {
+            "material_id": "m-037-last-digit-1",
+            "page_index": 1,
+            "value": "1000.00001",
+            "unit": "mL",
+            "bbox": [
+              0.0625,
+              0.268,
+              0.471875,
+              0.348
+            ],
+            "field": "capacity",
+            "status": "readable"
+          }
+        ]
+      },
+      "expected_identity": {
+        "rule_id": "R037",
+        "rule_version": "3.0",
+        "rule_text": "包装容量与 declared_capacity_ml 须一致，允许 1 L 等于 1000 mL 的换算，不允许其他单位或额外误差。"
+      }
+    },
+    "fixture-037-wrong-unit": {
+      "source": "synthetic_facts",
+      "image_sha256": [
+        "415819c4f3009da906012e65bf59b33f9ec2a66b29fe65e245600f13441c005c"
+      ],
+      "response": {
+        "parameter_facts": [
+          {
+            "material_id": "m-037-wrong-unit-1",
+            "page_index": 1,
+            "value": "1000",
+            "unit": "cL",
+            "bbox": [
+              0.0625,
+              0.268,
+              0.35625,
+              0.348
+            ],
+            "field": "capacity",
+            "status": "readable"
+          }
+        ]
+      },
+      "expected_identity": {
+        "rule_id": "R037",
+        "rule_version": "3.0",
+        "rule_text": "包装容量与 declared_capacity_ml 须一致，允许 1 L 等于 1000 mL 的换算，不允许其他单位或额外误差。"
+      }
+    },
+    "fixture-037-no-declaration": {
+      "source": "synthetic_facts",
+      "image_sha256": [
+        "09556951299777db622d09ee6ed9a65d8f9005e4061e23f1afdaeb9c550cf48c"
+      ],
+      "response": {
+        "parameter_facts": [
+          {
+            "material_id": "m-037-no-declaration-1",
+            "page_index": 1,
+            "value": "1000",
+            "unit": "mL",
+            "bbox": [
+              0.0625,
+              0.268,
+              0.3697916666666667,
+              0.348
+            ],
+            "field": "capacity",
+            "status": "readable"
+          }
+        ]
+      },
+      "expected_identity": {
+        "rule_id": "R037",
+        "rule_version": "3.0",
+        "rule_text": "包装容量与 declared_capacity_ml 须一致，允许 1 L 等于 1000 mL 的换算，不允许其他单位或额外误差。"
+      }
+    },
+    "fixture-038-equal": {
+      "source": "synthetic_facts",
+      "image_sha256": [
+        "9bdec761408fc1a69a0871fe7273fd7564a97cf580cea126a479d2093bbbab08"
+      ],
+      "response": {
+        "parameter_facts": [
+          {
+            "material_id": "m-038-equal-1",
+            "page_index": 1,
+            "value": "500",
+            "unit": "g",
+            "bbox": [
+              0.0625,
+              0.268,
+              0.2552083333333333,
+              0.354
+            ],
+            "field": "net",
+            "status": "readable"
+          },
+          {
+            "material_id": "m-038-equal-1",
+            "page_index": 1,
+            "value": "500",
+            "unit": "g",
+            "bbox": [
+              0.0625,
+              0.42,
+              0.2552083333333333,
+              0.506
+            ],
+            "field": "gross",
+            "status": "readable"
+          }
+        ]
+      },
+      "expected_identity": {
+        "rule_id": "R038",
+        "rule_version": "3.0",
+        "rule_text": "包装同时给出的净重和总重须为正数，且净重不大于总重。仅允许 g 与 kg 按 1000 倍换算。"
+      }
+    },
+    "fixture-038-net-larger": {
+      "source": "synthetic_facts",
+      "image_sha256": [
+        "cfbe14b05e811eb8a776948855cb438202b1029565f15911736f7487c6f589b0"
+      ],
+      "response": {
+        "parameter_facts": [
+          {
+            "material_id": "m-038-net-larger-1",
+            "page_index": 1,
+            "value": "501",
+            "unit": "g",
+            "bbox": [
+              0.0625,
+              0.268,
+              0.2552083333333333,
+              0.354
+            ],
+            "field": "net",
+            "status": "readable"
+          },
+          {
+            "material_id": "m-038-net-larger-1",
+            "page_index": 1,
+            "value": "500",
+            "unit": "g",
+            "bbox": [
+              0.0625,
+              0.42,
+              0.2552083333333333,
+              0.506
+            ],
+            "field": "gross",
+            "status": "readable"
+          }
+        ]
+      },
+      "expected_identity": {
+        "rule_id": "R038",
+        "rule_version": "3.0",
+        "rule_text": "包装同时给出的净重和总重须为正数，且净重不大于总重。仅允许 g 与 kg 按 1000 倍换算。"
+      }
+    },
+    "fixture-038-zero": {
+      "source": "synthetic_facts",
+      "image_sha256": [
+        "605dcb7c9a4cf5d6f6eef6aa0a7daad93c84cd57bda3fdecbdf8bb42783e2dea"
+      ],
+      "response": {
+        "parameter_facts": [
+          {
+            "material_id": "m-038-zero-1",
+            "page_index": 1,
+            "value": "0",
+            "unit": "g",
+            "bbox": [
+              0.0625,
+              0.268,
+              0.21770833333333334,
+              0.354
+            ],
+            "field": "net",
+            "status": "readable"
+          },
+          {
+            "material_id": "m-038-zero-1",
+            "page_index": 1,
+            "value": "500",
+            "unit": "g",
+            "bbox": [
+              0.0625,
+              0.42,
+              0.2552083333333333,
+              0.506
+            ],
+            "field": "gross",
+            "status": "readable"
+          }
+        ]
+      },
+      "expected_identity": {
+        "rule_id": "R038",
+        "rule_version": "3.0",
+        "rule_text": "包装同时给出的净重和总重须为正数，且净重不大于总重。仅允许 g 与 kg 按 1000 倍换算。"
+      }
+    },
+    "fixture-038-mixed": {
+      "source": "synthetic_facts",
+      "image_sha256": [
+        "fcc6c33929024f5ee92c89bcdb9cc5f574f2d919ae05a8ed9a03f1d8bdb5990f"
+      ],
+      "response": {
+        "parameter_facts": [
+          {
+            "material_id": "m-038-mixed-1",
+            "page_index": 1,
+            "value": "0.5",
+            "unit": "kg",
+            "bbox": [
+              0.0625,
+              0.268,
+              0.2635416666666667,
+              0.354
+            ],
+            "field": "net",
+            "status": "readable"
+          },
+          {
+            "material_id": "m-038-mixed-1",
+            "page_index": 1,
+            "value": "500",
+            "unit": "g",
+            "bbox": [
+              0.0625,
+              0.42,
+              0.2552083333333333,
+              0.506
+            ],
+            "field": "gross",
+            "status": "readable"
+          }
+        ]
+      },
+      "expected_identity": {
+        "rule_id": "R038",
+        "rule_version": "3.0",
+        "rule_text": "包装同时给出的净重和总重须为正数，且净重不大于总重。仅允许 g 与 kg 按 1000 倍换算。"
+      }
+    },
+    "fixture-038-reversed-role-order": {
+      "source": "synthetic_facts",
+      "image_sha256": [
+        "44fbcbcf3fb121c1ae6d54a4253007bc46e8dd96ee0702340cb290e87245e27e"
+      ],
+      "response": {
+        "parameter_facts": [
+          {
+            "material_id": "m-038-reversed-role-order-1",
+            "page_index": 1,
+            "value": "500",
+            "unit": "g",
+            "bbox": [
+              0.0625,
+              0.268,
+              0.2552083333333333,
+              0.354
+            ],
+            "field": "gross",
+            "status": "readable"
+          },
+          {
+            "material_id": "m-038-reversed-role-order-1",
+            "page_index": 1,
+            "value": "501",
+            "unit": "g",
+            "bbox": [
+              0.0625,
+              0.42,
+              0.2552083333333333,
+              0.506
+            ],
+            "field": "net",
+            "status": "readable"
+          }
+        ]
+      },
+      "expected_identity": {
+        "rule_id": "R038",
+        "rule_version": "3.0",
+        "rule_text": "包装同时给出的净重和总重须为正数，且净重不大于总重。仅允许 g 与 kg 按 1000 倍换算。"
+      }
+    },
+    "fixture-039-lower": {
+      "source": "synthetic_facts",
+      "image_sha256": [
+        "9514267a7b849ff14030f9e2a98c9295baf21f7f8b03786cc703059819da70d7"
+      ],
+      "response": {
+        "parameter_facts": [
+          {
+            "material_id": "m-039-lower-1",
+            "page_index": 1,
+            "value": "100",
+            "unit": "mm",
+            "bbox": [
+              0.0625,
+              0.268,
+              0.3645833333333333,
+              0.348
+            ],
+            "field": "lower",
+            "status": "readable"
+          },
+          {
+            "material_id": "m-039-lower-1",
+            "page_index": 1,
+            "value": "25",
+            "unit": "cm",
+            "bbox": [
+              0.0625,
+              0.42,
+              0.33229166666666665,
+              0.5
+            ],
+            "field": "upper",
+            "status": "readable"
+          }
+        ]
+      },
+      "expected_identity": {
+        "rule_id": "R039",
+        "rule_version": "3.0",
+        "rule_text": "包装声明的可调高度区间须包含 declared_height_cm，区间端点允许等于申报值。只允许 cm 与 mm 按 10 倍换算。"
+      }
+    },
+    "fixture-039-upper": {
+      "source": "synthetic_facts",
+      "image_sha256": [
+        "0a69d102ed83e65912a668e25ba5d43c53ff4c8a43c5e006307fb55a774c5ce1"
+      ],
+      "response": {
+        "parameter_facts": [
+          {
+            "material_id": "m-039-upper-1",
+            "page_index": 1,
+            "value": "10",
+            "unit": "cm",
+            "bbox": [
+              0.0625,
+              0.268,
+              0.33229166666666665,
+              0.348
+            ],
+            "field": "lower",
+            "status": "readable"
+          },
+          {
+            "material_id": "m-039-upper-1",
+            "page_index": 1,
+            "value": "250",
+            "unit": "mm",
+            "bbox": [
+              0.0625,
+              0.42,
+              0.3645833333333333,
+              0.5
+            ],
+            "field": "upper",
+            "status": "readable"
+          }
+        ]
+      },
+      "expected_identity": {
+        "rule_id": "R039",
+        "rule_version": "3.0",
+        "rule_text": "包装声明的可调高度区间须包含 declared_height_cm，区间端点允许等于申报值。只允许 cm 与 mm 按 10 倍换算。"
+      }
+    },
+    "fixture-039-over": {
+      "source": "synthetic_facts",
+      "image_sha256": [
+        "f6dbbc7a2578355b88a5a3b04dd256d81149e2a73c9682366859f6955eea8b4d"
+      ],
+      "response": {
+        "parameter_facts": [
+          {
+            "material_id": "m-039-over-1",
+            "page_index": 1,
+            "value": "100",
+            "unit": "mm",
+            "bbox": [
+              0.0625,
+              0.268,
+              0.3645833333333333,
+              0.348
+            ],
+            "field": "lower",
+            "status": "readable"
+          },
+          {
+            "material_id": "m-039-over-1",
+            "page_index": 1,
+            "value": "25",
+            "unit": "cm",
+            "bbox": [
+              0.0625,
+              0.42,
+              0.33229166666666665,
+              0.5
+            ],
+            "field": "upper",
+            "status": "readable"
+          }
+        ]
+      },
+      "expected_identity": {
+        "rule_id": "R039",
+        "rule_version": "3.0",
+        "rule_text": "包装声明的可调高度区间须包含 declared_height_cm，区间端点允许等于申报值。只允许 cm 与 mm 按 10 倍换算。"
+      }
+    },
+    "fixture-039-partial-known-violation": {
+      "source": "synthetic_facts",
+      "image_sha256": [
+        "4b39896c46feb7955d341d356d111b37f6342b140c5fd2a92fb225bdfdcbb82f"
+      ],
+      "response": {
+        "parameter_facts": [
+          {
+            "material_id": "m-039-partial-known-violation-1",
+            "page_index": 1,
+            "value": "100",
+            "unit": "mm",
+            "bbox": [
+              0.0625,
+              0.268,
+              0.3645833333333333,
+              0.348
+            ],
+            "field": "lower",
+            "status": "readable"
+          }
+        ]
+      },
+      "expected_identity": {
+        "rule_id": "R039",
+        "rule_version": "3.0",
+        "rule_text": "包装声明的可调高度区间须包含 declared_height_cm，区间端点允许等于申报值。只允许 cm 与 mm 按 10 倍换算。"
+      }
+    },
+    "fixture-039-partial-unknown": {
+      "source": "synthetic_facts",
+      "image_sha256": [
+        "c773c428ad266abc925c2e2c378df285284d74fb208153401a5de41305e477b5"
+      ],
+      "response": {
+        "parameter_facts": [
+          {
+            "material_id": "m-039-partial-unknown-1",
+            "page_index": 1,
+            "value": "100",
+            "unit": "mm",
+            "bbox": [
+              0.0625,
+              0.268,
+              0.3645833333333333,
+              0.348
+            ],
+            "field": "lower",
+            "status": "readable"
+          }
+        ]
+      },
+      "expected_identity": {
+        "rule_id": "R039",
+        "rule_version": "3.0",
+        "rule_text": "包装声明的可调高度区间须包含 declared_height_cm，区间端点允许等于申报值。只允许 cm 与 mm 按 10 倍换算。"
+      }
+    },
+    "fixture-040-exact": {
+      "source": "synthetic_facts",
+      "image_sha256": [
+        "f93528aced301a986cb8d31a92e278ac2e1b0c3d89ec1e9371e8ed6547a710c8"
+      ],
+      "response": {
+        "parameter_facts": [
+          {
+            "material_id": "m-040-exact-1",
+            "page_index": 1,
+            "value": "33.23",
+            "unit": "%",
+            "bbox": [
+              0.0625,
+              0.268,
+              0.36875,
+              0.348
+            ],
+            "field": "ratio",
+            "status": "readable",
+            "name": "甲"
+          },
+          {
+            "material_id": "m-040-exact-1",
+            "page_index": 1,
+            "value": "33.33",
+            "unit": "%",
+            "bbox": [
+              0.0625,
+              0.42,
+              0.36875,
+              0.5
+            ],
+            "field": "ratio",
+            "status": "readable",
+            "name": "乙"
+          },
+          {
+            "material_id": "m-040-exact-1",
+            "page_index": 1,
+            "value": "33.44",
+            "unit": "%",
+            "bbox": [
+              0.0625,
+              0.572,
+              0.36875,
+              0.652
+            ],
+            "field": "ratio",
+            "status": "readable",
+            "name": "丙"
+          }
+        ]
+      },
+      "expected_identity": {
+        "rule_id": "R040",
+        "rule_version": "3.0",
+        "rule_text": "包装声明的三类练习填充物百分比须均在 0 至 100 之间，且合计恰好为 100%。不允许把缺失值当作零。"
+      }
+    },
+    "fixture-040-low": {
+      "source": "synthetic_facts",
+      "image_sha256": [
+        "c8c6522cda22919ea570faf87ba1e68e396adf50a91ea5b869c91a4e15cba60a"
+      ],
+      "response": {
+        "parameter_facts": [
+          {
+            "material_id": "m-040-low-1",
+            "page_index": 1,
+            "value": "33.23",
+            "unit": "%",
+            "bbox": [
+              0.0625,
+              0.268,
+              0.36875,
+              0.348
+            ],
+            "field": "ratio",
+            "status": "readable",
+            "name": "甲"
+          },
+          {
+            "material_id": "m-040-low-1",
+            "page_index": 1,
+            "value": "33.33",
+            "unit": "%",
+            "bbox": [
+              0.0625,
+              0.42,
+              0.36875,
+              0.5
+            ],
+            "field": "ratio",
+            "status": "readable",
+            "name": "乙"
+          },
+          {
+            "material_id": "m-040-low-1",
+            "page_index": 1,
+            "value": "33.4399",
+            "unit": "%",
+            "bbox": [
+              0.0625,
+              0.572,
+              0.40520833333333334,
+              0.652
+            ],
+            "field": "ratio",
+            "status": "readable",
+            "name": "丙"
+          }
+        ]
+      },
+      "expected_identity": {
+        "rule_id": "R040",
+        "rule_version": "3.0",
+        "rule_text": "包装声明的三类练习填充物百分比须均在 0 至 100 之间，且合计恰好为 100%。不允许把缺失值当作零。"
+      }
+    },
+    "fixture-040-high": {
+      "source": "synthetic_facts",
+      "image_sha256": [
+        "dbb8112a774bcd376db9d63dd5494c759eb3802039227757aea589aed2f20e8a"
+      ],
+      "response": {
+        "parameter_facts": [
+          {
+            "material_id": "m-040-high-1",
+            "page_index": 1,
+            "value": "33.23",
+            "unit": "%",
+            "bbox": [
+              0.0625,
+              0.268,
+              0.36875,
+              0.348
+            ],
+            "field": "ratio",
+            "status": "readable",
+            "name": "甲"
+          },
+          {
+            "material_id": "m-040-high-1",
+            "page_index": 1,
+            "value": "33.33",
+            "unit": "%",
+            "bbox": [
+              0.0625,
+              0.42,
+              0.36875,
+              0.5
+            ],
+            "field": "ratio",
+            "status": "readable",
+            "name": "乙"
+          },
+          {
+            "material_id": "m-040-high-1",
+            "page_index": 1,
+            "value": "33.4401",
+            "unit": "%",
+            "bbox": [
+              0.0625,
+              0.572,
+              0.40520833333333334,
+              0.652
+            ],
+            "field": "ratio",
+            "status": "readable",
+            "name": "丙"
+          }
+        ]
+      },
+      "expected_identity": {
+        "rule_id": "R040",
+        "rule_version": "3.0",
+        "rule_text": "包装声明的三类练习填充物百分比须均在 0 至 100 之间，且合计恰好为 100%。不允许把缺失值当作零。"
+      }
+    },
+    "fixture-040-outlier": {
+      "source": "synthetic_facts",
+      "image_sha256": [
+        "f970fad97a1f7845013e7e01361bbd230d4dec1d3b362ea9a877e3c03c3df86f"
+      ],
+      "response": {
+        "parameter_facts": [
+          {
+            "material_id": "m-040-outlier-1",
+            "page_index": 1,
+            "value": "101",
+            "unit": "%",
+            "bbox": [
+              0.0625,
+              0.268,
+              0.340625,
+              0.348
+            ],
+            "field": "ratio",
+            "status": "readable",
+            "name": "甲"
+          },
+          {
+            "material_id": "m-040-outlier-1",
+            "page_index": 1,
+            "value": "0",
+            "unit": "%",
+            "bbox": [
+              0.0625,
+              0.42,
+              0.30416666666666664,
+              0.5
+            ],
+            "field": "ratio",
+            "status": "readable",
+            "name": "乙"
+          },
+          {
+            "material_id": "m-040-outlier-1",
+            "page_index": 1,
+            "value": "0",
+            "unit": "%",
+            "bbox": [
+              0.0625,
+              0.572,
+              0.30416666666666664,
+              0.652
+            ],
+            "field": "ratio",
+            "status": "readable",
+            "name": "丙"
+          }
+        ]
+      },
+      "expected_identity": {
+        "rule_id": "R040",
+        "rule_version": "3.0",
+        "rule_text": "包装声明的三类练习填充物百分比须均在 0 至 100 之间，且合计恰好为 100%。不允许把缺失值当作零。"
+      }
+    },
+    "fixture-040-missing": {
+      "source": "synthetic_facts",
+      "image_sha256": [
+        "ec2c63062356080dced8f827a29a293b6f53a965bf8d09a3adde7e12483541b2"
+      ],
+      "response": {
+        "parameter_facts": [
+          {
+            "material_id": "m-040-missing-1",
+            "page_index": 1,
+            "value": "50",
+            "unit": "%",
+            "bbox": [
+              0.0625,
+              0.268,
+              0.321875,
+              0.348
+            ],
+            "field": "ratio",
+            "status": "readable",
+            "name": "甲"
+          },
+          {
+            "material_id": "m-040-missing-1",
+            "page_index": 1,
+            "value": "50",
+            "unit": "%",
+            "bbox": [
+              0.0625,
+              0.42,
+              0.321875,
+              0.5
+            ],
+            "field": "ratio",
+            "status": "readable",
+            "name": "乙"
+          }
+        ]
+      },
+      "expected_identity": {
+        "rule_id": "R040",
+        "rule_version": "3.0",
+        "rule_text": "包装声明的三类练习填充物百分比须均在 0 至 100 之间，且合计恰好为 100%。不允许把缺失值当作零。"
+      }
+    },
+    "fixture-041-boundary": {
+      "source": "synthetic_facts",
+      "image_sha256": [
+        "2346ea11339c39d65a3063dd318e957220405454698fdaff631aecd043465abe",
+        "d20a44fe2f0530f10cecb1ff8004c536f1743ecc3d10ca40c22f6d49207aad74"
+      ],
+      "response": {
+        "weights": [
+          {
+            "material_id": "m-041-boundary-1",
+            "page_index": 1,
+            "value": "742.5",
+            "unit": "g",
+            "bbox": [
+              0.0625,
+              0.268,
+              0.415625,
+              0.354
+            ]
+          },
+          {
+            "material_id": "m-041-boundary-2",
+            "page_index": 1,
+            "value": "0.75",
+            "unit": "kg",
+            "bbox": [
+              0.0625,
+              0.268,
+              0.415625,
+              0.354
+            ]
+          }
+        ]
+      },
+      "expected_identity": {
+        "rule_id": "R041",
+        "rule_version": "3.0",
+        "rule_text": "包装正面与背面标称重量换算为 g 后，相差不得超过较大值的 1%。两个值均须大于零，恰好 1% 允许。"
+      }
+    },
+    "fixture-041-above-boundary": {
+      "source": "synthetic_facts",
+      "image_sha256": [
+        "7ded3104247fb901a403b812bab6a8e5603f2e45d80e342135c0eff1e6fd4885",
+        "53fc7fe81ff96c5ce77b854bd0e6fe50ae21bc1c5bc755cbace96708f5ae1d56"
+      ],
+      "response": {
+        "weights": [
+          {
+            "material_id": "m-041-above-boundary-1",
+            "page_index": 1,
+            "value": "742.49999",
+            "unit": "g",
+            "bbox": [
+              0.0625,
+              0.268,
+              0.4895833333333333,
+              0.354
+            ]
+          },
+          {
+            "material_id": "m-041-above-boundary-2",
+            "page_index": 1,
+            "value": "0.75",
+            "unit": "kg",
+            "bbox": [
+              0.0625,
+              0.268,
+              0.415625,
+              0.354
+            ]
+          }
+        ]
+      },
+      "expected_identity": {
+        "rule_id": "R041",
+        "rule_version": "3.0",
+        "rule_text": "包装正面与背面标称重量换算为 g 后，相差不得超过较大值的 1%。两个值均须大于零，恰好 1% 允许。"
+      }
+    },
+    "fixture-041-zero": {
+      "source": "synthetic_facts",
+      "image_sha256": [
+        "472ab901318fe5060f8e4735c3fe279800cf647307b74e3b19dc524735643361",
+        "9abb97e14ea2b1be5ce5a73579301e25db0cced7144a0cfedd1368d94e96eca5"
+      ],
+      "response": {
+        "weights": [
+          {
+            "material_id": "m-041-zero-1",
+            "page_index": 1,
+            "value": "0",
+            "unit": "g",
+            "bbox": [
+              0.0625,
+              0.268,
+              0.35104166666666664,
+              0.354
+            ]
+          },
+          {
+            "material_id": "m-041-zero-2",
+            "page_index": 1,
+            "value": "0.75",
+            "unit": "kg",
+            "bbox": [
+              0.0625,
+              0.268,
+              0.415625,
+              0.354
+            ]
+          }
+        ]
+      },
+      "expected_identity": {
+        "rule_id": "R041",
+        "rule_version": "3.0",
+        "rule_text": "包装正面与背面标称重量换算为 g 后，相差不得超过较大值的 1%。两个值均须大于零，恰好 1% 允许。"
+      }
+    },
+    "fixture-041-reordered": {
+      "source": "synthetic_facts",
+      "image_sha256": [
+        "3549df382a888e46ef7f33dc7e51c0ca643999f767d49a9d051a24657efb8f04",
+        "b555853e634c952fa088902e0bcaf3cd4367201f98d36b78fabdf97e54ff7947"
+      ],
+      "response": {
+        "weights": [
+          {
+            "material_id": "m-041-reordered-1",
+            "page_index": 1,
+            "value": "0.75",
+            "unit": "kg",
+            "bbox": [
+              0.0625,
+              0.268,
+              0.415625,
+              0.354
+            ]
+          },
+          {
+            "material_id": "m-041-reordered-2",
+            "page_index": 1,
+            "value": "742.5",
+            "unit": "g",
+            "bbox": [
+              0.0625,
+              0.268,
+              0.415625,
+              0.354
+            ]
+          }
+        ]
+      },
+      "expected_identity": {
+        "rule_id": "R041",
+        "rule_version": "3.0",
+        "rule_text": "包装正面与背面标称重量换算为 g 后，相差不得超过较大值的 1%。两个值均须大于零，恰好 1% 允许。"
+      }
+    },
+    "fixture-042-same-day": {
+      "source": "synthetic_facts",
+      "image_sha256": [
+        "ba5ff19fce92f77767f221ecb6d47a7953f5ab28dd37832bbaa7c784b4893e99"
+      ],
+      "response": {
+        "parameter_facts": [
+          {
+            "material_id": "m-042-same-day-1",
+            "page_index": 1,
+            "value": "生产后 30 天内用于练习",
+            "unit": null,
+            "bbox": [
+              0.0625,
+              0.268,
+              0.5916666666666667,
+              0.348
+            ],
+            "field": "window_claim",
+            "status": "readable"
+          },
+          {
+            "material_id": "m-042-same-day-1",
+            "page_index": 1,
+            "value": "2032-01-30",
+            "unit": null,
+            "bbox": [
+              0.0625,
+              0.42,
+              0.3770833333333333,
+              0.5
+            ],
+            "field": "production_date",
+            "status": "readable"
+          }
+        ]
+      },
+      "expected_identity": {
+        "rule_id": "R042",
+        "rule_version": "3.0",
+        "rule_text": "声明“生产后 30 天内用于练习”的样品，审核基准日期须不早于生产日且不晚于生产日加 30 个自然日。无需判断现实保质安全性。"
+      }
+    },
+    "fixture-042-day-30": {
+      "source": "synthetic_facts",
+      "image_sha256": [
+        "d18f8b1d68c24fa0147540de139e7c13d23bfe330dafaf999e7dcef81f1c89d1"
+      ],
+      "response": {
+        "parameter_facts": [
+          {
+            "material_id": "m-042-day-30-1",
+            "page_index": 1,
+            "value": "生产后 30 天内用于练习",
+            "unit": null,
+            "bbox": [
+              0.0625,
+              0.268,
+              0.5916666666666667,
+              0.348
+            ],
+            "field": "window_claim",
+            "status": "readable"
+          },
+          {
+            "material_id": "m-042-day-30-1",
+            "page_index": 1,
+            "value": "2032-01-30",
+            "unit": null,
+            "bbox": [
+              0.0625,
+              0.42,
+              0.3770833333333333,
+              0.5
+            ],
+            "field": "production_date",
+            "status": "readable"
+          }
+        ]
+      },
+      "expected_identity": {
+        "rule_id": "R042",
+        "rule_version": "3.0",
+        "rule_text": "声明“生产后 30 天内用于练习”的样品，审核基准日期须不早于生产日且不晚于生产日加 30 个自然日。无需判断现实保质安全性。"
+      }
+    },
+    "fixture-042-day-31": {
+      "source": "synthetic_facts",
+      "image_sha256": [
+        "2025027dfae11888882ae7032798bbf9945414b424e1e035feb10d7aaaca8a46"
+      ],
+      "response": {
+        "parameter_facts": [
+          {
+            "material_id": "m-042-day-31-1",
+            "page_index": 1,
+            "value": "生产后 30 天内用于练习",
+            "unit": null,
+            "bbox": [
+              0.0625,
+              0.268,
+              0.5916666666666667,
+              0.348
+            ],
+            "field": "window_claim",
+            "status": "readable"
+          },
+          {
+            "material_id": "m-042-day-31-1",
+            "page_index": 1,
+            "value": "2032-01-30",
+            "unit": null,
+            "bbox": [
+              0.0625,
+              0.42,
+              0.3770833333333333,
+              0.5
+            ],
+            "field": "production_date",
+            "status": "readable"
+          }
+        ]
+      },
+      "expected_identity": {
+        "rule_id": "R042",
+        "rule_version": "3.0",
+        "rule_text": "声明“生产后 30 天内用于练习”的样品，审核基准日期须不早于生产日且不晚于生产日加 30 个自然日。无需判断现实保质安全性。"
+      }
+    },
+    "fixture-042-before": {
+      "source": "synthetic_facts",
+      "image_sha256": [
+        "aa9ac86042783be7b10fab2ebd887905ec6bc5426f604756defad97a37a121ae"
+      ],
+      "response": {
+        "parameter_facts": [
+          {
+            "material_id": "m-042-before-1",
+            "page_index": 1,
+            "value": "生产后 30 天内用于练习",
+            "unit": null,
+            "bbox": [
+              0.0625,
+              0.268,
+              0.5916666666666667,
+              0.348
+            ],
+            "field": "window_claim",
+            "status": "readable"
+          },
+          {
+            "material_id": "m-042-before-1",
+            "page_index": 1,
+            "value": "2032-01-30",
+            "unit": null,
+            "bbox": [
+              0.0625,
+              0.42,
+              0.3770833333333333,
+              0.5
+            ],
+            "field": "production_date",
+            "status": "readable"
+          }
+        ]
+      },
+      "expected_identity": {
+        "rule_id": "R042",
+        "rule_version": "3.0",
+        "rule_text": "声明“生产后 30 天内用于练习”的样品，审核基准日期须不早于生产日且不晚于生产日加 30 个自然日。无需判断现实保质安全性。"
+      }
+    },
+    "fixture-042-leap-production": {
+      "source": "synthetic_facts",
+      "image_sha256": [
+        "2a0f102a5ece7735812ab1dde3a65131f29ca23719ac7fe79d000e0b4e27f07f"
+      ],
+      "response": {
+        "parameter_facts": [
+          {
+            "material_id": "m-042-leap-production-1",
+            "page_index": 1,
+            "value": "生产后 30 天内用于练习",
+            "unit": null,
+            "bbox": [
+              0.0625,
+              0.268,
+              0.5916666666666667,
+              0.348
+            ],
+            "field": "window_claim",
+            "status": "readable"
+          },
+          {
+            "material_id": "m-042-leap-production-1",
+            "page_index": 1,
+            "value": "2032-02-29",
+            "unit": null,
+            "bbox": [
+              0.0625,
+              0.42,
+              0.3770833333333333,
+              0.5
+            ],
+            "field": "production_date",
+            "status": "readable"
+          }
+        ]
+      },
+      "expected_identity": {
+        "rule_id": "R042",
+        "rule_version": "3.0",
+        "rule_text": "声明“生产后 30 天内用于练习”的样品，审核基准日期须不早于生产日且不晚于生产日加 30 个自然日。无需判断现实保质安全性。"
+      }
+    },
+    "fixture-037-equal-invariance": {
+      "source": "synthetic_facts",
+      "image_sha256": [
+        "f20181d347f313026944e413ca12b591894249825b45ecfeed9c657f342bd1c3"
+      ],
+      "response": {
+        "parameter_facts": [
+          {
+            "material_id": "m-037-equal-1",
+            "page_index": 1,
+            "value": "1",
+            "unit": "L",
+            "bbox": [
+              0.0625,
+              0.268,
+              0.2833333333333333,
+              0.348
+            ],
+            "field": "capacity",
+            "status": "readable"
+          }
+        ]
+      },
+      "expected_identity": {
+        "rule_id": "R037",
+        "rule_version": "3.0",
+        "rule_text": "包装容量与 declared_capacity_ml 须一致，允许 1 L 等于 1000 mL 的换算，不允许其他单位或额外误差。"
+      }
+    },
+    "fixture-038-net-larger-invariance": {
+      "source": "synthetic_facts",
+      "image_sha256": [
+        "cfbe14b05e811eb8a776948855cb438202b1029565f15911736f7487c6f589b0"
+      ],
+      "response": {
+        "parameter_facts": [
+          {
+            "material_id": "m-038-net-larger-1",
+            "page_index": 1,
+            "value": "500",
+            "unit": "g",
+            "bbox": [
+              0.0625,
+              0.42,
+              0.2552083333333333,
+              0.506
+            ],
+            "field": "gross",
+            "status": "readable"
+          },
+          {
+            "material_id": "m-038-net-larger-1",
+            "page_index": 1,
+            "value": "501",
+            "unit": "g",
+            "bbox": [
+              0.0625,
+              0.268,
+              0.2552083333333333,
+              0.354
+            ],
+            "field": "net",
+            "status": "readable"
+          }
+        ]
+      },
+      "expected_identity": {
+        "rule_id": "R038",
+        "rule_version": "3.0",
+        "rule_text": "包装同时给出的净重和总重须为正数，且净重不大于总重。仅允许 g 与 kg 按 1000 倍换算。"
+      }
+    },
+    "fixture-039-upper-invariance": {
+      "source": "synthetic_facts",
+      "image_sha256": [
+        "0a69d102ed83e65912a668e25ba5d43c53ff4c8a43c5e006307fb55a774c5ce1"
+      ],
+      "response": {
+        "parameter_facts": [
+          {
+            "material_id": "m-039-upper-1",
+            "page_index": 1,
+            "value": "250",
+            "unit": "mm",
+            "bbox": [
+              0.0625,
+              0.42,
+              0.3645833333333333,
+              0.5
+            ],
+            "field": "upper",
+            "status": "readable"
+          },
+          {
+            "material_id": "m-039-upper-1",
+            "page_index": 1,
+            "value": "10",
+            "unit": "cm",
+            "bbox": [
+              0.0625,
+              0.268,
+              0.33229166666666665,
+              0.348
+            ],
+            "field": "lower",
+            "status": "readable"
+          }
+        ]
+      },
+      "expected_identity": {
+        "rule_id": "R039",
+        "rule_version": "3.0",
+        "rule_text": "包装声明的可调高度区间须包含 declared_height_cm，区间端点允许等于申报值。只允许 cm 与 mm 按 10 倍换算。"
+      }
+    },
+    "fixture-040-exact-invariance": {
+      "source": "synthetic_facts",
+      "image_sha256": [
+        "f93528aced301a986cb8d31a92e278ac2e1b0c3d89ec1e9371e8ed6547a710c8"
+      ],
+      "response": {
+        "parameter_facts": [
+          {
+            "material_id": "m-040-exact-1",
+            "page_index": 1,
+            "value": "33.44",
+            "unit": "%",
+            "bbox": [
+              0.0625,
+              0.572,
+              0.36875,
+              0.652
+            ],
+            "field": "ratio",
+            "status": "readable",
+            "name": "丙"
+          },
+          {
+            "material_id": "m-040-exact-1",
+            "page_index": 1,
+            "value": "33.33",
+            "unit": "%",
+            "bbox": [
+              0.0625,
+              0.42,
+              0.36875,
+              0.5
+            ],
+            "field": "ratio",
+            "status": "readable",
+            "name": "乙"
+          },
+          {
+            "material_id": "m-040-exact-1",
+            "page_index": 1,
+            "value": "33.23",
+            "unit": "%",
+            "bbox": [
+              0.0625,
+              0.268,
+              0.36875,
+              0.348
+            ],
+            "field": "ratio",
+            "status": "readable",
+            "name": "甲"
+          }
+        ]
+      },
+      "expected_identity": {
+        "rule_id": "R040",
+        "rule_version": "3.0",
+        "rule_text": "包装声明的三类练习填充物百分比须均在 0 至 100 之间，且合计恰好为 100%。不允许把缺失值当作零。"
+      }
+    },
+    "fixture-041-boundary-invariance": {
+      "source": "synthetic_facts",
+      "image_sha256": [
+        "d20a44fe2f0530f10cecb1ff8004c536f1743ecc3d10ca40c22f6d49207aad74",
+        "2346ea11339c39d65a3063dd318e957220405454698fdaff631aecd043465abe"
+      ],
+      "response": {
+        "weights": [
+          {
+            "material_id": "m-041-boundary-2",
+            "page_index": 1,
+            "value": "0.75",
+            "unit": "kg",
+            "bbox": [
+              0.0625,
+              0.268,
+              0.415625,
+              0.354
+            ]
+          },
+          {
+            "material_id": "m-041-boundary-1",
+            "page_index": 1,
+            "value": "742.5",
+            "unit": "g",
+            "bbox": [
+              0.0625,
+              0.268,
+              0.415625,
+              0.354
+            ]
+          }
+        ]
+      },
+      "expected_identity": {
+        "rule_id": "R041",
+        "rule_version": "3.0",
+        "rule_text": "包装正面与背面标称重量换算为 g 后，相差不得超过较大值的 1%。两个值均须大于零，恰好 1% 允许。"
+      }
+    },
+    "fixture-042-day-30-invariance": {
+      "source": "synthetic_facts",
+      "image_sha256": [
+        "d18f8b1d68c24fa0147540de139e7c13d23bfe330dafaf999e7dcef81f1c89d1"
+      ],
+      "response": {
+        "parameter_facts": [
+          {
+            "material_id": "m-042-day-30-1",
+            "page_index": 1,
+            "value": "2032-01-30",
+            "unit": null,
+            "bbox": [
+              0.0625,
+              0.42,
+              0.3770833333333333,
+              0.5
+            ],
+            "field": "production_date",
+            "status": "readable"
+          },
+          {
+            "material_id": "m-042-day-30-1",
+            "page_index": 1,
+            "value": "生产后 30 天内用于练习",
+            "unit": null,
+            "bbox": [
+              0.0625,
+              0.268,
+              0.5916666666666667,
+              0.348
+            ],
+            "field": "window_claim",
+            "status": "readable"
+          }
+        ]
+      },
+      "expected_identity": {
+        "rule_id": "R042",
+        "rule_version": "3.0",
+        "rule_text": "声明“生产后 30 天内用于练习”的样品，审核基准日期须不早于生产日且不晚于生产日加 30 个自然日。无需判断现实保质安全性。"
+      }
+    },
+    "f08-r043-nonempty-home": {
+      "source": "synthetic_facts",
+      "image_sha256": [
+        "2400670b3db60a79d40f6de81a02d7cb978873b8b0e2313334dc026f72c43b69"
+      ],
+      "response": {
+        "certificate_facts": [
+          {
+            "material_id": "ma137a12e1ef385b0bb489d78",
+            "page_index": 1,
+            "fields": {
+              "home_number": {
+                "status": "readable",
+                "value": "DOC-99",
+                "bbox": [
+                  0.07692307692307693,
+                  0.26,
+                  0.3096153846153846,
+                  0.324
+                ]
+              }
+            },
+            "first_page": "yes"
+          }
+        ]
+      },
+      "expected_identity": {
+        "rule_id": "R043",
+        "rule_version": "3.0",
+        "rule_text": "证明文件首页须有非空“材料编号”字段。不能用文件名、二维码或页脚流水号替代首页字段。"
+      }
+    },
+    "f08-r043-blank-home": {
+      "source": "synthetic_facts",
+      "image_sha256": [
+        "34042c955ed3561078da12e2e52374493fb133d5a87fab6e9a383eea9212eaf9"
+      ],
+      "response": {
+        "certificate_facts": [
+          {
+            "material_id": "m5383e79af151a1c68d9d6997",
+            "page_index": 1,
+            "fields": {
+              "home_number": {
+                "status": "readable",
+                "value": "",
+                "bbox": [
+                  0.07692307692307693,
+                  0.26,
+                  0.2153846153846154,
+                  0.324
+                ]
+              }
+            },
+            "first_page": "yes"
+          }
+        ]
+      },
+      "expected_identity": {
+        "rule_id": "R043",
+        "rule_version": "3.0",
+        "rule_text": "证明文件首页须有非空“材料编号”字段。不能用文件名、二维码或页脚流水号替代首页字段。"
+      }
+    },
+    "f08-r043-footer-and-qr": {
+      "source": "synthetic_facts",
+      "image_sha256": [
+        "9d452e9eeef58b6b75a187afd268579d9e953f3ea25672d6edb8c1caf177035a"
+      ],
+      "response": {
+        "certificate_facts": [
+          {
+            "material_id": "mf928e92a539921e7362bbe12",
+            "page_index": 1,
+            "fields": {
+              "home_number": {
+                "status": "missing",
+                "value": null,
+                "bbox": [
+                  0.03461538461538462,
+                  0.07,
+                  0.9663461538461539,
+                  0.926
+                ]
+              }
+            },
+            "first_page": "yes"
+          }
+        ]
+      },
+      "expected_identity": {
+        "rule_id": "R043",
+        "rule_version": "3.0",
+        "rule_text": "证明文件首页须有非空“材料编号”字段。不能用文件名、二维码或页脚流水号替代首页字段。"
+      }
+    },
+    "f08-r043-covered-home": {
+      "source": "synthetic_facts",
+      "image_sha256": [
+        "86a985bd0a7084e2730213f6850ca293c505f0be04f8c89c1724206b1ee1d329"
+      ],
+      "response": {
+        "certificate_facts": [
+          {
+            "material_id": "mb98a3e0c3e803599d5a44204",
+            "page_index": 1,
+            "fields": {
+              "home_number": {
+                "status": "unreadable",
+                "value": null,
+                "bbox": [
+                  0.07692307692307693,
+                  0.26,
+                  0.36346153846153845,
+                  0.334
+                ]
+              }
+            },
+            "first_page": "yes"
+          }
+        ]
+      },
+      "expected_identity": {
+        "rule_id": "R043",
+        "rule_version": "3.0",
+        "rule_text": "证明文件首页须有非空“材料编号”字段。不能用文件名、二维码或页脚流水号替代首页字段。"
+      }
+    },
+    "f08-r043-page-two-only": {
+      "source": "synthetic_facts",
+      "image_sha256": [
+        "0a1a2ea32c070bc73071773bfe50d8349c8cfc7d2738aa9f3d77df745047abe5"
+      ],
+      "response": {
+        "certificate_facts": [
+          {
+            "material_id": "mc0485b98ea28ee8debe66ec5",
+            "page_index": 1,
+            "fields": {
+              "home_number": {
+                "status": "readable",
+                "value": "DOC-99",
+                "bbox": [
+                  0.07692307692307693,
+                  0.26,
+                  0.3096153846153846,
+                  0.324
+                ]
+              }
+            },
+            "first_page": "no"
+          }
+        ]
+      },
+      "expected_identity": {
+        "rule_id": "R043",
+        "rule_version": "3.0",
+        "rule_text": "证明文件首页须有非空“材料编号”字段。不能用文件名、二维码或页脚流水号替代首页字段。"
+      }
+    },
+    "f08-r043-later-page-does-not-fill-home": {
+      "source": "synthetic_facts",
+      "image_sha256": [
+        "0a1a2ea32c070bc73071773bfe50d8349c8cfc7d2738aa9f3d77df745047abe5",
+        "7360c5fe7033cd8ca7b95ed2df259069ab98ea741cf5183bcbb6debc8151f6eb"
+      ],
+      "response": {
+        "certificate_facts": [
+          {
+            "material_id": "mb845411ecce1535d858b5521",
+            "page_index": 1,
+            "fields": {
+              "home_number": {
+                "status": "readable",
+                "value": "DOC-99",
+                "bbox": [
+                  0.07692307692307693,
+                  0.26,
+                  0.3096153846153846,
+                  0.324
+                ]
+              }
+            },
+            "first_page": "no"
+          },
+          {
+            "material_id": "m0a2a89d6d23205d032ebf061",
+            "page_index": 1,
+            "fields": {
+              "home_number": {
+                "status": "missing",
+                "value": null,
+                "bbox": [
+                  0.03461538461538462,
+                  0.07,
+                  0.9663461538461539,
+                  0.926
+                ]
+              }
+            },
+            "first_page": "yes"
+          }
+        ]
+      },
+      "expected_identity": {
+        "rule_id": "R043",
+        "rule_version": "3.0",
+        "rule_text": "证明文件首页须有非空“材料编号”字段。不能用文件名、二维码或页脚流水号替代首页字段。"
+      }
+    },
+    "f08-r044-first-day": {
+      "source": "synthetic_facts",
+      "image_sha256": [
+        "487568e2502d81dbe84421fbc903b2490c32f1d038e378f5de3179067d0b17b7"
+      ],
+      "response": {
+        "certificate_facts": [
+          {
+            "material_id": "m97d59212086a4b415250922d",
+            "page_index": 1,
+            "fields": {
+              "start": {
+                "status": "readable",
+                "value": "2032-07-10",
+                "bbox": [
+                  0.07692307692307693,
+                  0.26,
+                  0.38076923076923075,
+                  0.324
+                ]
+              },
+              "end": {
+                "status": "readable",
+                "value": "2032-07-12",
+                "bbox": [
+                  0.07692307692307693,
+                  0.374,
+                  0.38076923076923075,
+                  0.438
+                ]
+              }
+            }
+          }
+        ]
+      },
+      "expected_identity": {
+        "rule_id": "R044",
+        "rule_version": "3.0",
+        "rule_text": "证明文件有效起始日与截止日须合法且有序，审核基准日期须位于闭区间内。到期日当天仍满足本条。"
+      }
+    },
+    "f08-r044-last-day": {
+      "source": "synthetic_facts",
+      "image_sha256": [
+        "487568e2502d81dbe84421fbc903b2490c32f1d038e378f5de3179067d0b17b7"
+      ],
+      "response": {
+        "certificate_facts": [
+          {
+            "material_id": "m17f43e8804a189feb1eb45f9",
+            "page_index": 1,
+            "fields": {
+              "start": {
+                "status": "readable",
+                "value": "2032-07-10",
+                "bbox": [
+                  0.07692307692307693,
+                  0.26,
+                  0.38076923076923075,
+                  0.324
+                ]
+              },
+              "end": {
+                "status": "readable",
+                "value": "2032-07-12",
+                "bbox": [
+                  0.07692307692307693,
+                  0.374,
+                  0.38076923076923075,
+                  0.438
+                ]
+              }
+            }
+          }
+        ]
+      },
+      "expected_identity": {
+        "rule_id": "R044",
+        "rule_version": "3.0",
+        "rule_text": "证明文件有效起始日与截止日须合法且有序，审核基准日期须位于闭区间内。到期日当天仍满足本条。"
+      }
+    },
+    "f08-r044-day-after": {
+      "source": "synthetic_facts",
+      "image_sha256": [
+        "487568e2502d81dbe84421fbc903b2490c32f1d038e378f5de3179067d0b17b7"
+      ],
+      "response": {
+        "certificate_facts": [
+          {
+            "material_id": "m8e45b073a13f6abe0c89ea47",
+            "page_index": 1,
+            "fields": {
+              "start": {
+                "status": "readable",
+                "value": "2032-07-10",
+                "bbox": [
+                  0.07692307692307693,
+                  0.26,
+                  0.38076923076923075,
+                  0.324
+                ]
+              },
+              "end": {
+                "status": "readable",
+                "value": "2032-07-12",
+                "bbox": [
+                  0.07692307692307693,
+                  0.374,
+                  0.38076923076923075,
+                  0.438
+                ]
+              }
+            }
+          }
+        ]
+      },
+      "expected_identity": {
+        "rule_id": "R044",
+        "rule_version": "3.0",
+        "rule_text": "证明文件有效起始日与截止日须合法且有序，审核基准日期须位于闭区间内。到期日当天仍满足本条。"
+      }
+    },
+    "f08-r044-invalid-date": {
+      "source": "synthetic_facts",
+      "image_sha256": [
+        "25b96eaf1f8785988d1ce5c8ada376bfcb77b4b5616f73b78ad2f9fa84e0412a"
+      ],
+      "response": {
+        "certificate_facts": [
+          {
+            "material_id": "mf773be092943d0b644ad779f",
+            "page_index": 1,
+            "fields": {
+              "start": {
+                "status": "readable",
+                "value": "2032-07-10",
+                "bbox": [
+                  0.07692307692307693,
+                  0.26,
+                  0.38076923076923075,
+                  0.324
+                ]
+              },
+              "end": {
+                "status": "readable",
+                "value": "2032-02-30",
+                "bbox": [
+                  0.07692307692307693,
+                  0.374,
+                  0.38076923076923075,
+                  0.438
+                ]
+              }
+            }
+          }
+        ]
+      },
+      "expected_identity": {
+        "rule_id": "R044",
+        "rule_version": "3.0",
+        "rule_text": "证明文件有效起始日与截止日须合法且有序，审核基准日期须位于闭区间内。到期日当天仍满足本条。"
+      }
+    },
+    "f08-r044-inverted": {
+      "source": "synthetic_facts",
+      "image_sha256": [
+        "c256db8baba6182fd248c31c3ff4ec8579d28da86f07af20e4d8b610c3abd6be"
+      ],
+      "response": {
+        "certificate_facts": [
+          {
+            "material_id": "m478ea0f625e2a0eb91ec52e0",
+            "page_index": 1,
+            "fields": {
+              "start": {
+                "status": "readable",
+                "value": "2032-07-13",
+                "bbox": [
+                  0.07692307692307693,
+                  0.26,
+                  0.38076923076923075,
+                  0.324
+                ]
+              },
+              "end": {
+                "status": "readable",
+                "value": "2032-07-12",
+                "bbox": [
+                  0.07692307692307693,
+                  0.374,
+                  0.38076923076923075,
+                  0.438
+                ]
+              }
+            }
+          }
+        ]
+      },
+      "expected_identity": {
+        "rule_id": "R044",
+        "rule_version": "3.0",
+        "rule_text": "证明文件有效起始日与截止日须合法且有序，审核基准日期须位于闭区间内。到期日当天仍满足本条。"
+      }
+    },
+    "f08-r044-unreadable-end": {
+      "source": "synthetic_facts",
+      "image_sha256": [
+        "c0746f04b54e7d34d41abafee59ae00c9627b62c77b77eeb36a05de8b47017ec"
+      ],
+      "response": {
+        "certificate_facts": [
+          {
+            "material_id": "m7b1af428dabc3e45dd67b19f",
+            "page_index": 1,
+            "fields": {
+              "start": {
+                "status": "readable",
+                "value": "2032-07-10",
+                "bbox": [
+                  0.07692307692307693,
+                  0.26,
+                  0.38076923076923075,
+                  0.324
+                ]
+              },
+              "end": {
+                "status": "unreadable",
+                "value": null,
+                "bbox": [
+                  0.07692307692307693,
+                  0.374,
+                  0.3903846153846154,
+                  0.448
+                ]
+              }
+            }
+          }
+        ]
+      },
+      "expected_identity": {
+        "rule_id": "R044",
+        "rule_version": "3.0",
+        "rule_text": "证明文件有效起始日与截止日须合法且有序，审核基准日期须位于闭区间内。到期日当天仍满足本条。"
+      }
+    },
+    "f08-r044-missing-end": {
+      "source": "synthetic_facts",
+      "image_sha256": [
+        "ff3f83e8d36d00682ebaaabe8e21d28906f1dac0215eeb939f69dc8379631638"
+      ],
+      "response": {
+        "certificate_facts": [
+          {
+            "material_id": "me4e4cba8485e74448f93755c",
+            "page_index": 1,
+            "fields": {
+              "start": {
+                "status": "readable",
+                "value": "2032-07-10",
+                "bbox": [
+                  0.07692307692307693,
+                  0.26,
+                  0.38076923076923075,
+                  0.324
+                ]
+              },
+              "end": {
+                "status": "missing",
+                "value": null,
+                "bbox": [
+                  0.03461538461538462,
+                  0.07,
+                  0.9663461538461539,
+                  0.926
+                ]
+              }
+            }
+          }
+        ]
+      },
+      "expected_identity": {
+        "rule_id": "R044",
+        "rule_version": "3.0",
+        "rule_text": "证明文件有效起始日与截止日须合法且有序，审核基准日期须位于闭区间内。到期日当天仍满足本条。"
+      }
+    },
+    "f08-r044-two-pages-no-unproven-join": {
+      "source": "synthetic_facts",
+      "image_sha256": [
+        "ff3f83e8d36d00682ebaaabe8e21d28906f1dac0215eeb939f69dc8379631638",
+        "d5594a87198f86e1763d28a63341c1e3de32eb47902cd25714a0d6fb37683867"
+      ],
+      "response": {
+        "certificate_facts": [
+          {
+            "material_id": "m40b9891e180a7b4a33e83096",
+            "page_index": 1,
+            "fields": {
+              "start": {
+                "status": "readable",
+                "value": "2032-07-10",
+                "bbox": [
+                  0.07692307692307693,
+                  0.26,
+                  0.38076923076923075,
+                  0.324
+                ]
+              }
+            }
+          },
+          {
+            "material_id": "m60eb24aa503948a5a49c0edc",
+            "page_index": 1,
+            "fields": {
+              "end": {
+                "status": "readable",
+                "value": "2032-07-12",
+                "bbox": [
+                  0.07692307692307693,
+                  0.26,
+                  0.38076923076923075,
+                  0.324
+                ]
+              }
+            }
+          }
+        ]
+      },
+      "expected_identity": {
+        "rule_id": "R044",
+        "rule_version": "3.0",
+        "rule_text": "证明文件有效起始日与截止日须合法且有序，审核基准日期须位于闭区间内。到期日当天仍满足本条。"
+      }
+    },
+    "f08-r045-normalized-complete": {
+      "source": "synthetic_facts",
+      "image_sha256": [
+        "66aa4b0b57bc5e5091fc942d6cb755f29c65f1a92a9de419bebd76072755d5ef"
+      ],
+      "response": {
+        "certificate_facts": [
+          {
+            "material_id": "mf19d97811c864d2490fd6b99",
+            "page_index": 1,
+            "fields": {
+              "covered_models": {
+                "status": "readable",
+                "value": [
+                  {
+                    "text": "ＥＤＵ - 753",
+                    "kind": "model"
+                  },
+                  {
+                    "text": "EDU-268",
+                    "kind": "model"
+                  }
+                ],
+                "bbox": [
+                  0.07692307692307693,
+                  0.26,
+                  0.4971153846153846,
+                  0.324
+                ]
+              }
+            }
+          }
+        ]
+      },
+      "expected_identity": {
+        "rule_id": "R045",
+        "rule_version": "3.0",
+        "rule_text": "证明文件“覆盖型号”须逐项列出完整型号并包含 declared_model。通配符、系列名和“全部型号”不满足要求。"
+      }
+    },
+    "f08-r045-zero-vs-o": {
+      "source": "synthetic_facts",
+      "image_sha256": [
+        "ba515afcdac589db5b5fe662ef3f3ae093ab0dc055516ec20575b79006d66166"
+      ],
+      "response": {
+        "certificate_facts": [
+          {
+            "material_id": "m1b85663019f0ce40b03c9f65",
+            "page_index": 1,
+            "fields": {
+              "covered_models": {
+                "status": "readable",
+                "value": [
+                  {
+                    "text": "EDO-753",
+                    "kind": "model"
+                  },
+                  {
+                    "text": "EDU-O1",
+                    "kind": "model"
+                  }
+                ],
+                "bbox": [
+                  0.07692307692307693,
+                  0.26,
+                  0.44903846153846155,
+                  0.324
+                ]
+              }
+            }
+          }
+        ]
+      },
+      "expected_identity": {
+        "rule_id": "R045",
+        "rule_version": "3.0",
+        "rule_text": "证明文件“覆盖型号”须逐项列出完整型号并包含 declared_model。通配符、系列名和“全部型号”不满足要求。"
+      }
+    },
+    "f08-r045-wildcard": {
+      "source": "synthetic_facts",
+      "image_sha256": [
+        "df83b2310c4162bc94b1ce9442eee2f7ee2ccf4b15660e73d615457557bf4630"
+      ],
+      "response": {
+        "certificate_facts": [
+          {
+            "material_id": "mf08dd17d9b481a4de1aea539",
+            "page_index": 1,
+            "fields": {
+              "covered_models": {
+                "status": "readable",
+                "value": [
+                  {
+                    "text": "EDU-*",
+                    "kind": "wildcard"
+                  }
+                ],
+                "bbox": [
+                  0.07692307692307693,
+                  0.26,
+                  0.29134615384615387,
+                  0.324
+                ]
+              }
+            }
+          }
+        ]
+      },
+      "expected_identity": {
+        "rule_id": "R045",
+        "rule_version": "3.0",
+        "rule_text": "证明文件“覆盖型号”须逐项列出完整型号并包含 declared_model。通配符、系列名和“全部型号”不满足要求。"
+      }
+    },
+    "f08-r045-series": {
+      "source": "synthetic_facts",
+      "image_sha256": [
+        "8995a49063aa8586825b52efb35d09a6bae3b57436d06f07129c5f7def6a88a0"
+      ],
+      "response": {
+        "certificate_facts": [
+          {
+            "material_id": "m788f76ec2a43925398219790",
+            "page_index": 1,
+            "fields": {
+              "covered_models": {
+                "status": "readable",
+                "value": [
+                  {
+                    "text": "EDU 系列",
+                    "kind": "series"
+                  }
+                ],
+                "bbox": [
+                  0.07692307692307693,
+                  0.26,
+                  0.32884615384615384,
+                  0.324
+                ]
+              }
+            }
+          }
+        ]
+      },
+      "expected_identity": {
+        "rule_id": "R045",
+        "rule_version": "3.0",
+        "rule_text": "证明文件“覆盖型号”须逐项列出完整型号并包含 declared_model。通配符、系列名和“全部型号”不满足要求。"
+      }
+    },
+    "f08-r045-all-models": {
+      "source": "synthetic_facts",
+      "image_sha256": [
+        "1b2472d7e2095be6cd36cc431e6eabc9e94294006a335897c12987057b7ff2be"
+      ],
+      "response": {
+        "certificate_facts": [
+          {
+            "material_id": "m00c88001d1a20b62a4a23a79",
+            "page_index": 1,
+            "fields": {
+              "covered_models": {
+                "status": "readable",
+                "value": [
+                  {
+                    "text": "全部型号",
+                    "kind": "all"
+                  }
+                ],
+                "bbox": [
+                  0.07692307692307693,
+                  0.26,
+                  0.3230769230769231,
+                  0.324
+                ]
+              }
+            }
+          }
+        ]
+      },
+      "expected_identity": {
+        "rule_id": "R045",
+        "rule_version": "3.0",
+        "rule_text": "证明文件“覆盖型号”须逐项列出完整型号并包含 declared_model。通配符、系列名和“全部型号”不满足要求。"
+      }
+    },
+    "f08-r045-partial-list": {
+      "source": "synthetic_facts",
+      "image_sha256": [
+        "a29094a8433dc78edce4b3fed9aff53d4f69f558979cc210a4eea968fde8ba0d"
+      ],
+      "response": {
+        "certificate_facts": [
+          {
+            "material_id": "m589569f09caee08c4822e8af",
+            "page_index": 1,
+            "fields": {
+              "covered_models": {
+                "status": "unreadable",
+                "value": null,
+                "bbox": [
+                  0.07692307692307693,
+                  0.26,
+                  0.36346153846153845,
+                  0.334
+                ]
+              }
+            }
+          }
+        ]
+      },
+      "expected_identity": {
+        "rule_id": "R045",
+        "rule_version": "3.0",
+        "rule_text": "证明文件“覆盖型号”须逐项列出完整型号并包含 declared_model。通配符、系列名和“全部型号”不满足要求。"
+      }
+    },
+    "f08-r046-void-with-valid-dates": {
+      "source": "synthetic_facts",
+      "image_sha256": [
+        "26526460812b38aeaa5c528f6aa04f1588ee807219e3280210dc9663d9aac6f3"
+      ],
+      "response": {
+        "certificate_facts": [
+          {
+            "material_id": "m955ce2e0899f4d5ff190006e",
+            "page_index": 1,
+            "fields": {
+              "void_mark": {
+                "status": "readable",
+                "value": "作废",
+                "bbox": [
+                  0.07692307692307693,
+                  0.26,
+                  0.2692307692307692,
+                  0.324
+                ]
+              }
+            }
+          }
+        ]
+      },
+      "expected_identity": {
+        "rule_id": "R046",
+        "rule_version": "3.0",
+        "rule_text": "证明文件出现清晰“作废”标记时，不论有效期是否覆盖审核日，均判为 reject。模糊到无法确认是否为作废标记时判为 ambiguous。"
+      }
+    },
+    "f08-r046-unclear-mark": {
+      "source": "synthetic_facts",
+      "image_sha256": [
+        "56b6e5bd73a50ba47e85d85bc2ad47a8eec0a19c12942d9108626336d5293ccb"
+      ],
+      "response": {
+        "certificate_facts": [
+          {
+            "material_id": "m2099e952e4419fc5844abfb0",
+            "page_index": 1,
+            "fields": {
+              "void_mark": {
+                "status": "unreadable",
+                "value": null,
+                "bbox": [
+                  0.07692307692307693,
+                  0.26,
+                  0.36346153846153845,
+                  0.334
+                ]
+              }
+            }
+          }
+        ]
+      },
+      "expected_identity": {
+        "rule_id": "R046",
+        "rule_version": "3.0",
+        "rule_text": "证明文件出现清晰“作废”标记时，不论有效期是否覆盖审核日，均判为 reject。模糊到无法确认是否为作废标记时判为 ambiguous。"
+      }
+    },
+    "f08-r046-explicit-not-void": {
+      "source": "synthetic_facts",
+      "image_sha256": [
+        "181f7bd88a23ef7079eafaa1610bae518b84a2e9fb5ccae4a50c17c07c70ce4f"
+      ],
+      "response": {
+        "certificate_facts": [
+          {
+            "material_id": "mc88be63d82dee45c5f0e913e",
+            "page_index": 1,
+            "fields": {
+              "void_mark": {
+                "status": "readable",
+                "value": "未作废",
+                "bbox": [
+                  0.07692307692307693,
+                  0.26,
+                  0.29615384615384616,
+                  0.324
+                ]
+              }
+            }
+          }
+        ]
+      },
+      "expected_identity": {
+        "rule_id": "R046",
+        "rule_version": "3.0",
+        "rule_text": "证明文件出现清晰“作废”标记时，不论有效期是否覆盖审核日，均判为 reject。模糊到无法确认是否为作废标记时判为 ambiguous。"
+      }
+    },
+    "f08-r046-range-with-no-mark": {
+      "source": "synthetic_facts",
+      "image_sha256": [
+        "8135a42021f00fe4aedf5ba25e69358d235fa6fe43463d0d96391255c34c34b8"
+      ],
+      "response": {
+        "certificate_facts": [
+          {
+            "material_id": "maf64332bc431b6a28f837861",
+            "page_index": 1,
+            "fields": {
+              "void_mark": {
+                "status": "missing",
+                "value": null,
+                "bbox": [
+                  0.03461538461538462,
+                  0.07,
+                  0.9663461538461539,
+                  0.926
+                ]
+              }
+            }
+          }
+        ]
+      },
+      "expected_identity": {
+        "rule_id": "R046",
+        "rule_version": "3.0",
+        "rule_text": "证明文件出现清晰“作废”标记时，不论有效期是否覆盖审核日，均判为 reject。模糊到无法确认是否为作废标记时判为 ambiguous。"
+      }
+    },
+    "f08-r046-clear-mark-priority": {
+      "source": "synthetic_facts",
+      "image_sha256": [
+        "56b6e5bd73a50ba47e85d85bc2ad47a8eec0a19c12942d9108626336d5293ccb",
+        "5081a425be8833c3ba6ac48aa08a25312c177416b7b34c03009110b3736e928b"
+      ],
+      "response": {
+        "certificate_facts": [
+          {
+            "material_id": "m40a042c33cdb230f93fda18a",
+            "page_index": 1,
+            "fields": {
+              "void_mark": {
+                "status": "unreadable",
+                "value": null,
+                "bbox": [
+                  0.07692307692307693,
+                  0.26,
+                  0.36346153846153845,
+                  0.334
+                ]
+              }
+            }
+          },
+          {
+            "material_id": "ma460333def9d10c592bb8c70",
+            "page_index": 1,
+            "fields": {
+              "void_mark": {
+                "status": "readable",
+                "value": "作废",
+                "bbox": [
+                  0.07692307692307693,
+                  0.26,
+                  0.2692307692307692,
+                  0.324
+                ]
+              }
+            }
+          }
+        ]
+      },
+      "expected_identity": {
+        "rule_id": "R046",
+        "rule_version": "3.0",
+        "rule_text": "证明文件出现清晰“作废”标记时，不论有效期是否覆盖审核日，均判为 reject。模糊到无法确认是否为作废标记时判为 ambiguous。"
+      }
+    },
+    "f08-r047-same-version": {
+      "source": "synthetic_facts",
+      "image_sha256": [
+        "d8b59ebed8db157377e443bda2da4a4aa07967ddbfff19cb8a22b64398813f54"
+      ],
+      "response": {
+        "certificate_facts": [
+          {
+            "material_id": "m4ec87a18d4dfaaa2fe9715dc",
+            "page_index": 1,
+            "fields": {
+              "document_version": {
+                "status": "readable",
+                "value": "３.０",
+                "bbox": [
+                  0.07692307692307693,
+                  0.26,
+                  0.2230769230769231,
+                  0.324
+                ]
+              }
+            }
+          }
+        ]
+      },
+      "expected_identity": {
+        "rule_id": "R047",
+        "rule_version": "3.0",
+        "rule_text": "证明文件“版本”须与 required_document_version 完全一致。版本高低不自动代表可替代，不允许用更新版本自行覆盖指定版本。"
+      }
+    },
+    "f08-r047-newer-is-not-substitute": {
+      "source": "synthetic_facts",
+      "image_sha256": [
+        "68744d1cfb8e415fee97d9b941fb8e27a265a993370ee6ea4bd5ff644b51e6ca"
+      ],
+      "response": {
+        "certificate_facts": [
+          {
+            "material_id": "m4beb1194bcbe312eb9bc80d5",
+            "page_index": 1,
+            "fields": {
+              "document_version": {
+                "status": "readable",
+                "value": "3.1",
+                "bbox": [
+                  0.07692307692307693,
+                  0.26,
+                  0.19903846153846153,
+                  0.324
+                ]
+              }
+            }
+          }
+        ]
+      },
+      "expected_identity": {
+        "rule_id": "R047",
+        "rule_version": "3.0",
+        "rule_text": "证明文件“版本”须与 required_document_version 完全一致。版本高低不自动代表可替代，不允许用更新版本自行覆盖指定版本。"
+      }
+    },
+    "f08-r047-string-is-exact": {
+      "source": "synthetic_facts",
+      "image_sha256": [
+        "2fac29f101e6ad620c65c882101869d3d62227d2b93bb1a596ea05f6b4d7612e"
+      ],
+      "response": {
+        "certificate_facts": [
+          {
+            "material_id": "m55f155a927f708ff034799a8",
+            "page_index": 1,
+            "fields": {
+              "document_version": {
+                "status": "readable",
+                "value": "3",
+                "bbox": [
+                  0.07692307692307693,
+                  0.26,
+                  0.17692307692307693,
+                  0.324
+                ]
+              }
+            }
+          }
+        ]
+      },
+      "expected_identity": {
+        "rule_id": "R047",
+        "rule_version": "3.0",
+        "rule_text": "证明文件“版本”须与 required_document_version 完全一致。版本高低不自动代表可替代，不允许用更新版本自行覆盖指定版本。"
+      }
+    },
+    "f08-r047-unreadable-version": {
+      "source": "synthetic_facts",
+      "image_sha256": [
+        "a92e953f229e7833f64cead03dd24d4fdc29f6a60f289b747668837bac987ee1"
+      ],
+      "response": {
+        "certificate_facts": [
+          {
+            "material_id": "m807db5121b9903a941d1af18",
+            "page_index": 1,
+            "fields": {
+              "document_version": {
+                "status": "unreadable",
+                "value": null,
+                "bbox": [
+                  0.07692307692307693,
+                  0.26,
+                  0.3096153846153846,
+                  0.334
+                ]
+              }
+            }
+          }
+        ]
+      },
+      "expected_identity": {
+        "rule_id": "R047",
+        "rule_version": "3.0",
+        "rule_text": "证明文件“版本”须与 required_document_version 完全一致。版本高低不自动代表可替代，不允许用更新版本自行覆盖指定版本。"
+      }
+    },
+    "f08-r047-unknown-required-version": {
+      "source": "synthetic_facts",
+      "image_sha256": [
+        "46c758268b6ff886bf15dbe64ea4c32127648608d66e400a40a98891504c38e9"
+      ],
+      "response": {
+        "certificate_facts": [
+          {
+            "material_id": "m7e364e2d0cbc3d480f7dcc77",
+            "page_index": 1,
+            "fields": {
+              "document_version": {
+                "status": "readable",
+                "value": "3.0",
+                "bbox": [
+                  0.07692307692307693,
+                  0.26,
+                  0.19903846153846153,
+                  0.324
+                ]
+              }
+            }
+          }
+        ]
+      },
+      "expected_identity": {
+        "rule_id": "R047",
+        "rule_version": "3.0",
+        "rule_text": "证明文件“版本”须与 required_document_version 完全一致。版本高低不自动代表可替代，不允许用更新版本自行覆盖指定版本。"
+      }
+    },
+    "f08-r048-before-and-valid": {
+      "source": "synthetic_facts",
+      "image_sha256": [
+        "e37a20521d74ad41549e27ba22babf1d7e7da7683a25b6587eeb7962a80ee5ca"
+      ],
+      "response": {
+        "certificate_facts": [
+          {
+            "material_id": "m7c23706861653b1b6dfe9c2c",
+            "page_index": 1,
+            "fields": {
+              "start": {
+                "status": "readable",
+                "value": "2032-07-10",
+                "bbox": [
+                  0.07692307692307693,
+                  0.26,
+                  0.38076923076923075,
+                  0.324
+                ]
+              },
+              "end": {
+                "status": "readable",
+                "value": "2032-07-15",
+                "bbox": [
+                  0.07692307692307693,
+                  0.374,
+                  0.38076923076923075,
+                  0.438
+                ]
+              },
+              "issued": {
+                "status": "readable",
+                "value": "2032-07-01",
+                "bbox": [
+                  0.07692307692307693,
+                  0.488,
+                  0.3269230769230769,
+                  0.552
+                ]
+              }
+            }
+          }
+        ]
+      },
+      "expected_identity": {
+        "rule_id": "R048",
+        "rule_version": "3.0",
+        "rule_text": "任务提供撤回日期的证明文件，在审核基准日期早于撤回日时可继续按有效期判断；在撤回日当天及之后判为 reject。撤回日合法但早于签发日则判为 ambiguous。"
+      }
+    },
+    "f08-r048-before-and-expired": {
+      "source": "synthetic_facts",
+      "image_sha256": [
+        "960e98303533c4d0add6bfe681f735df949119f236c21361542c2b0a5a4466a4"
+      ],
+      "response": {
+        "certificate_facts": [
+          {
+            "material_id": "mf92c4c1bb27de7bc376cf716",
+            "page_index": 1,
+            "fields": {
+              "start": {
+                "status": "readable",
+                "value": "2032-07-10",
+                "bbox": [
+                  0.07692307692307693,
+                  0.26,
+                  0.38076923076923075,
+                  0.324
+                ]
+              },
+              "end": {
+                "status": "readable",
+                "value": "2032-07-10",
+                "bbox": [
+                  0.07692307692307693,
+                  0.374,
+                  0.38076923076923075,
+                  0.438
+                ]
+              },
+              "issued": {
+                "status": "readable",
+                "value": "2032-07-01",
+                "bbox": [
+                  0.07692307692307693,
+                  0.488,
+                  0.3269230769230769,
+                  0.552
+                ]
+              }
+            }
+          }
+        ]
+      },
+      "expected_identity": {
+        "rule_id": "R048",
+        "rule_version": "3.0",
+        "rule_text": "任务提供撤回日期的证明文件，在审核基准日期早于撤回日时可继续按有效期判断；在撤回日当天及之后判为 reject。撤回日合法但早于签发日则判为 ambiguous。"
+      }
+    },
+    "f08-r048-on-withdrawal": {
+      "source": "synthetic_facts",
+      "image_sha256": [
+        "e37a20521d74ad41549e27ba22babf1d7e7da7683a25b6587eeb7962a80ee5ca"
+      ],
+      "response": {
+        "certificate_facts": [
+          {
+            "material_id": "m33134a9ef7cc41c7c623d68a",
+            "page_index": 1,
+            "fields": {
+              "start": {
+                "status": "readable",
+                "value": "2032-07-10",
+                "bbox": [
+                  0.07692307692307693,
+                  0.26,
+                  0.38076923076923075,
+                  0.324
+                ]
+              },
+              "end": {
+                "status": "readable",
+                "value": "2032-07-15",
+                "bbox": [
+                  0.07692307692307693,
+                  0.374,
+                  0.38076923076923075,
+                  0.438
+                ]
+              },
+              "issued": {
+                "status": "readable",
+                "value": "2032-07-01",
+                "bbox": [
+                  0.07692307692307693,
+                  0.488,
+                  0.3269230769230769,
+                  0.552
+                ]
+              }
+            }
+          }
+        ]
+      },
+      "expected_identity": {
+        "rule_id": "R048",
+        "rule_version": "3.0",
+        "rule_text": "任务提供撤回日期的证明文件，在审核基准日期早于撤回日时可继续按有效期判断；在撤回日当天及之后判为 reject。撤回日合法但早于签发日则判为 ambiguous。"
+      }
+    },
+    "f08-r048-after-withdrawal": {
+      "source": "synthetic_facts",
+      "image_sha256": [
+        "e37a20521d74ad41549e27ba22babf1d7e7da7683a25b6587eeb7962a80ee5ca"
+      ],
+      "response": {
+        "certificate_facts": [
+          {
+            "material_id": "m16187566560a7091d8d3e8cd",
+            "page_index": 1,
+            "fields": {
+              "start": {
+                "status": "readable",
+                "value": "2032-07-10",
+                "bbox": [
+                  0.07692307692307693,
+                  0.26,
+                  0.38076923076923075,
+                  0.324
+                ]
+              },
+              "end": {
+                "status": "readable",
+                "value": "2032-07-15",
+                "bbox": [
+                  0.07692307692307693,
+                  0.374,
+                  0.38076923076923075,
+                  0.438
+                ]
+              },
+              "issued": {
+                "status": "readable",
+                "value": "2032-07-01",
+                "bbox": [
+                  0.07692307692307693,
+                  0.488,
+                  0.3269230769230769,
+                  0.552
+                ]
+              }
+            }
+          }
+        ]
+      },
+      "expected_identity": {
+        "rule_id": "R048",
+        "rule_version": "3.0",
+        "rule_text": "任务提供撤回日期的证明文件，在审核基准日期早于撤回日时可继续按有效期判断；在撤回日当天及之后判为 reject。撤回日合法但早于签发日则判为 ambiguous。"
+      }
+    },
+    "f08-r048-withdraw-before-issuance": {
+      "source": "synthetic_facts",
+      "image_sha256": [
+        "d878cdf377fa89d5b8ec230c3cbde401076f581f3bda1263dddea7b7d871fcc6"
+      ],
+      "response": {
+        "certificate_facts": [
+          {
+            "material_id": "m7b4c5f49c27f594aee7cbf3c",
+            "page_index": 1,
+            "fields": {
+              "start": {
+                "status": "readable",
+                "value": "2032-07-10",
+                "bbox": [
+                  0.07692307692307693,
+                  0.26,
+                  0.38076923076923075,
+                  0.324
+                ]
+              },
+              "end": {
+                "status": "readable",
+                "value": "2032-07-12",
+                "bbox": [
+                  0.07692307692307693,
+                  0.374,
+                  0.38076923076923075,
+                  0.438
+                ]
+              },
+              "issued": {
+                "status": "readable",
+                "value": "2032-07-13",
+                "bbox": [
+                  0.07692307692307693,
+                  0.488,
+                  0.3269230769230769,
+                  0.552
+                ]
+              }
+            }
+          }
+        ]
+      },
+      "expected_identity": {
+        "rule_id": "R048",
+        "rule_version": "3.0",
+        "rule_text": "任务提供撤回日期的证明文件，在审核基准日期早于撤回日时可继续按有效期判断；在撤回日当天及之后判为 reject。撤回日合法但早于签发日则判为 ambiguous。"
+      }
+    },
+    "f08-r048-issue-unreadable": {
+      "source": "synthetic_facts",
+      "image_sha256": [
+        "dd92ce14e3de1c091a9b8470c139f407276645869ba43d119e0d626f71b2620d"
+      ],
+      "response": {
+        "certificate_facts": [
+          {
+            "material_id": "m554fbc5cc45446f6857d1d21",
+            "page_index": 1,
+            "fields": {
+              "start": {
+                "status": "readable",
+                "value": "2032-07-10",
+                "bbox": [
+                  0.07692307692307693,
+                  0.26,
+                  0.38076923076923075,
+                  0.324
+                ]
+              },
+              "end": {
+                "status": "readable",
+                "value": "2032-07-12",
+                "bbox": [
+                  0.07692307692307693,
+                  0.374,
+                  0.38076923076923075,
+                  0.438
+                ]
+              },
+              "issued": {
+                "status": "unreadable",
+                "value": null,
+                "bbox": [
+                  0.07692307692307693,
+                  0.488,
+                  0.33653846153846156,
+                  0.562
+                ]
+              }
+            }
+          }
+        ]
+      },
+      "expected_identity": {
+        "rule_id": "R048",
+        "rule_version": "3.0",
+        "rule_text": "任务提供撤回日期的证明文件，在审核基准日期早于撤回日时可继续按有效期判断；在撤回日当天及之后判为 reject。撤回日合法但早于签发日则判为 ambiguous。"
+      }
+    },
+    "f08-r048-withdraw-date-illegal": {
+      "source": "synthetic_facts",
+      "image_sha256": [
+        "e37a20521d74ad41549e27ba22babf1d7e7da7683a25b6587eeb7962a80ee5ca"
+      ],
+      "response": {
+        "certificate_facts": [
+          {
+            "material_id": "m4d33fec94f463c8748caa0f5",
+            "page_index": 1,
+            "fields": {
+              "start": {
+                "status": "readable",
+                "value": "2032-07-10",
+                "bbox": [
+                  0.07692307692307693,
+                  0.26,
+                  0.38076923076923075,
+                  0.324
+                ]
+              },
+              "end": {
+                "status": "readable",
+                "value": "2032-07-15",
+                "bbox": [
+                  0.07692307692307693,
+                  0.374,
+                  0.38076923076923075,
+                  0.438
+                ]
+              },
+              "issued": {
+                "status": "readable",
+                "value": "2032-07-01",
+                "bbox": [
+                  0.07692307692307693,
+                  0.488,
+                  0.3269230769230769,
+                  0.552
+                ]
+              }
+            }
+          }
+        ]
+      },
+      "expected_identity": {
+        "rule_id": "R048",
+        "rule_version": "3.0",
+        "rule_text": "任务提供撤回日期的证明文件，在审核基准日期早于撤回日时可继续按有效期判断；在撤回日当天及之后判为 reject。撤回日合法但早于签发日则判为 ambiguous。"
+      }
+    },
+    "f08-r048-withdrawal-unsupplied": {
+      "source": "synthetic_facts",
+      "image_sha256": [
+        "e37a20521d74ad41549e27ba22babf1d7e7da7683a25b6587eeb7962a80ee5ca"
+      ],
+      "response": {
+        "certificate_facts": [
+          {
+            "material_id": "m0cb15a4c7936de10bac2edfa",
+            "page_index": 1,
+            "fields": {
+              "start": {
+                "status": "readable",
+                "value": "2032-07-10",
+                "bbox": [
+                  0.07692307692307693,
+                  0.26,
+                  0.38076923076923075,
+                  0.324
+                ]
+              },
+              "end": {
+                "status": "readable",
+                "value": "2032-07-15",
+                "bbox": [
+                  0.07692307692307693,
+                  0.374,
+                  0.38076923076923075,
+                  0.438
+                ]
+              },
+              "issued": {
+                "status": "readable",
+                "value": "2032-07-01",
+                "bbox": [
+                  0.07692307692307693,
+                  0.488,
+                  0.3269230769230769,
+                  0.552
+                ]
+              }
+            }
+          }
+        ]
+      },
+      "expected_identity": {
+        "rule_id": "R048",
+        "rule_version": "3.0",
+        "rule_text": "任务提供撤回日期的证明文件，在审核基准日期早于撤回日时可继续按有效期判断；在撤回日当天及之后判为 reject。撤回日合法但早于签发日则判为 ambiguous。"
+      }
+    },
+    "udf8f1afde39ab803cc45b8e03023e683": {
+      "source": "archived_real_response",
+      "image_sha256": [
+        "02d60dd58cab2b00796baac778dff514fa7fc10244f41100dbbee284a40e758a"
+      ],
+      "response": {
+        "label": "reject",
+        "applicability": "applicable",
+        "reason_code": "required_fields_not_on_same_label",
+        "reason": "该任务指定规则适用。页面标签检查范围完整，可辨认边界的标签内有型号“EDU-753”，未见材料编号；规则要求“型号”和“材料编号”须位于同一张具有可辨认边界的标签中。",
+        "evidence": [
+          {
+            "material_id": "mc814d5e991f33df5ce868028182c185a",
+            "page_index": 1,
+            "fact": "可辨认边界的标签内显示“型号：EDU-753”；该标签完整可见，未见材料编号。",
+            "rule_quote": "“型号”和“材料编号”须位于同一张具有可辨认边界的标签中。",
+            "bbox": [
+              0.073,
+              0.213,
+              0.778,
+              0.309
+            ]
+          }
+        ],
+        "label_pages": [
+          {
+            "material_id": "mc814d5e991f33df5ce868028182c185a",
+            "page_index": 1,
+            "complete": true,
+            "bbox": [
+              0.049,
+              0.14,
+              0.952,
+              0.922
+            ],
+            "labels": [
+              {
+                "boundary": "clear",
+                "bbox": [
+                  0.073,
+                  0.213,
+                  0.778,
+                  0.309
+                ],
+                "model": {
+                  "status": "readable",
+                  "value": "EDU-753",
+                  "bbox": [
+                    0.149,
+                    0.235,
+                    0.242,
+                    0.263
+                  ]
+                },
+                "number": {
+                  "status": "missing",
+                  "value": null,
+                  "bbox": null
+                }
+              }
+            ]
+          }
+        ]
+      },
+      "expected_identity": {
+        "rule_id": "R021",
+        "rule_version": "3.0",
+        "rule_text": "“型号”和“材料编号”须位于同一张具有可辨认边界的标签中。分散在两张标签上，即使同框也不满足要求。"
+      }
+    },
+    "uad647940352aa145a21fec18265ee486": {
+      "source": "archived_real_response",
+      "image_sha256": [
+        "d2eb7e072b7c316d9aeec177b9ab35427769ad94c5e9f3f24a0e1d17c04aebd7"
+      ],
+      "response": {
+        "label": "pass",
+        "applicability": "applicable",
+        "reason_code": "field_not_occluded",
+        "reason": "指定材料为包装正面主视图。目标字段“型号”清晰可读，内容为 EDU-753，未见遮挡物覆盖；R005要求仅在主视图字段被可见遮挡时提供无遮挡补充视图，因此本图满足该规则。",
+        "evidence": [
+          {
+            "material_id": "m2af4db296430935c33b15ad1a8b66920",
+            "page_index": 1,
+            "fact": "包装正面主视图中“型号：EDU-753”清晰可读，字段未被遮挡。",
+            "rule_quote": "待核验字段在主视图被可见遮挡物覆盖时，须提供同一字段无遮挡的补充视图。"
+          }
+        ],
+        "occlusion_pages": [
+          {
+            "material_id": "m2af4db296430935c33b15ad1a8b66920",
+            "page_index": 1,
+            "target": {
+              "status": "readable",
+              "value": "EDU-753",
+              "bbox": [
+                0.174,
+                0.244,
+                0.331,
+                0.279
+              ]
+            },
+            "anchors": [
+              {
+                "name": "材料编号",
+                "status": "readable",
+                "value": "QLAB-753826",
+                "bbox": [
+                  0.284,
+                  0.317,
+                  0.427,
+                  0.345
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      "expected_identity": {
+        "rule_id": "R005",
+        "rule_version": "3.0",
+        "rule_text": "待核验字段在主视图被可见遮挡物覆盖时，须提供同一字段无遮挡的补充视图。已明确遮挡且未补图判为 reject；补图是否同一字段不能确认判为 ambiguous。"
+      }
+    },
+    "ub99c3fe0483bf8ca9b08912458ccd3f5": {
+      "source": "archived_real_response",
+      "image_sha256": [
+        "8b6084a37397cacb1a9d364903dcbcc36f4ea3c347fefc967330fcc4fd1d571c",
+        "624fb6428561a68f1b668a84b2c92772696a45cf8d0a407300911294d3fe4d12"
+      ],
+      "response": {
+        "label": "pass",
+        "applicability": "applicable",
+        "reason_code": "requirements_met",
+        "reason": "正面标称重量为0.75 kg，按原文明示换算为750 g；背面标称重量为750 g。两值均大于零且相差为0，未超过较大值的1%。",
+        "evidence": [
+          {
+            "material_id": "m171cc51bb25b02e0f648e70b298f4c52",
+            "page_index": 1,
+            "fact": "包装正面显示“标称重量：0.75 kg”。",
+            "rule_quote": "包装正面与背面标称重量换算为 g 后"
+          },
+          {
+            "material_id": "me6c25cace9fe6b6ea3a2e8611c807b23",
+            "page_index": 1,
+            "fact": "包装背面显示“标称重量：750 g”。",
+            "rule_quote": "包装正面与背面标称重量换算为 g 后，相差不得超过较大值的 1%。两个值均须大于零，恰好 1% 允许。"
+          }
+        ],
+        "weights": [
+          {
+            "material_id": "m171cc51bb25b02e0f648e70b298f4c52",
+            "page_index": 1,
+            "value": "0.75",
+            "unit": "kg",
+            "bbox": [
+              0.194,
+              0.235,
+              0.339,
+              0.266
+            ]
+          },
+          {
+            "material_id": "me6c25cace9fe6b6ea3a2e8611c807b23",
+            "page_index": 1,
+            "value": "750",
+            "unit": "g",
+            "bbox": [
+              0.194,
+              0.235,
+              0.299,
+              0.266
+            ]
+          }
+        ]
+      },
+      "expected_identity": {
+        "rule_id": "R041",
+        "rule_version": "3.0",
+        "rule_text": "包装正面与背面标称重量换算为 g 后，相差不得超过较大值的 1%。两个值均须大于零，恰好 1% 允许。"
+      }
+    },
+    "u73820032c6461475b019c9557333a540": {
+      "source": "archived_real_response",
+      "image_sha256": [
+        "785ccbb84b0650ba47cf73c6e9c953e33fd5c13c75c4e940cf7bd56bb33d9d88"
+      ],
+      "response": {
+        "label": "pass",
+        "applicability": "applicable",
+        "reason_code": "requirements_met",
+        "reason": "申报语言模式为双语；正面包装图中清晰可见“保持干燥”和“Keep dry”，均符合该模式要求。",
+        "evidence": [
+          {
+            "material_id": "m1f0460e1513bf4f723680c19e75ee301",
+            "page_index": 1,
+            "fact": "包装正面可见“保持干燥”。",
+            "rule_quote": "为双语时两句都须有。",
+            "bbox": [
+              0.083,
+              0.233,
+              0.173,
+              0.262
+            ]
+          },
+          {
+            "material_id": "m1f0460e1513bf4f723680c19e75ee301",
+            "page_index": 1,
+            "fact": "包装正面可见“Keep dry”。",
+            "rule_quote": "为双语时两句都须有。英文大小写按原文精确比较。",
+            "bbox": [
+              0.083,
+              0.303,
+              0.174,
+              0.331
+            ]
+          }
+        ],
+        "text_pages": [
+          {
+            "material_id": "m1f0460e1513bf4f723680c19e75ee301",
+            "page_index": 1,
+            "complete": true,
+            "bbox": [
+              0.049,
+              0.213,
+              0.778,
+              0.378
+            ],
+            "lines": [
+              {
+                "text": "保持干燥",
+                "bbox": [
+                  0.083,
+                  0.233,
+                  0.173,
+                  0.262
+                ]
+              },
+              {
+                "text": "Keep dry",
+                "bbox": [
+                  0.083,
+                  0.303,
+                  0.174,
+                  0.331
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      "expected_identity": {
+        "rule_id": "R035",
+        "rule_version": "3.0",
+        "rule_text": "language_mode 为中文时须有“保持干燥”；为英文时须有“Keep dry”；为双语时两句都须有。英文大小写按原文精确比较。"
+      }
+    },
+    "u4481c34e4e563def6794532f4893549c": {
+      "source": "archived_real_response",
+      "image_sha256": [
+        "6c0685108fb1aa604be5d799f532a97a4f68e89f32663beee8bf4d27b808564f"
+      ],
+      "response": {
+        "label": "reject",
+        "applicability": "applicable",
+        "reason_code": "required_text_mismatch",
+        "reason": "申报 language_mode 为英文，规则要求精确出现“Keep dry”。包装正面可见文字为“keep dry”，大小写不符合原文要求。",
+        "evidence": [
+          {
+            "material_id": "m14225b93230b7f5381c643067204e5cf",
+            "page_index": 1,
+            "fact": "包装正面文案为“keep dry”，其中“keep”首字母为小写。",
+            "rule_quote": "为英文时须有“Keep dry”；英文大小写按原文精确比较。",
+            "bbox": [
+              0.083,
+              0.237,
+              0.171,
+              0.261
+            ]
+          }
+        ],
+        "text_pages": [
+          {
+            "material_id": "m14225b93230b7f5381c643067204e5cf",
+            "page_index": 1,
+            "complete": true,
+            "bbox": [
+              0.073,
+              0.142,
+              0.952,
+              0.922
+            ],
+            "lines": [
+              {
+                "text": "keep dry",
+                "bbox": [
+                  0.083,
+                  0.237,
+                  0.171,
+                  0.261
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      "expected_identity": {
+        "rule_id": "R035",
+        "rule_version": "3.0",
+        "rule_text": "language_mode 为中文时须有“保持干燥”；为英文时须有“Keep dry”；为双语时两句都须有。英文大小写按原文精确比较。"
+      }
+    },
+    "uc919f737cae5c83ee99e5ddbb153c63c": {
+      "source": "archived_real_response",
+      "image_sha256": [
+        "633fa5558258ef16c9e573fc6f4821f8fbb0531d5ee07f0852ab7c427aca687e"
+      ],
+      "response": {
+        "label": "reject",
+        "applicability": "applicable",
+        "reason_code": "required_text_missing",
+        "reason": "language_mode 为英文，规则要求出现精确文案“Keep dry”。包装正面可见的相关文案为“保持干燥”，不符合英文文案要求。",
+        "evidence": [
+          {
+            "material_id": "mcf2dc1ae3f13e69281142c74ce47dcf7",
+            "page_index": 1,
+            "fact": "正面标签文案为“保持干燥”；检查区域完整可见，未见“Keep dry”。",
+            "rule_quote": "为英文时须有“Keep dry”；英文大小写按原文精确比较。",
+            "bbox": [
+              0.1632,
+              0.2275,
+              0.8194,
+              0.3225
+            ]
+          }
+        ],
+        "text_pages": [
+          {
+            "material_id": "mcf2dc1ae3f13e69281142c74ce47dcf7",
+            "page_index": 1,
+            "complete": true,
+            "bbox": [
+              0.0486,
+              0.1413,
+              0.9514,
+              0.9213
+            ],
+            "lines": [
+              {
+                "text": "保持干燥",
+                "bbox": [
+                  0.1736,
+                  0.2475,
+                  0.2604,
+                  0.2788
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      "expected_identity": {
+        "rule_id": "R035",
+        "rule_version": "3.0",
+        "rule_text": "language_mode 为中文时须有“保持干燥”；为英文时须有“Keep dry”；为双语时两句都须有。英文大小写按原文精确比较。"
+      }
+    },
+    "archive-fixture-039-partial-unknown": {
+      "source": "archived_real_response",
+      "image_sha256": [
+        "c773c428ad266abc925c2e2c378df285284d74fb208153401a5de41305e477b5"
+      ],
+      "response": {
+        "parameter_facts": [
+          {
+            "field": "lower",
+            "status": "readable",
+            "value": "100",
+            "unit": "mm",
+            "material_id": "m-039-partial-unknown-1",
+            "page_index": 1,
+            "bbox": [
+              0.068,
+              0.291,
+              0.359,
+              0.356
+            ]
+          },
+          {
+            "field": "upper",
+            "status": "missing",
+            "value": null,
+            "unit": null,
+            "material_id": "m-039-partial-unknown-1",
+            "page_index": 1,
+            "bbox": [
+              0.027,
+              0.053,
+              0.974,
+              0.992
+            ]
+          }
+        ]
+      },
+      "expected_identity": {
+        "rule_id": "R039",
+        "rule_version": "3.0",
+        "rule_text": "包装声明的可调高度区间须包含 declared_height_cm，区间端点允许等于申报值。只允许 cm 与 mm 按 10 倍换算。"
+      }
+    },
+    "archive-fixture-040-missing": {
+      "source": "archived_real_response",
+      "image_sha256": [
+        "ec2c63062356080dced8f827a29a293b6f53a965bf8d09a3adde7e12483541b2"
+      ],
+      "response": {
+        "parameter_facts": [
+          {
+            "field": "ratio",
+            "name": "填充物甲",
+            "status": "readable",
+            "value": "50",
+            "unit": "%",
+            "material_id": "m-040-missing-1",
+            "page_index": 1,
+            "bbox": [
+              0.0677,
+              0.2917,
+              0.3219,
+              0.35
+            ]
+          },
+          {
+            "field": "ratio",
+            "name": "填充物乙",
+            "status": "readable",
+            "value": "50",
+            "unit": "%",
+            "material_id": "m-040-missing-1",
+            "page_index": 1,
+            "bbox": [
+              0.0677,
+              0.3813,
+              0.3219,
+              0.4396
+            ]
+          },
+          {
+            "field": "ratio",
+            "name": null,
+            "status": "missing",
+            "value": null,
+            "unit": "%",
+            "material_id": "m-040-missing-1",
+            "page_index": 1,
+            "bbox": [
+              0.026,
+              0.0521,
+              0.974,
+              0.9917
+            ]
+          }
+        ]
+      },
+      "expected_identity": {
+        "rule_id": "R040",
+        "rule_version": "3.0",
+        "rule_text": "包装声明的三类练习填充物百分比须均在 0 至 100 之间，且合计恰好为 100%。不允许把缺失值当作零。"
+      }
+    },
+    "archive-fixture-042-day-30": {
+      "source": "archived_real_response",
+      "image_sha256": [
+        "d18f8b1d68c24fa0147540de139e7c13d23bfe330dafaf999e7dcef81f1c89d1"
+      ],
+      "response": {
+        "parameter_facts": [
+          {
+            "field": "window_claim",
+            "status": "readable",
+            "value": "使用声明：生产后30天内用于练习",
+            "unit": null,
+            "material_id": "m-042-day-30-1",
+            "page_index": 1,
+            "bbox": [
+              0.0677,
+              0.2842,
+              0.5854,
+              0.3568
+            ]
+          },
+          {
+            "field": "production_date",
+            "status": "readable",
+            "value": "2032-01-30",
+            "unit": null,
+            "material_id": "m-042-day-30-1",
+            "page_index": 1,
+            "bbox": [
+              0.0677,
+              0.3768,
+              0.3365,
+              0.4474
+            ]
+          }
+        ]
+      },
+      "expected_identity": {
+        "rule_id": "R042",
+        "rule_version": "3.0",
+        "rule_text": "声明“生产后 30 天内用于练习”的样品，审核基准日期须不早于生产日且不晚于生产日加 30 个自然日。无需判断现实保质安全性。"
+      }
+    },
+    "rc1-interface-R001": {
+      "source": "simulated_gateway_contract_only",
+      "image_sha256": [
+        "871b9389b075459b607cb9b6a9764e163a9b4e6418dc58b6672e9b671d5f4b3b"
+      ],
+      "response": {
+        "label": "pass",
+        "applicability": "applicable",
+        "reason_code": "interface_fixture",
+        "reason": "外包装正面｜练习盒",
+        "evidence": [
+          {
+            "material_id": "rc1-001-m1",
+            "page_index": 1,
+            "fact": "外包装正面｜练习盒",
+            "rule_quote": "所有有外包装的商品，须提交一张可见包装主面四个边界的实拍图。未提交主视图，或明确裁去任一边界，判为 reject；遮挡导致不能确认边界时判为 ambiguous。"
+          }
+        ]
+      },
+      "expected_identity": {
+        "rule_id": "R001",
+        "rule_version": "3.0",
+        "rule_text": "所有有外包装的商品，须提交一张可见包装主面四个边界的实拍图。未提交主视图，或明确裁去任一边界，判为 reject；遮挡导致不能确认边界时判为 ambiguous。"
+      }
+    },
+    "rc1-interface-R002": {
+      "source": "simulated_gateway_contract_only",
+      "image_sha256": [
+        "5540777fea55360b6a3dda0e71500c2b2df9ef168a3e35ea862517573c616a4b",
+        "ae6e88895c1b48a4c06499490481b14e49e760b0d34785f06fb3519e5f939b6f"
+      ],
+      "response": {
+        "label": "pass",
+        "applicability": "applicable",
+        "reason_code": "interface_fixture",
+        "reason": "正面｜型号 A0-1；背面｜件数 2件",
+        "evidence": [
+          {
+            "material_id": "rc1-002-m1",
+            "page_index": 1,
+            "fact": "正面｜型号 A0-1",
+            "rule_quote": "任务申报 required_faces 中列出的每个包装检查面都须提交实拍图。明确少一面即判为 reject；同一张图可覆盖多个可辨认的检查面。"
+          },
+          {
+            "material_id": "rc1-002-m2",
+            "page_index": 1,
+            "fact": "背面｜件数 2件",
+            "rule_quote": "任务申报 required_faces 中列出的每个包装检查面都须提交实拍图。明确少一面即判为 reject；同一张图可覆盖多个可辨认的检查面。"
+          }
+        ]
+      },
+      "expected_identity": {
+        "rule_id": "R002",
+        "rule_version": "3.0",
+        "rule_text": "任务申报 required_faces 中列出的每个包装检查面都须提交实拍图。明确少一面即判为 reject；同一张图可覆盖多个可辨认的检查面。"
+      }
+    },
+    "rc1-interface-R003": {
+      "source": "simulated_gateway_contract_only",
+      "image_sha256": [
+        "8cbae6abfcf8663f17511fe388c67ab4dada5393436109eddf62d7afa573372b",
+        "34695eec3bdd449d02fc6bee90cdb44cbba5b03aea56a1536991e67d3bfc1f08"
+      ],
+      "response": {
+        "label": "pass",
+        "applicability": "applicable",
+        "reason_code": "interface_fixture",
+        "reason": "第 1 页 / 共 2 页；第 2 页 / 共 2 页",
+        "evidence": [
+          {
+            "material_id": "rc1-003-m1",
+            "page_index": 1,
+            "fact": "第 1 页 / 共 2 页",
+            "rule_quote": "任务给出证明文件总页数 N 时，须提交第 1 至 N 页且每页页码可核对。明确缺页或页码超范围判为 reject；页码不可读判为 ambiguous。"
+          },
+          {
+            "material_id": "rc1-003-m2",
+            "page_index": 1,
+            "fact": "第 2 页 / 共 2 页",
+            "rule_quote": "任务给出证明文件总页数 N 时，须提交第 1 至 N 页且每页页码可核对。明确缺页或页码超范围判为 reject；页码不可读判为 ambiguous。"
+          }
+        ]
+      },
+      "expected_identity": {
+        "rule_id": "R003",
+        "rule_version": "3.0",
+        "rule_text": "任务给出证明文件总页数 N 时，须提交第 1 至 N 页且每页页码可核对。明确缺页或页码超范围判为 reject；页码不可读判为 ambiguous。"
+      }
+    },
+    "rc1-interface-R004": {
+      "source": "simulated_gateway_contract_only",
+      "image_sha256": [
+        "154c9a292b854e4050ce5ad4306fc2486081755c237bd6874f143cd953c41cdf"
+      ],
+      "response": {
+        "label": "pass",
+        "applicability": "applicable",
+        "reason_code": "interface_fixture",
+        "reason": "固定附签｜材料编号 QLAB-012345",
+        "evidence": [
+          {
+            "material_id": "rc1-004-m1",
+            "page_index": 1,
+            "fact": "固定附签｜材料编号 QLAB-012345",
+            "rule_quote": "使用附签承载审核字段时，至少一张图须同时显示附签、连接件和相连的商品或包装。只提交脱离载体的附签照片判为 reject。"
+          }
+        ]
+      },
+      "expected_identity": {
+        "rule_id": "R004",
+        "rule_version": "3.0",
+        "rule_text": "使用附签承载审核字段时，至少一张图须同时显示附签、连接件和相连的商品或包装。只提交脱离载体的附签照片判为 reject。"
+      }
+    },
+    "rc1-interface-R006": {
+      "source": "simulated_gateway_contract_only",
+      "image_sha256": [
+        "6cab495ba4e773e79228bfb315fa33ba88f0cf26a2825648e33b936b2277dfee"
+      ],
+      "response": {
+        "label": "pass",
+        "applicability": "applicable",
+        "reason_code": "interface_fixture",
+        "reason": "批次号 20260701-029",
+        "evidence": [
+          {
+            "material_id": "rc1-006-m1",
+            "page_index": 1,
+            "fact": "批次号 20260701-029",
+            "rule_quote": "批次号和序列号只能由实拍图作为本任务证据。若材料仅包含标为设计稿或渲染图的文件，判为 reject；文件来源类型未知判为 ambiguous。"
+          }
+        ]
+      },
+      "expected_identity": {
+        "rule_id": "R006",
+        "rule_version": "3.0",
+        "rule_text": "批次号和序列号只能由实拍图作为本任务证据。若材料仅包含标为设计稿或渲染图的文件，判为 reject；文件来源类型未知判为 ambiguous。"
+      }
+    },
+    "rc1-interface-R007": {
+      "source": "simulated_gateway_contract_only",
+      "image_sha256": [
+        "2c35427013e3108afa670e1daec03e7a3179181182b20d37ff15583e6c6996ba"
+      ],
+      "response": {
+        "label": "pass",
+        "applicability": "applicable",
+        "reason_code": "interface_fixture",
+        "reason": "型号 A0-1",
+        "evidence": [
+          {
+            "material_id": "rc1-007-m1",
+            "page_index": 1,
+            "fact": "型号 A0-1",
+            "rule_quote": "包装中标为“型号”的字段须与 declared_model 按总则型号规则一致。完整型号区域内明确缺失或不一致判为 reject；读不清判为 ambiguous。"
+          }
+        ]
+      },
+      "expected_identity": {
+        "rule_id": "R007",
+        "rule_version": "3.0",
+        "rule_text": "包装中标为“型号”的字段须与 declared_model 按总则型号规则一致。完整型号区域内明确缺失或不一致判为 reject；读不清判为 ambiguous。"
+      }
+    },
+    "rc1-interface-R008": {
+      "source": "simulated_gateway_contract_only",
+      "image_sha256": [
+        "25a88a6525105b61d0a91b5395a78b6b1f1d211cfb0a1f35eb3cf2519667ad47"
+      ],
+      "response": {
+        "label": "pass",
+        "applicability": "applicable",
+        "reason_code": "interface_fixture",
+        "reason": "组件型号 A0-1、B0-2",
+        "evidence": [
+          {
+            "material_id": "rc1-008-m1",
+            "page_index": 1,
+            "fact": "组件型号 A0-1、B0-2",
+            "rule_quote": "套装外包装列出的组件型号集合须等于 declared_component_models，重复出现不增加覆盖。缺少或多出任何型号判为 reject；列表不完整可见时判为 ambiguous。"
+          }
+        ]
+      },
+      "expected_identity": {
+        "rule_id": "R008",
+        "rule_version": "3.0",
+        "rule_text": "套装外包装列出的组件型号集合须等于 declared_component_models，重复出现不增加覆盖。缺少或多出任何型号判为 reject；列表不完整可见时判为 ambiguous。"
+      }
+    },
+    "rc1-interface-R009": {
+      "source": "simulated_gateway_contract_only",
+      "image_sha256": [
+        "f9a7ced70cfd3af97a02b5c96ac34c8b576ae13011df2b3039133507d55879b3",
+        "bec886f14d30858b5f42712cced4c17db6e33b21920682b2e02f0c4403aafd23"
+      ],
+      "response": {
+        "label": "pass",
+        "applicability": "applicable",
+        "reason_code": "interface_fixture",
+        "reason": "序列号 SN-0101；序列号 SN-0102",
+        "evidence": [
+          {
+            "material_id": "rc1-009-m1",
+            "page_index": 1,
+            "fact": "序列号 SN-0101",
+            "rule_quote": "申报独立销售的多件商品，每件须有可读序列号且各序列号互不相同。缺号或重复判为 reject；因图像质量无法确认时判为 ambiguous。"
+          },
+          {
+            "material_id": "rc1-009-m2",
+            "page_index": 1,
+            "fact": "序列号 SN-0102",
+            "rule_quote": "申报独立销售的多件商品，每件须有可读序列号且各序列号互不相同。缺号或重复判为 reject；因图像质量无法确认时判为 ambiguous。"
+          }
+        ]
+      },
+      "expected_identity": {
+        "rule_id": "R009",
+        "rule_version": "3.0",
+        "rule_text": "申报独立销售的多件商品，每件须有可读序列号且各序列号互不相同。缺号或重复判为 reject；因图像质量无法确认时判为 ambiguous。"
+      }
+    },
+    "rc1-interface-R010": {
+      "source": "simulated_gateway_contract_only",
+      "image_sha256": [
+        "eeb8f55eb4c72b5c61fc68a36082aabc0831d2df832a7aa35f8466276fcec6e2"
+      ],
+      "response": {
+        "model_identity_pages": [
+          {
+            "primary": {
+              "status": "readable",
+              "value": "A0-1",
+              "bbox": null
+            },
+            "compatible": {
+              "status": "readable",
+              "value": [
+                "A0-2"
+              ],
+              "bbox": null
+            },
+            "material_id": "rc1-010-m1",
+            "page_index": 1
+          }
+        ]
+      },
+      "expected_identity": {
+        "rule_id": "R010",
+        "rule_version": "3.0",
+        "rule_text": "包装同时列出主型号和兼容型号时，declared_model 必须与“主型号”字段匹配。只出现在“兼容型号”列表中不满足要求。"
+      }
+    },
+    "rc1-interface-R011": {
+      "source": "simulated_gateway_contract_only",
+      "image_sha256": [
+        "7d144bc904e0262e0e8b4bed24b0376ce91db84eff35e481e7950474380c286a",
+        "59b9a920b9055df69c7bf20a53e0b92a32243b997b06edd93e613f0f9f558d89"
+      ],
+      "response": {
+        "label": "pass",
+        "applicability": "applicable",
+        "reason_code": "interface_fixture",
+        "reason": "旧型号 B0-2；旧型号 B0-2 替代为 A0-1",
+        "evidence": [
+          {
+            "material_id": "rc1-011-m1",
+            "page_index": 1,
+            "fact": "旧型号 B0-2",
+            "rule_quote": "若包装使用 old_model，证明文件须明确写出 old_model 到 declared_model 的一对一替代关系。只同时列出两个型号而无替代关系不满足要求。"
+          },
+          {
+            "material_id": "rc1-011-m2",
+            "page_index": 1,
+            "fact": "旧型号 B0-2 替代为 A0-1",
+            "rule_quote": "若包装使用 old_model，证明文件须明确写出 old_model 到 declared_model 的一对一替代关系。只同时列出两个型号而无替代关系不满足要求。"
+          }
+        ]
+      },
+      "expected_identity": {
+        "rule_id": "R011",
+        "rule_version": "3.0",
+        "rule_text": "若包装使用 old_model，证明文件须明确写出 old_model 到 declared_model 的一对一替代关系。只同时列出两个型号而无替代关系不满足要求。"
+      }
+    },
+    "rc1-interface-R012": {
+      "source": "simulated_gateway_contract_only",
+      "image_sha256": [
+        "2c35427013e3108afa670e1daec03e7a3179181182b20d37ff15583e6c6996ba"
+      ],
+      "response": {
+        "label": "pass",
+        "applicability": "applicable",
+        "reason_code": "interface_fixture",
+        "reason": "型号 A0-1",
+        "evidence": [
+          {
+            "material_id": "rc1-012-m1",
+            "page_index": 1,
+            "fact": "型号 A0-1",
+            "rule_quote": "型号含数字 0 或 1 时，包装与申报必须仍按字符身份匹配，不接受字母 O 或 I 替代。图像无法区分相似字符时判为 ambiguous。"
+          }
+        ]
+      },
+      "expected_identity": {
+        "rule_id": "R012",
+        "rule_version": "3.0",
+        "rule_text": "型号含数字 0 或 1 时，包装与申报必须仍按字符身份匹配，不接受字母 O 或 I 替代。图像无法区分相似字符时判为 ambiguous。"
+      }
+    },
+    "rc1-interface-R013": {
+      "source": "simulated_gateway_contract_only",
+      "image_sha256": [
+        "66a80dc4b84538b7e507e80a65249989c0d0da885f8b68b8ca6daeb45b906d6a"
+      ],
+      "response": {
+        "label": "pass",
+        "applicability": "applicable",
+        "reason_code": "interface_fixture",
+        "reason": "材料编号 QLAB-012345",
+        "evidence": [
+          {
+            "material_id": "rc1-013-m1",
+            "page_index": 1,
+            "fact": "材料编号 QLAB-012345",
+            "rule_quote": "包装“材料编号”须为大写 QLAB- 后接恰好 6 位数字，前导零保留。字段清晰但格式不符判为 reject。"
+          }
+        ]
+      },
+      "expected_identity": {
+        "rule_id": "R013",
+        "rule_version": "3.0",
+        "rule_text": "包装“材料编号”须为大写 QLAB- 后接恰好 6 位数字，前导零保留。字段清晰但格式不符判为 reject。"
+      }
+    },
+    "rc1-interface-R014": {
+      "source": "simulated_gateway_contract_only",
+      "image_sha256": [
+        "26911bfa8604f4646fc82e17bbac4ad2260f5f53623b21bc7fd124eaf4472536"
+      ],
+      "response": {
+        "batch_pages": [
+          {
+            "batch": {
+              "status": "readable",
+              "value": "20260228-001",
+              "bbox": null
+            },
+            "material_id": "rc1-014-m1",
+            "page_index": 1
+          }
+        ]
+      },
+      "expected_identity": {
+        "rule_id": "R014",
+        "rule_version": "3.0",
+        "rule_text": "包装“批次号”须为真实公历日期 YYYYMMDD、一个半角连字符、3 位数字流水号。非法日期或字段结构错误判为 reject。"
+      }
+    },
+    "rc1-interface-R015": {
+      "source": "simulated_gateway_contract_only",
+      "image_sha256": [
+        "f0711d3bd4f06bb83ae49b4cc1a975c2fc0d2ec792046fba05e49687c12aadf2"
+      ],
+      "response": {
+        "label": "pass",
+        "applicability": "applicable",
+        "reason_code": "interface_fixture",
+        "reason": "件数 2件",
+        "evidence": [
+          {
+            "material_id": "rc1-015-m1",
+            "page_index": 1,
+            "fact": "件数 2件",
+            "rule_quote": "“件数”字段须为不带小数点的正整数，后接“件”；0、负数、小数或仅写“一套”不满足要求。"
+          }
+        ]
+      },
+      "expected_identity": {
+        "rule_id": "R015",
+        "rule_version": "3.0",
+        "rule_text": "“件数”字段须为不带小数点的正整数，后接“件”；0、负数、小数或仅写“一套”不满足要求。"
+      }
+    },
+    "rc1-interface-R016": {
+      "source": "simulated_gateway_contract_only",
+      "image_sha256": [
+        "e30cdb281e0e5c59f85c23bad37dd962ec54356611e620290cf4efb835d31853"
+      ],
+      "response": {
+        "label": "pass",
+        "applicability": "applicable",
+        "reason_code": "interface_fixture",
+        "reason": "支持地址 https://example.org/support",
+        "evidence": [
+          {
+            "material_id": "rc1-016-m1",
+            "page_index": 1,
+            "fact": "支持地址 https://example.org/support",
+            "rule_quote": "包装“支持地址”须以 https:// 开头并具有非空主机名。只印二维码而无可见地址文字不满足本条；不要求联网访问。"
+          }
+        ]
+      },
+      "expected_identity": {
+        "rule_id": "R016",
+        "rule_version": "3.0",
+        "rule_text": "包装“支持地址”须以 https:// 开头并具有非空主机名。只印二维码而无可见地址文字不满足本条；不要求联网访问。"
+      }
+    },
+    "rc1-interface-R017": {
+      "source": "simulated_gateway_contract_only",
+      "image_sha256": [
+        "70c49144a46869d47a0664cd829a5235632fb5d937d827807d65c0fa0efd07f7"
+      ],
+      "response": {
+        "label": "pass",
+        "applicability": "applicable",
+        "reason_code": "interface_fixture",
+        "reason": "启用日 2029-01-01｜截止日 2029-12-31",
+        "evidence": [
+          {
+            "material_id": "rc1-017-m1",
+            "page_index": 1,
+            "fact": "启用日 2029-01-01｜截止日 2029-12-31",
+            "rule_quote": "标签同时给出“启用日”和“截止日”时，两者须为合法日期且启用日不晚于截止日。只给出一端不满足要求。"
+          }
+        ]
+      },
+      "expected_identity": {
+        "rule_id": "R017",
+        "rule_version": "3.0",
+        "rule_text": "标签同时给出“启用日”和“截止日”时，两者须为合法日期且启用日不晚于截止日。只给出一端不满足要求。"
+      }
+    },
+    "rc1-interface-R018": {
+      "source": "simulated_gateway_contract_only",
+      "image_sha256": [
+        "c16e43215840ac258f3f46741fe80b591b7ab55209af36959b89c6ae003028ed"
+      ],
+      "response": {
+        "label": "pass",
+        "applicability": "applicable",
+        "reason_code": "interface_fixture",
+        "reason": "产品名称 练习盒｜Product Name Practice box",
+        "evidence": [
+          {
+            "material_id": "rc1-018-m1",
+            "page_index": 1,
+            "fact": "产品名称 练习盒｜Product Name Practice box",
+            "rule_quote": "标为双语版的包装须同时提供“产品名称”和“Product Name”两个非空字段。只判断字段存在与非空，不要求两个名称逐字翻译一致。"
+          }
+        ]
+      },
+      "expected_identity": {
+        "rule_id": "R018",
+        "rule_version": "3.0",
+        "rule_text": "标为双语版的包装须同时提供“产品名称”和“Product Name”两个非空字段。只判断字段存在与非空，不要求两个名称逐字翻译一致。"
+      }
+    },
+    "rc1-interface-R019": {
+      "source": "simulated_gateway_contract_only",
+      "image_sha256": [
+        "1e4c94834e0f6cf681d058052d9315ab0662a76d2cb60129b18ea743bff4a2fb"
+      ],
+      "response": {
+        "label": "pass",
+        "applicability": "applicable",
+        "reason_code": "interface_fixture",
+        "reason": "正面｜主型号 A0-1",
+        "evidence": [
+          {
+            "material_id": "rc1-019-m1",
+            "page_index": 1,
+            "fact": "正面｜主型号 A0-1",
+            "rule_quote": "主型号标签应位于任务指定的包装正面；仅在背面或侧面出现不满足要求。正面视图未提交按证据不足处理。"
+          }
+        ]
+      },
+      "expected_identity": {
+        "rule_id": "R019",
+        "rule_version": "3.0",
+        "rule_text": "主型号标签应位于任务指定的包装正面；仅在背面或侧面出现不满足要求。正面视图未提交按证据不足处理。"
+      }
+    },
+    "rc1-interface-R020": {
+      "source": "simulated_gateway_contract_only",
+      "image_sha256": [
+        "0d05330f02a1192e1ae76ac984fdba8272888d00cc627a57b8fc1b80e941fc08"
+      ],
+      "response": {
+        "label": "pass",
+        "applicability": "applicable",
+        "reason_code": "interface_fixture",
+        "reason": "本体｜序列号 SN-0101",
+        "evidence": [
+          {
+            "material_id": "rc1-020-m1",
+            "page_index": 1,
+            "fact": "本体｜序列号 SN-0101",
+            "rule_quote": "序列号应直接标记或固定在商品本体上。仅出现在外包装或可自由取下的说明纸上不满足要求。"
+          }
+        ]
+      },
+      "expected_identity": {
+        "rule_id": "R020",
+        "rule_version": "3.0",
+        "rule_text": "序列号应直接标记或固定在商品本体上。仅出现在外包装或可自由取下的说明纸上不满足要求。"
+      }
+    },
+    "rc1-interface-R022": {
+      "source": "simulated_gateway_contract_only",
+      "image_sha256": [
+        "154c9a292b854e4050ce5ad4306fc2486081755c237bd6874f143cd953c41cdf"
+      ],
+      "response": {
+        "label": "pass",
+        "applicability": "applicable",
+        "reason_code": "interface_fixture",
+        "reason": "固定附签｜材料编号 QLAB-012345",
+        "evidence": [
+          {
+            "material_id": "rc1-022-m1",
+            "page_index": 1,
+            "fact": "固定附签｜材料编号 QLAB-012345",
+            "rule_quote": "package_longest_edge_mm 小于 80 时，材料编号可位于固定附签；大于或等于 80 时须在外包装。尺寸缺失判为 ambiguous，不从照片估计。"
+          }
+        ]
+      },
+      "expected_identity": {
+        "rule_id": "R022",
+        "rule_version": "3.0",
+        "rule_text": "package_longest_edge_mm 小于 80 时，材料编号可位于固定附签；大于或等于 80 时须在外包装。尺寸缺失判为 ambiguous，不从照片估计。"
+      }
+    },
+    "rc1-interface-R023": {
+      "source": "simulated_gateway_contract_only",
+      "image_sha256": [
+        "98cde6031fad25727592837f72440f2939ba605c9460a99365da8fdd4b9b4c12"
+      ],
+      "response": {
+        "label": "pass",
+        "applicability": "applicable",
+        "reason_code": "interface_fixture",
+        "reason": "型号 A0-1｜材料编号 QLAB-012345",
+        "evidence": [
+          {
+            "material_id": "rc1-023-m1",
+            "page_index": 1,
+            "fact": "型号 A0-1｜材料编号 QLAB-012345",
+            "rule_quote": "标签同时承载型号和材料编号时，两字段都不得被任务标明的开封切线穿过。切线只穿过空白边缘可接受。"
+          }
+        ]
+      },
+      "expected_identity": {
+        "rule_id": "R023",
+        "rule_version": "3.0",
+        "rule_text": "标签同时承载型号和材料编号时，两字段都不得被任务标明的开封切线穿过。切线只穿过空白边缘可接受。"
+      }
+    },
+    "rc1-interface-R024": {
+      "source": "simulated_gateway_contract_only",
+      "image_sha256": [
+        "e60507775c77e8d77cfeb5400dbe6e408bc5eaa8bb3b855fd8776e4b78dd6bc2"
+      ],
+      "response": {
+        "label": "pass",
+        "applicability": "applicable",
+        "reason_code": "interface_fixture",
+        "reason": "型号 A0-1",
+        "evidence": [
+          {
+            "material_id": "rc1-024-m1",
+            "page_index": 1,
+            "fact": "型号 A0-1",
+            "rule_quote": "指定标准正视图中，练习标志的中心点须位于展示面上半区，正好在水平中线允许。非标准正视图不足以判定比例时判为 ambiguous。"
+          }
+        ]
+      },
+      "expected_identity": {
+        "rule_id": "R024",
+        "rule_version": "3.0",
+        "rule_text": "指定标准正视图中，练习标志的中心点须位于展示面上半区，正好在水平中线允许。非标准正视图不足以判定比例时判为 ambiguous。"
+      }
+    },
+    "rc1-interface-R025": {
+      "source": "simulated_gateway_contract_only",
+      "image_sha256": [
+        "e60507775c77e8d77cfeb5400dbe6e408bc5eaa8bb3b855fd8776e4b78dd6bc2"
+      ],
+      "response": {
+        "label": "pass",
+        "applicability": "applicable",
+        "reason_code": "interface_fixture",
+        "reason": "型号 A0-1",
+        "evidence": [
+          {
+            "material_id": "rc1-025-m1",
+            "page_index": 1,
+            "fact": "型号 A0-1",
+            "rule_quote": "申报使用“圆标”的包装须展示一个闭合空心圆，圆内不得有文字。实心圆或明显未闭合圆弧不符合；遮挡无法确认判为 ambiguous。"
+          }
+        ]
+      },
+      "expected_identity": {
+        "rule_id": "R025",
+        "rule_version": "3.0",
+        "rule_text": "申报使用“圆标”的包装须展示一个闭合空心圆，圆内不得有文字。实心圆或明显未闭合圆弧不符合；遮挡无法确认判为 ambiguous。"
+      }
+    },
+    "rc1-interface-R026": {
+      "source": "simulated_gateway_contract_only",
+      "image_sha256": [
+        "f2b195967ab491039ca8174b88de4df6c33724664c90ad8a864056085078624a"
+      ],
+      "response": {
+        "label": "pass",
+        "applicability": "applicable",
+        "reason_code": "interface_fixture",
+        "reason": "型号 A0-1",
+        "evidence": [
+          {
+            "material_id": "rc1-026-m1",
+            "page_index": 1,
+            "fact": "型号 A0-1",
+            "rule_quote": "“三角点标”由闭合三角形边框与框内一个实心点组成。缺少任一元素、点在框外或有多个点不符合。"
+          }
+        ]
+      },
+      "expected_identity": {
+        "rule_id": "R026",
+        "rule_version": "3.0",
+        "rule_text": "“三角点标”由闭合三角形边框与框内一个实心点组成。缺少任一元素、点在框外或有多个点不符合。"
+      }
+    },
+    "rc1-interface-R027": {
+      "source": "simulated_gateway_contract_only",
+      "image_sha256": [
+        "1cd84434c9ba2db34d2e553134b88481f5bc6c4961be782c6bd3b1432e8a01d1"
+      ],
+      "response": {
+        "label": "pass",
+        "applicability": "applicable",
+        "reason_code": "interface_fixture",
+        "reason": "型号 A0-1",
+        "evidence": [
+          {
+            "material_id": "rc1-027-m1",
+            "page_index": 1,
+            "fact": "型号 A0-1",
+            "rule_quote": "指定包装正视图中须同时有圆标和方标，且圆标中心位于方标中心左侧。上下排列但横坐标相同不符合。"
+          }
+        ]
+      },
+      "expected_identity": {
+        "rule_id": "R027",
+        "rule_version": "3.0",
+        "rule_text": "指定包装正视图中须同时有圆标和方标，且圆标中心位于方标中心左侧。上下排列但横坐标相同不符合。"
+      }
+    },
+    "rc1-interface-R028": {
+      "source": "simulated_gateway_contract_only",
+      "image_sha256": [
+        "a2bce0cb53b83e312c223dd6e7ce2e7c945422944eed583b53c00734a69cca44"
+      ],
+      "response": {
+        "label": "pass",
+        "applicability": "applicable",
+        "reason_code": "interface_fixture",
+        "reason": "蓝版",
+        "evidence": [
+          {
+            "material_id": "rc1-028-m1",
+            "page_index": 1,
+            "fact": "蓝版",
+            "rule_quote": "声明“蓝版”的包装标识区须包含蓝色圆点，声明“黄版”须包含黄色圆点。黑白照片无法判断颜色时判为 ambiguous。"
+          }
+        ]
+      },
+      "expected_identity": {
+        "rule_id": "R028",
+        "rule_version": "3.0",
+        "rule_text": "声明“蓝版”的包装标识区须包含蓝色圆点，声明“黄版”须包含黄色圆点。黑白照片无法判断颜色时判为 ambiguous。"
+      }
+    },
+    "rc1-interface-R029": {
+      "source": "simulated_gateway_contract_only",
+      "image_sha256": [
+        "b8f4ffcd788ba08ad1b2b393bf01165ce101da0e7bbe8a85a3aef98949543752"
+      ],
+      "response": {
+        "label": "pass",
+        "applicability": "applicable",
+        "reason_code": "interface_fixture",
+        "reason": "型号 A0-1",
+        "evidence": [
+          {
+            "material_id": "rc1-029-m1",
+            "page_index": 1,
+            "fact": "型号 A0-1",
+            "rule_quote": "包装正面须恰好出现三个未作废的实心星形标志。两枚或四枚均不符合；主面未完整展示时不能认定数量满足。"
+          }
+        ]
+      },
+      "expected_identity": {
+        "rule_id": "R029",
+        "rule_version": "3.0",
+        "rule_text": "包装正面须恰好出现三个未作废的实心星形标志。两枚或四枚均不符合；主面未完整展示时不能认定数量满足。"
+      }
+    },
+    "rc1-interface-R030": {
+      "source": "simulated_gateway_contract_only",
+      "image_sha256": [
+        "4936d39d1b5593f81811a63351642225b894a5e373e6cec390476e0279280aef"
+      ],
+      "response": {
+        "label": "pass",
+        "applicability": "applicable",
+        "reason_code": "interface_fixture",
+        "reason": "A0-1",
+        "evidence": [
+          {
+            "material_id": "rc1-030-m1",
+            "page_index": 1,
+            "fact": "A0-1",
+            "rule_quote": "在指定标准正视图中，练习标志高度须不小于同组型号文字字符高度的 1.5 倍。恰好等于允许；透视或遮挡影响测量时判为 ambiguous。"
+          }
+        ]
+      },
+      "expected_identity": {
+        "rule_id": "R030",
+        "rule_version": "3.0",
+        "rule_text": "在指定标准正视图中，练习标志高度须不小于同组型号文字字符高度的 1.5 倍。恰好等于允许；透视或遮挡影响测量时判为 ambiguous。"
+      }
+    },
+    "rc1-interface-R031": {
+      "source": "simulated_gateway_contract_only",
+      "image_sha256": [
+        "f6ebb407d9cbf27286e4bd848e5d9b35676398abf362e4bdfcc135fd0e997613"
+      ],
+      "response": {
+        "label": "pass",
+        "applicability": "applicable",
+        "reason_code": "interface_fixture",
+        "reason": "仅供练习使用",
+        "evidence": [
+          {
+            "material_id": "rc1-031-m1",
+            "page_index": 1,
+            "fact": "仅供练习使用",
+            "rule_quote": "包装须完整出现“仅供练习使用”六个汉字，允许字符间换行，不允许缺字、同音替换或只写“练习用”。"
+          }
+        ]
+      },
+      "expected_identity": {
+        "rule_id": "R031",
+        "rule_version": "3.0",
+        "rule_text": "包装须完整出现“仅供练习使用”六个汉字，允许字符间换行，不允许缺字、同音替换或只写“练习用”。"
+      }
+    },
+    "rc1-interface-R032": {
+      "source": "simulated_gateway_contract_only",
+      "image_sha256": [
+        "29b7af5f4a3c65c731480005c8de65cabcdff27c2e76165e63f76e167f131a63"
+      ],
+      "response": {
+        "label": "pass",
+        "applicability": "applicable",
+        "reason_code": "interface_fixture",
+        "reason": "仅供室内使用",
+        "evidence": [
+          {
+            "material_id": "rc1-032-m1",
+            "page_index": 1,
+            "fact": "仅供室内使用",
+            "rule_quote": "同一包装若出现“仅供室内使用”，不得同时出现“适合室外长期放置”。两句均明确可见即判为 reject，不以字号大小决定优先级。"
+          }
+        ]
+      },
+      "expected_identity": {
+        "rule_id": "R032",
+        "rule_version": "3.0",
+        "rule_text": "同一包装若出现“仅供室内使用”，不得同时出现“适合室外长期放置”。两句均明确可见即判为 reject，不以字号大小决定优先级。"
+      }
+    },
+    "rc1-interface-R033": {
+      "source": "simulated_gateway_contract_only",
+      "image_sha256": [
+        "fcc78d790c5c7e5ad21fcaabb62802948d942d0ae3ac284e4721f7971052fc91"
+      ],
+      "response": {
+        "label": "pass",
+        "applicability": "applicable",
+        "reason_code": "interface_fixture",
+        "reason": "1 连接底座\n2 固定主体\n3 检查连接",
+        "evidence": [
+          {
+            "material_id": "rc1-033-m1",
+            "page_index": 1,
+            "fact": "1 连接底座\n2 固定主体\n3 检查连接",
+            "rule_quote": "组装说明须按顺序标明“1 连接底座”“2 固定主体”“3 检查连接”。步骤缺失、重复编号或次序颠倒不符合。"
+          }
+        ]
+      },
+      "expected_identity": {
+        "rule_id": "R033",
+        "rule_version": "3.0",
+        "rule_text": "组装说明须按顺序标明“1 连接底座”“2 固定主体”“3 检查连接”。步骤缺失、重复编号或次序颠倒不符合。"
+      }
+    },
+    "rc1-interface-R034": {
+      "source": "simulated_gateway_contract_only",
+      "image_sha256": [
+        "949e525d0364e8d273edaa7ab0d8d44365713712da1984430e12621ac7cddeac"
+      ],
+      "response": {
+        "label": "pass",
+        "applicability": "applicable",
+        "reason_code": "interface_fixture",
+        "reason": "使用时不可拆卸\n收纳时可拆卸",
+        "evidence": [
+          {
+            "material_id": "rc1-034-m1",
+            "page_index": 1,
+            "fact": "使用时不可拆卸\n收纳时可拆卸",
+            "rule_quote": "申报可在收纳状态拆卸的商品，说明须同时给出“使用时不可拆卸”和“收纳时可拆卸”。缺失任一条件或将两条件互换不符合。"
+          }
+        ]
+      },
+      "expected_identity": {
+        "rule_id": "R034",
+        "rule_version": "3.0",
+        "rule_text": "申报可在收纳状态拆卸的商品，说明须同时给出“使用时不可拆卸”和“收纳时可拆卸”。缺失任一条件或将两条件互换不符合。"
+      }
+    },
+    "rc1-interface-R036": {
+      "source": "simulated_gateway_contract_only",
+      "image_sha256": [
+        "7d1110e0815c25b5a2ca7ed4ace182ec50e510e14edff51b1d0be30aca75f837"
+      ],
+      "response": {
+        "label": "pass",
+        "applicability": "applicable",
+        "reason_code": "interface_fixture",
+        "reason": "请勿倒置",
+        "evidence": [
+          {
+            "material_id": "rc1-036-m1",
+            "page_index": 1,
+            "fact": "请勿倒置",
+            "rule_quote": "需要“请勿倒置”的包装，不能仅显示“请倒置”或“倒置”。明确缺少否定词判为 reject；否定词被遮挡导致无法辨认判为 ambiguous。"
+          }
+        ]
+      },
+      "expected_identity": {
+        "rule_id": "R036",
+        "rule_version": "3.0",
+        "rule_text": "需要“请勿倒置”的包装，不能仅显示“请倒置”或“倒置”。明确缺少否定词判为 reject；否定词被遮挡导致无法辨认判为 ambiguous。"
+      }
+    },
+    "rc1-interface-R049": {
+      "source": "simulated_gateway_contract_only",
+      "image_sha256": [
+        "66a80dc4b84538b7e507e80a65249989c0d0da885f8b68b8ca6daeb45b906d6a",
+        "c95de17dc30079d9458e1b49762722a8014b5cbadba1ecae13ac45352a32ab61"
+      ],
+      "response": {
+        "label": "pass",
+        "applicability": "applicable",
+        "reason_code": "interface_fixture",
+        "reason": "材料编号 QLAB-012345；材料编号 QLAB-012345｜第 1 页",
+        "evidence": [
+          {
+            "material_id": "rc1-049-m1",
+            "page_index": 1,
+            "fact": "材料编号 QLAB-012345",
+            "rule_quote": "包装、证明首页和商品申报的材料编号须三方一致。仅任意两方一致不能满足本条。"
+          },
+          {
+            "material_id": "rc1-049-m2",
+            "page_index": 1,
+            "fact": "材料编号 QLAB-012345｜第 1 页",
+            "rule_quote": "包装、证明首页和商品申报的材料编号须三方一致。仅任意两方一致不能满足本条。"
+          }
+        ]
+      },
+      "expected_identity": {
+        "rule_id": "R049",
+        "rule_version": "3.0",
+        "rule_text": "包装、证明首页和商品申报的材料编号须三方一致。仅任意两方一致不能满足本条。"
+      }
+    },
+    "rc1-interface-R051": {
+      "source": "simulated_gateway_contract_only",
+      "image_sha256": [
+        "27ff9a9f907d7f2ee59bcca3b754cdc8c61760c6972b8ab6f28bdbe2f31e13d1",
+        "0d8f94db45c02cc4d135336f458a65cba95e495ed82d4c0ad867794fe380f824"
+      ],
+      "response": {
+        "label": "pass",
+        "applicability": "applicable",
+        "reason_code": "interface_fixture",
+        "reason": "批次号 0010；数字批次号 0008 至 0012",
+        "evidence": [
+          {
+            "material_id": "rc1-051-m1",
+            "page_index": 1,
+            "fact": "批次号 0010",
+            "rule_quote": "包装数字批次号须位于证明给出的数字闭区间内。批次号仅允许非负整数，前导零不影响本条数值比较。"
+          },
+          {
+            "material_id": "rc1-051-m2",
+            "page_index": 1,
+            "fact": "数字批次号 0008 至 0012",
+            "rule_quote": "包装数字批次号须位于证明给出的数字闭区间内。批次号仅允许非负整数，前导零不影响本条数值比较。"
+          }
+        ]
+      },
+      "expected_identity": {
+        "rule_id": "R051",
+        "rule_version": "3.0",
+        "rule_text": "包装数字批次号须位于证明给出的数字闭区间内。批次号仅允许非负整数，前导零不影响本条数值比较。"
+      }
+    },
+    "rc1-interface-R052": {
+      "source": "simulated_gateway_contract_only",
+      "image_sha256": [
+        "9327a3d9a1853c7fe9f0f01b3e89f5f31baac97c54b59cef1d37ef49fd330faf",
+        "fb0278023b9b05496390bdc07fa7fc1b25e1a1268db1914e1a76638980b8d639"
+      ],
+      "response": {
+        "label": "pass",
+        "applicability": "applicable",
+        "reason_code": "interface_fixture",
+        "reason": "型号 A0-1｜规格 8 mm；A0-1：8 mm｜A0-2：9 mm",
+        "evidence": [
+          {
+            "material_id": "rc1-052-m1",
+            "page_index": 1,
+            "fact": "型号 A0-1｜规格 8 mm",
+            "rule_quote": "证明文件每个型号对应一个规格。declared_model 对应规格须等于包装规格，不得借用同文件另一型号的规格。"
+          },
+          {
+            "material_id": "rc1-052-m2",
+            "page_index": 1,
+            "fact": "A0-1：8 mm｜A0-2：9 mm",
+            "rule_quote": "证明文件每个型号对应一个规格。declared_model 对应规格须等于包装规格，不得借用同文件另一型号的规格。"
+          }
+        ]
+      },
+      "expected_identity": {
+        "rule_id": "R052",
+        "rule_version": "3.0",
+        "rule_text": "证明文件每个型号对应一个规格。declared_model 对应规格须等于包装规格，不得借用同文件另一型号的规格。"
+      }
+    },
+    "rc1-interface-R053": {
+      "source": "simulated_gateway_contract_only",
+      "image_sha256": [
+        "4518fa755835e7d3c43dedd4b5c1e26cf76b5686461cc87ff9f55c12f0ded180",
+        "928b465dd3b27b00cb6a7337d9bcb9d0c8db3601bef945a94194e00920a7808d"
+      ],
+      "response": {
+        "label": "pass",
+        "applicability": "applicable",
+        "reason_code": "interface_fixture",
+        "reason": "主型号 A0-1｜材料编号 QLAB-012345；附图｜主型号 A0-1｜材料编号 QLAB-012345",
+        "evidence": [
+          {
+            "material_id": "rc1-053-m1",
+            "page_index": 1,
+            "fact": "主型号 A0-1｜材料编号 QLAB-012345",
+            "rule_quote": "包装实拍图上的主型号和材料编号须同时与证明附图中的可见字段匹配。只有图案、颜色或版式相似不满足要求。"
+          },
+          {
+            "material_id": "rc1-053-m2",
+            "page_index": 1,
+            "fact": "附图｜主型号 A0-1｜材料编号 QLAB-012345",
+            "rule_quote": "包装实拍图上的主型号和材料编号须同时与证明附图中的可见字段匹配。只有图案、颜色或版式相似不满足要求。"
+          }
+        ]
+      },
+      "expected_identity": {
+        "rule_id": "R053",
+        "rule_version": "3.0",
+        "rule_text": "包装实拍图上的主型号和材料编号须同时与证明附图中的可见字段匹配。只有图案、颜色或版式相似不满足要求。"
+      }
+    },
+    "rc1-interface-R054": {
+      "source": "simulated_gateway_contract_only",
+      "image_sha256": [
+        "2cd72b32533da1875560e4801267e394b1cc9ebfe4291dcc0afb390043bac3c1",
+        "c660f8232892cf48860ee132c081878c677e89ca345499f87cd4eadc978e2586"
+      ],
+      "response": {
+        "label": "ambiguous",
+        "applicability": "applicable",
+        "reason_code": "interface_fixture",
+        "reason": "材料编号 QLAB-012345｜联系方 甲工坊｜未作废；材料编号 QLAB-012345｜联系方 乙工坊｜未作废",
+        "evidence": [
+          {
+            "material_id": "rc1-054-m1",
+            "page_index": 1,
+            "fact": "材料编号 QLAB-012345｜联系方 甲工坊｜未作废",
+            "rule_quote": "两份均未作废且材料编号相同的证明文件，如果联系方名称不同，应判为 ambiguous 并指出冲突，不自行选择最新上传文件。"
+          },
+          {
+            "material_id": "rc1-054-m2",
+            "page_index": 1,
+            "fact": "材料编号 QLAB-012345｜联系方 乙工坊｜未作废",
+            "rule_quote": "两份均未作废且材料编号相同的证明文件，如果联系方名称不同，应判为 ambiguous 并指出冲突，不自行选择最新上传文件。"
+          }
+        ]
+      },
+      "expected_identity": {
+        "rule_id": "R054",
+        "rule_version": "3.0",
+        "rule_text": "两份均未作废且材料编号相同的证明文件，如果联系方名称不同，应判为 ambiguous 并指出冲突，不自行选择最新上传文件。"
+      }
+    },
+    "rc1-interface-R055": {
+      "source": "simulated_gateway_contract_only",
+      "image_sha256": [
+        "ddea6499e5d22dc978969adbe647b5c96de7dbb2036bd768293e02efe50bfc13"
+      ],
+      "response": {
+        "label": "pass",
+        "applicability": "applicable",
+        "reason_code": "interface_fixture",
+        "reason": "充电前阅读说明",
+        "evidence": [
+          {
+            "material_id": "rc1-055-m1",
+            "page_index": 1,
+            "fact": "充电前阅读说明",
+            "rule_quote": "仅当 category 为“桌面灯”且 power_mode 为“可充电”时，包装须包含“充电前阅读说明”。其他明确类别或供电方式不适用（label=pass，applicability=not_applicable）。"
+          }
+        ]
+      },
+      "expected_identity": {
+        "rule_id": "R055",
+        "rule_version": "3.0",
+        "rule_text": "仅当 category 为“桌面灯”且 power_mode 为“可充电”时，包装须包含“充电前阅读说明”。其他明确类别或供电方式不适用（label=pass，applicability=not_applicable）。"
+      }
+    },
+    "rc1-interface-R056": {
+      "source": "simulated_gateway_contract_only",
+      "image_sha256": [
+        "b7c7aae4a62f94e6a349b16ce685ce6631e72ef7325f9dafc9308311878e96b7"
+      ],
+      "response": {
+        "label": "pass",
+        "applicability": "applicable",
+        "reason_code": "interface_fixture",
+        "reason": "内含物 底座、灯体",
+        "evidence": [
+          {
+            "material_id": "rc1-056-m1",
+            "page_index": 1,
+            "fact": "内含物 底座、灯体",
+            "rule_quote": "declared_quantity 大于 1 时包装须有“内含物”清单；等于 1 时不适用（label=pass，applicability=not_applicable）。数量缺失或不是正整数时判为 ambiguous。"
+          }
+        ]
+      },
+      "expected_identity": {
+        "rule_id": "R056",
+        "rule_version": "3.0",
+        "rule_text": "declared_quantity 大于 1 时包装须有“内含物”清单；等于 1 时不适用（label=pass，applicability=not_applicable）。数量缺失或不是正整数时判为 ambiguous。"
+      }
+    },
+    "rc1-interface-R057": {
+      "source": "simulated_gateway_contract_only",
+      "image_sha256": [
+        "66a80dc4b84538b7e507e80a65249989c0d0da885f8b68b8ca6daeb45b906d6a"
+      ],
+      "response": {
+        "label": "pass",
+        "applicability": "applicable",
+        "reason_code": "interface_fixture",
+        "reason": "材料编号 QLAB-012345",
+        "evidence": [
+          {
+            "material_id": "rc1-057-m1",
+            "page_index": 1,
+            "fact": "材料编号 QLAB-012345",
+            "rule_quote": "材料编号可选择“包装上可见”或“固定附签上可见且连接关系明确”两种方案。任一方案完整满足即可，不得拼接两个不完整方案。"
+          }
+        ]
+      },
+      "expected_identity": {
+        "rule_id": "R057",
+        "rule_version": "3.0",
+        "rule_text": "材料编号可选择“包装上可见”或“固定附签上可见且连接关系明确”两种方案。任一方案完整满足即可，不得拼接两个不完整方案。"
+      }
+    },
+    "rc1-interface-R058": {
+      "source": "simulated_gateway_contract_only",
+      "image_sha256": [
+        "b437c835a1de0c24bff6d841941853e8ad0450f373469f4a62cab966af417b2a"
+      ],
+      "response": {
+        "label": "pass",
+        "applicability": "applicable",
+        "reason_code": "interface_fixture",
+        "reason": "生产日期 2026-01-01｜型号 NEW-A0-1",
+        "evidence": [
+          {
+            "material_id": "rc1-058-m1",
+            "page_index": 1,
+            "fact": "生产日期 2026-01-01｜型号 NEW-A0-1",
+            "rule_quote": "生产日期早于 2026-01-01 时型号前缀要求 OLD-，当天及之后要求 NEW-。前缀大小写精确比较，不按审核日期选版本。"
+          }
+        ]
+      },
+      "expected_identity": {
+        "rule_id": "R058",
+        "rule_version": "3.0",
+        "rule_text": "生产日期早于 2026-01-01 时型号前缀要求 OLD-，当天及之后要求 NEW-。前缀大小写精确比较，不按审核日期选版本。"
+      }
+    },
+    "rc1-interface-R059": {
+      "source": "simulated_gateway_contract_only",
+      "image_sha256": [
+        "5d94fd9b4aa979fecdc7e077de868641fac1ae38fbea0eae60bbb0bf2629fbc2"
+      ],
+      "response": {
+        "label": "pass",
+        "applicability": "applicable",
+        "reason_code": "interface_fixture",
+        "reason": "米色练习盒",
+        "evidence": [
+          {
+            "material_id": "rc1-059-m1",
+            "page_index": 1,
+            "fact": "米色练习盒",
+            "rule_quote": "本条要求所有练习盒都在正面展示空心圆；本条另规定蓝色练习盒正面不得出现空心圆。两项为同级要求，未指定例外或优先级。"
+          }
+        ]
+      },
+      "expected_identity": {
+        "rule_id": "R059",
+        "rule_version": "3.0",
+        "rule_text": "本条要求所有练习盒都在正面展示空心圆；本条另规定蓝色练习盒正面不得出现空心圆。两项为同级要求，未指定例外或优先级。"
+      }
+    }
+  },
+  "pages": {
+    "R050/b685d0b4ca88823280cd1cc133c1143ad8db0dea4f1241ecbcbcffc0a3bc7e7f": {
+      "response": {
+        "coverage": "complete",
+        "region": [
+          0.049,
+          0.084,
+          0.952,
+          0.922
+        ],
+        "tables": [
+          {
+            "kind": "list",
+            "coverage": "complete",
+            "bbox": [
+              0.079861,
+              0.194444,
+              0.896528,
+              0.358333
+            ],
+            "records": [
+              {
+                "status": "present",
+                "bbox": [
+                  0.09,
+                  0.219,
+                  0.223,
+                  0.244
+                ],
+                "component": {
+                  "value": "a",
+                  "bbox": [
+                    0.09,
+                    0.219,
+                    0.103,
+                    0.244
+                  ]
+                },
+                "model": {
+                  "value": "EDU-753",
+                  "bbox": [
+                    0.13,
+                    0.219,
+                    0.223,
+                    0.244
+                  ]
+                }
+              },
+              {
+                "status": "present",
+                "bbox": [
+                  0.09,
+                  0.286,
+                  0.223,
+                  0.311
+                ],
+                "component": {
+                  "value": "b",
+                  "bbox": [
+                    0.09,
+                    0.286,
+                    0.103,
+                    0.311
+                  ]
+                },
+                "model": {
+                  "value": "EDU-268",
+                  "bbox": [
+                    0.13,
+                    0.286,
+                    0.223,
+                    0.311
+                  ]
+                }
+              }
+            ]
+          }
+        ]
+      },
+      "source": "diagnostic_trace+source_review"
+    },
+    "R050/c4c619d5ee843361c6cdce163e3eb406c71829fc8bc9df314a4e897b8de9c883": {
+      "response": {
+        "coverage": "complete",
+        "region": [
+          0.049,
+          0.142,
+          0.951,
+          0.922
+        ],
+        "tables": [
+          {
+            "kind": "list",
+            "coverage": "complete",
+            "bbox": [
+              0.079861,
+              0.194444,
+              0.896528,
+              0.358333
+            ],
+            "records": [
+              {
+                "status": "present",
+                "bbox": [
+                  0.088194,
+                  0.215741,
+                  0.224306,
+                  0.243519
+                ],
+                "component": {
+                  "value": "a",
+                  "bbox": null
+                },
+                "model": {
+                  "value": "EDU-268",
+                  "bbox": null
+                }
+              },
+              {
+                "status": "present",
+                "bbox": [
+                  0.088889,
+                  0.283333,
+                  0.224306,
+                  0.311111
+                ],
+                "component": {
+                  "value": "b",
+                  "bbox": null
+                },
+                "model": {
+                  "value": "EDU-753",
+                  "bbox": null
+                }
+              }
+            ]
+          }
+        ]
+      },
+      "source": "frozen_trace+source_review"
+    },
+    "R050/d11abc0f21f510648ad68b564523d8f2fc6fbb4d2092a55284a016e2957d59ba": {
+      "response": {
+        "coverage": "complete",
+        "region": [
+          0.049,
+          0.083,
+          0.952,
+          0.922
+        ],
+        "tables": [
+          {
+            "kind": "list",
+            "coverage": "complete",
+            "bbox": [
+              0.128472,
+              0.180556,
+              0.861806,
+              0.276852
+            ],
+            "records": [
+              {
+                "status": "present",
+                "bbox": [
+                  0.136806,
+                  0.201852,
+                  0.272917,
+                  0.22963
+                ],
+                "component": {
+                  "value": "a",
+                  "bbox": null
+                },
+                "model": {
+                  "value": "EDU-753",
+                  "bbox": null
+                }
+              }
+            ]
+          }
+        ]
+      },
+      "source": "frozen_trace+source_review"
+    },
+    "R050/cf4ed4d3f783a2ef4c03f945e72a6213548a74478765c8a306a4acf1d03f7e0d": {
+      "response": {
+        "coverage": "complete",
+        "region": [
+          0.049,
+          0.083,
+          0.952,
+          0.921
+        ],
+        "tables": [
+          {
+            "kind": "list",
+            "coverage": "partial",
+            "bbox": [
+              0.163194,
+              0.226852,
+              0.820139,
+              0.390741
+            ],
+            "records": [
+              {
+                "status": "present",
+                "bbox": [
+                  0.171528,
+                  0.248148,
+                  0.307639,
+                  0.275926
+                ],
+                "component": {
+                  "value": "a",
+                  "bbox": [
+                    0.173,
+                    0.25,
+                    0.188,
+                    0.276
+                  ]
+                },
+                "model": {
+                  "value": "EDU-753",
+                  "bbox": [
+                    0.214,
+                    0.249,
+                    0.306,
+                    0.277
+                  ]
+                }
+              },
+              {
+                "status": "present",
+                "bbox": [
+                  0.172222,
+                  0.307407,
+                  0.306944,
+                  0.35
+                ],
+                "component": {
+                  "value": "b",
+                  "bbox": [
+                    0.173,
+                    0.317,
+                    0.186,
+                    0.344
+                  ]
+                },
+                "model": {
+                  "value": null,
+                  "bbox": [
+                    0.215,
+                    0.31,
+                    0.304,
+                    0.348
+                  ]
+                }
+              }
+            ]
+          }
+        ]
+      },
+      "source": "diagnostic_trace+source_review"
+    },
+    "R050/3d790b60a31ffbaf10c78cd4576058409a31b834f43a16981fa0b565a969f7b0": {
+      "response": {
+        "coverage": "complete",
+        "region": [
+          0.049,
+          0.083,
+          0.952,
+          0.923
+        ],
+        "tables": [
+          {
+            "kind": "matrix",
+            "coverage": "complete",
+            "bbox": [
+              0.174,
+              0.23,
+              0.939,
+              0.877
+            ],
+            "rows": [
+              {
+                "value": "T3",
+                "bbox": [
+                  0.135,
+                  0.356,
+                  0.156,
+                  0.379
+                ]
+              },
+              {
+                "value": "T2",
+                "bbox": [
+                  0.135,
+                  0.559,
+                  0.156,
+                  0.582
+                ]
+              },
+              {
+                "value": "T1",
+                "bbox": [
+                  0.135,
+                  0.763,
+                  0.156,
+                  0.786
+                ]
+              }
+            ],
+            "columns": [
+              {
+                "value": "P487",
+                "bbox": [
+                  0.282,
+                  0.23,
+                  0.317,
+                  0.248
+                ]
+              },
+              {
+                "value": "P213",
+                "bbox": [
+                  0.537,
+                  0.23,
+                  0.573,
+                  0.248
+                ]
+              },
+              {
+                "value": "P253",
+                "bbox": [
+                  0.793,
+                  0.23,
+                  0.828,
+                  0.248
+                ]
+              }
+            ],
+            "cells": [
+              [
+                {
+                  "status": "absent",
+                  "bbox": [
+                    0.174,
+                    0.264,
+                    0.429,
+                    0.468
+                  ]
+                },
+                {
+                  "status": "absent",
+                  "bbox": [
+                    0.429,
+                    0.264,
+                    0.683,
+                    0.468
+                  ]
+                },
+                {
+                  "status": "unreadable",
+                  "bbox": [
+                    0.683,
+                    0.264,
+                    0.938,
+                    0.468
+                  ]
+                }
+              ],
+              [
+                {
+                  "status": "present",
+                  "bbox": [
+                    0.174,
+                    0.468,
+                    0.429,
+                    0.672
+                  ]
+                },
+                {
+                  "status": "absent",
+                  "bbox": [
+                    0.429,
+                    0.468,
+                    0.683,
+                    0.672
+                  ]
+                },
+                {
+                  "status": "absent",
+                  "bbox": [
+                    0.683,
+                    0.468,
+                    0.938,
+                    0.672
+                  ]
+                }
+              ],
+              [
+                {
+                  "status": "absent",
+                  "bbox": [
+                    0.174,
+                    0.672,
+                    0.429,
+                    0.876
+                  ]
+                },
+                {
+                  "status": "present",
+                  "bbox": [
+                    0.429,
+                    0.672,
+                    0.683,
+                    0.876
+                  ]
+                },
+                {
+                  "status": "absent",
+                  "bbox": [
+                    0.683,
+                    0.672,
+                    0.938,
+                    0.876
+                  ]
+                }
+              ]
+            ],
+            "legend": {
+              "present": "黑点",
+              "absent": "空白",
+              "bbox": [
+                0.069,
+                0.163,
+                0.555,
+                0.219
+              ]
+            }
+          }
+        ]
+      },
+      "source": "frozen_trace+source_review"
+    },
+    "B001/3a3e9eb4bc4a2a10981b23799d4ca30110bb74ae604fcf118f3a25833b8fa68d": {
+      "response": {
+        "coverage": "complete",
+        "region": [
+          0.049,
+          0.083,
+          0.952,
+          0.923
+        ],
+        "objects": [
+          {
+            "kind": "label",
+            "coverage": "complete",
+            "bbox": [
+              0.465,
+              0.282,
+              0.91,
+              0.446
+            ],
+            "validity": "active",
+            "validity_bbox": null,
+            "fields": {
+              "model": {
+                "status": "readable",
+                "value": "EDU-753",
+                "line": "型号：EDU-753",
+                "bbox": [
+                  0.476,
+                  0.302,
+                  0.634,
+                  0.33
+                ]
+              },
+              "number": {
+                "status": "readable",
+                "value": "QLAB-753826",
+                "line": "材料编号：QLAB-753826",
+                "bbox": [
+                  0.476,
+                  0.369,
+                  0.728,
+                  0.398
+                ]
+              }
+            },
+            "carrier": "tag",
+            "connection": "attached",
+            "connection_bbox": [
+              0.381,
+              0.294,
+              0.469,
+              0.319
+            ]
+          }
+        ]
+      },
+      "source": "frozen_trace"
+    },
+    "B001/7cd2a74f3c93a9e8ae23c9ca74013cbb673a2f2dc291327cc8d1a34a0e6091cf": {
+      "response": {
+        "coverage": "complete",
+        "region": [
+          0.049,
+          0.083,
+          0.952,
+          0.922
+        ],
+        "objects": [
+          {
+            "kind": "certificate",
+            "coverage": "complete",
+            "bbox": [
+              0.073,
+              0.213,
+              0.778,
+              0.512
+            ],
+            "validity": "active",
+            "validity_bbox": null,
+            "fields": {
+              "number": {
+                "status": "readable",
+                "value": "QLAB-753826",
+                "line": "材料编号： QLAB-753826",
+                "bbox": [
+                  0.083,
+                  0.232,
+                  0.338,
+                  0.261
+                ]
+              },
+              "models": {
+                "status": "readable",
+                "value": "EDU-753",
+                "line": "覆盖型号： EDU-753",
+                "bbox": [
+                  0.083,
+                  0.299,
+                  0.287,
+                  0.329
+                ]
+              },
+              "start": {
+                "status": "readable",
+                "value": "2029-01-01",
+                "line": "有效起始日： 2029-01-01",
+                "bbox": [
+                  0.083,
+                  0.366,
+                  0.332,
+                  0.396
+                ]
+              },
+              "end": {
+                "status": "readable",
+                "value": "2029-07-12",
+                "line": "有效截止日： 2029-07-12",
+                "bbox": [
+                  0.083,
+                  0.432,
+                  0.332,
+                  0.463
+                ]
+              }
+            }
+          }
+        ]
+      },
+      "source": "frozen_trace"
+    },
+    "B001/a5ad67d8fbcce055ac73ddd9eee5f7098cd6a0e29a1fbdf1a6b14a7767bb8626": {
+      "response": {
+        "coverage": "complete",
+        "region": [
+          0.049,
+          0.083,
+          0.952,
+          0.922
+        ],
+        "objects": [
+          {
+            "kind": "certificate",
+            "coverage": "complete",
+            "bbox": [
+              0.163,
+              0.227,
+              0.82,
+              0.526
+            ],
+            "validity": "active",
+            "validity_bbox": null,
+            "fields": {
+              "number": {
+                "status": "readable",
+                "value": "QLAB-753826",
+                "line": "材料编号：QLAB-753826",
+                "bbox": [
+                  0.174,
+                  0.247,
+                  0.428,
+                  0.276
+                ]
+              },
+              "models": {
+                "status": "readable",
+                "value": "EDU-753",
+                "line": "覆盖型号：EDU-753",
+                "bbox": [
+                  0.174,
+                  0.314,
+                  0.378,
+                  0.343
+                ]
+              },
+              "start": {
+                "status": "readable",
+                "value": "2029-01-01",
+                "line": "有效起始日：2029-01-01",
+                "bbox": [
+                  0.174,
+                  0.382,
+                  0.424,
+                  0.411
+                ]
+              },
+              "end": {
+                "status": "readable",
+                "value": "2029-07-12",
+                "line": "有效截止日：2029-07-12",
+                "bbox": [
+                  0.174,
+                  0.449,
+                  0.425,
+                  0.478
+                ]
+              }
+            }
+          }
+        ]
+      },
+      "source": "frozen_trace"
+    },
+    "B001/267df4811073e6eaf1bbdecae665dff54daac3f5bb69d1591ff00eed1a1f565e": {
+      "response": {
+        "coverage": "complete",
+        "region": [
+          0.049,
+          0.083,
+          0.952,
+          0.922
+        ],
+        "objects": [
+          {
+            "kind": "label",
+            "coverage": "complete",
+            "bbox": [
+              0.465,
+              0.282,
+              0.91,
+              0.446
+            ],
+            "validity": "active",
+            "validity_bbox": null,
+            "fields": {
+              "model": {
+                "status": "readable",
+                "value": "EDU-753",
+                "line": "型号：EDU-753",
+                "bbox": [
+                  0.476,
+                  0.304,
+                  0.635,
+                  0.331
+                ]
+              },
+              "number": {
+                "status": "readable",
+                "value": "QLAB-753826",
+                "line": "材料编号：QLAB-753826",
+                "bbox": [
+                  0.476,
+                  0.372,
+                  0.73,
+                  0.4
+                ]
+              }
+            },
+            "carrier": "tag",
+            "connection": "attached",
+            "connection_bbox": [
+              0.381,
+              0.294,
+              0.467,
+              0.32
+            ]
+          }
+        ]
+      },
+      "source": "frozen_trace"
+    },
+    "B001/b5c31ffa856535fb704d8e033898a172b85f8bb4b4abbdd2351635296a06a481": {
+      "response": {
+        "coverage": "complete",
+        "region": [
+          0.049,
+          0.142,
+          0.952,
+          0.922
+        ],
+        "objects": [
+          {
+            "kind": "certificate",
+            "coverage": "complete",
+            "bbox": [
+              0.108,
+              0.171,
+              0.848,
+              0.47
+            ],
+            "validity": "active",
+            "validity_bbox": null,
+            "fields": {
+              "number": {
+                "status": "readable",
+                "value": "QLAB-753826",
+                "line": "材料编号：QLAB-753826",
+                "bbox": [
+                  0.118,
+                  0.193,
+                  0.371,
+                  0.219
+                ]
+              },
+              "models": {
+                "status": "readable",
+                "value": "EDU-753",
+                "line": "覆盖型号：EDU-753",
+                "bbox": [
+                  0.118,
+                  0.26,
+                  0.321,
+                  0.287
+                ]
+              },
+              "start": {
+                "status": "readable",
+                "value": "2029-01-01",
+                "line": "有效起始日：2029-01-01",
+                "bbox": [
+                  0.118,
+                  0.327,
+                  0.368,
+                  0.354
+                ]
+              },
+              "end": {
+                "status": "readable",
+                "value": "2029-07-12",
+                "line": "有效截止日：2029-07-12",
+                "bbox": [
+                  0.118,
+                  0.394,
+                  0.369,
+                  0.42
+                ]
+              }
+            }
+          }
+        ]
+      },
+      "source": "frozen_trace"
+    },
+    "B001/576d4e51076a5613a818f1fde99554bc1dad84ddcaa2557742feeca9f62e833d": {
+      "response": {
+        "coverage": "complete",
+        "region": [
+          0.049,
+          0.143,
+          0.952,
+          0.922
+        ],
+        "objects": [
+          {
+            "kind": "label",
+            "coverage": "complete",
+            "bbox": [
+              0.108,
+              0.171,
+              0.848,
+              0.335
+            ],
+            "validity": "active",
+            "validity_bbox": null,
+            "fields": {
+              "model": {
+                "status": "unreadable",
+                "value": null,
+                "line": null,
+                "bbox": [
+                  0.116667,
+                  0.186111,
+                  0.275,
+                  0.225
+                ]
+              },
+              "number": {
+                "status": "readable",
+                "value": "QLAB-753826",
+                "line": "材料编号：QLAB-753826",
+                "bbox": [
+                  0.118,
+                  0.258,
+                  0.371,
+                  0.287
+                ]
+              }
+            },
+            "carrier": "package",
+            "connection": "unknown",
+            "connection_bbox": null
+          }
+        ]
+      },
+      "source": "frozen_trace+source_review"
+    },
+    "B001/a1a5c2b37237a1eb674da271c8bd02948d033d063a4d87a8aa0e6cbc4145ab47": {
+      "response": {
+        "coverage": "complete",
+        "region": [
+          0.1292,
+          0.1815,
+          0.8611,
+          0.3452
+        ],
+        "objects": [
+          {
+            "kind": "label",
+            "coverage": "complete",
+            "bbox": [
+              0.1285,
+              0.1806,
+              0.8618,
+              0.3454
+            ],
+            "validity": "active",
+            "validity_bbox": null,
+            "fields": {
+              "model": {
+                "status": "readable",
+                "value": "EDU-753",
+                "line": "型号：EDU-753",
+                "bbox": [
+                  0.1389,
+                  0.2019,
+                  0.2979,
+                  0.2287
+                ]
+              },
+              "number": {
+                "status": "readable",
+                "value": "QLAB-753826",
+                "line": "材料编号：QLAB-753826",
+                "bbox": [
+                  0.1389,
+                  0.2694,
+                  0.3917,
+                  0.2963
+                ]
+              }
+            },
+            "carrier": "package",
+            "connection": "unknown",
+            "connection_bbox": null
+          }
+        ]
+      },
+      "source": "frozen_trace"
+    },
+    "B001/3d70edd0aeea04911efe0c45d8a77c6bb7d119ba61ea6e136851232e2b30f9bb": {
+      "response": {
+        "coverage": "complete",
+        "region": [
+          0.049,
+          0.083,
+          0.952,
+          0.923
+        ],
+        "objects": [
+          {
+            "kind": "certificate",
+            "coverage": "complete",
+            "bbox": [
+              0.129,
+              0.181,
+              0.861,
+              0.48
+            ],
+            "validity": "active",
+            "validity_bbox": null,
+            "fields": {
+              "number": {
+                "status": "readable",
+                "value": "QLAB-753826",
+                "line": "材料编号：QLAB-753826",
+                "bbox": [
+                  0.139,
+                  0.202,
+                  0.392,
+                  0.231
+                ]
+              },
+              "models": {
+                "status": "readable",
+                "value": "EDU-753",
+                "line": "覆盖型号：EDU-753",
+                "bbox": [
+                  0.139,
+                  0.271,
+                  0.343,
+                  0.3
+                ]
+              },
+              "start": {
+                "status": "readable",
+                "value": "2029-01-01",
+                "line": "有效起始日：2029-01-01",
+                "bbox": [
+                  0.139,
+                  0.338,
+                  0.388,
+                  0.367
+                ]
+              },
+              "end": {
+                "status": "readable",
+                "value": "2029-02-30",
+                "line": "有效截止日：2029-02-30",
+                "bbox": [
+                  0.139,
+                  0.405,
+                  0.388,
+                  0.434
+                ]
+              }
+            }
+          }
+        ]
+      },
+      "source": "frozen_trace"
+    },
+    "B001/68f98e6f2ff1c591a4b0b84d63a3f7037b4b5862a0d5df93e7183bd05f930f82": {
+      "response": {
+        "coverage": "complete",
+        "region": [
+          0.049,
+          0.083,
+          0.951,
+          0.922
+        ],
+        "objects": [
+          {
+            "kind": "certificate",
+            "coverage": "complete",
+            "bbox": [
+              0.108,
+              0.171,
+              0.848,
+              0.47
+            ],
+            "validity": "active",
+            "validity_bbox": null,
+            "fields": {
+              "number": {
+                "status": "readable",
+                "value": "QLAB-753826",
+                "line": "材料编号：QLAB-753826",
+                "bbox": [
+                  0.119,
+                  0.192,
+                  0.373,
+                  0.222
+                ]
+              },
+              "models": {
+                "status": "readable",
+                "value": "EDU-753",
+                "line": "覆盖型号：EDU-753",
+                "bbox": [
+                  0.119,
+                  0.258,
+                  0.32,
+                  0.287
+                ]
+              },
+              "start": {
+                "status": "readable",
+                "value": "2029-01-01",
+                "line": "有效起始日：2029-01-01",
+                "bbox": [
+                  0.119,
+                  0.326,
+                  0.365,
+                  0.355
+                ]
+              },
+              "end": {
+                "status": "readable",
+                "value": "2029-07-12",
+                "line": "有效截止日：2029-07-12",
+                "bbox": [
+                  0.119,
+                  0.394,
+                  0.368,
+                  0.422
+                ]
+              }
+            }
+          }
+        ]
+      },
+      "source": "frozen_trace"
+    },
+    "B001/a7cce7b0e5da4f124533a37e82e56abbfd5cd63a48f4fee5428f2d01b20656b0": {
+      "response": {
+        "coverage": "complete",
+        "region": [
+          0.049,
+          0.142,
+          0.952,
+          0.922
+        ],
+        "objects": [
+          {
+            "kind": "label",
+            "coverage": "complete",
+            "bbox": [
+              0.108,
+              0.171,
+              0.848,
+              0.335
+            ],
+            "validity": "active",
+            "validity_bbox": null,
+            "fields": {
+              "model": {
+                "status": "readable",
+                "value": "EDU-753",
+                "line": "型号：EDU-753",
+                "bbox": [
+                  0.118,
+                  0.194,
+                  0.278,
+                  0.221
+                ]
+              },
+              "number": {
+                "status": "readable",
+                "value": "QLAB-753826",
+                "line": "材料编号：QLAB-753826",
+                "bbox": [
+                  0.118,
+                  0.261,
+                  0.37,
+                  0.288
+                ]
+              }
+            },
+            "carrier": "package",
+            "connection": "unknown",
+            "connection_bbox": null
+          }
+        ]
+      },
+      "source": "frozen_trace"
+    },
+    "B001/e5ce2210d9b8b7b13c8cf70b44155ecf96996b8f117da6d48a760c3ed435ac5d": {
+      "response": {
+        "coverage": "complete",
+        "region": [
+          0.049,
+          0.083,
+          0.951,
+          0.922
+        ],
+        "objects": [
+          {
+            "kind": "certificate",
+            "coverage": "complete",
+            "bbox": [
+              0.163,
+              0.227,
+              0.82,
+              0.526
+            ],
+            "validity": "active",
+            "validity_bbox": null,
+            "fields": {
+              "number": {
+                "status": "readable",
+                "value": "QLAB-753826",
+                "line": "材料编号：QLAB-753826",
+                "bbox": [
+                  0.174,
+                  0.248,
+                  0.427,
+                  0.275
+                ]
+              },
+              "models": {
+                "status": "readable",
+                "value": "EDU-753",
+                "line": "覆盖型号：EDU-753",
+                "bbox": [
+                  0.174,
+                  0.315,
+                  0.377,
+                  0.342
+                ]
+              },
+              "start": {
+                "status": "readable",
+                "value": "2029-01-01",
+                "line": "有效起始日：2029-01-01",
+                "bbox": [
+                  0.174,
+                  0.383,
+                  0.424,
+                  0.409
+                ]
+              },
+              "end": {
+                "status": "readable",
+                "value": "2029-07-12",
+                "line": "有效截止日：2029-07-12",
+                "bbox": [
+                  0.174,
+                  0.45,
+                  0.425,
+                  0.476
+                ]
+              }
+            }
+          }
+        ]
+      },
+      "source": "frozen_trace"
+    },
+    "B001/999371c8a36da1a29fb00102c85720d74c992618955eeca2ed4f2eb143824bcc": {
+      "response": {
+        "coverage": "complete",
+        "region": [
+          0.049,
+          0.083,
+          0.952,
+          0.922
+        ],
+        "objects": [
+          {
+            "kind": "label",
+            "coverage": "complete",
+            "bbox": [
+              0.163,
+              0.227,
+              0.82,
+              0.391
+            ],
+            "validity": "active",
+            "validity_bbox": null,
+            "fields": {
+              "model": {
+                "status": "readable",
+                "value": "EDU-753",
+                "line": "型号：EDU-753",
+                "bbox": [
+                  0.174,
+                  0.248,
+                  0.332,
+                  0.275
+                ]
+              },
+              "number": {
+                "status": "readable",
+                "value": "QLAB-75382",
+                "line": "材料编号：QLAB-75382",
+                "bbox": [
+                  0.174,
+                  0.313,
+                  0.415,
+                  0.342
+                ]
+              }
+            },
+            "carrier": "package",
+            "connection": "unknown",
+            "connection_bbox": null
+          }
+        ]
+      },
+      "source": "frozen_trace"
+    }
+  }
+}

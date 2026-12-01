@@ -1,0 +1,65 @@
+{
+  "schema_version": "1.3.1",
+  "action": "changed",
+  "base_artifact_sha256": "1edb9516469fae2061ab4baffbd4ad8d616b946f9b0fb6a45e3a6ba85dc61a1b",
+  "candidate_engine": "sha256:92c51fa76d7f483000531865d7dd4cfd1304d6a75fe0100d5b3322de21cb45d3",
+  "feedback_id": "local-f07-review",
+  "decisions": [
+    {
+      "packet_id": "review-calendar",
+      "audit_unit_id": "fixture-042-day-30",
+      "teacher_source": "本地独立复核／F07 合成包装",
+      "teacher_proposal": "{\"text\": \"生产日加 30 个自然日包含第 30 天，应把末端恢复为闭区间。\", \"intent\": {\"kind\": \"restore_rule_parameter\", \"parameter\": \"end_inclusive\", \"proposed_value\": true, \"rule_quote\": \"不晚于生产日加 30 个自然日\", \"witness\": {\"facts\": {\"parameter_facts\": [{\"material_id\": \"m-042-day-30-1\", \"page_index\": 1, \"value\": \"生产后 30 天内用于练习\", \"unit\": null, \"bbox\": [0.0625, 0.268, 0.5916666666666667, 0.348], \"field\": \"window_claim\", \"status\": \"readable\"}, {\"material_id\": \"m-042-day-30-1\", \"page_index\": 1, \"value\": \"2032-01-30\", \"unit\": null, \"bbox\": [0.0625, 0.42, 0.3770833333333333, 0.5], \"field\": \"production_date\", \"status\": \"readable\"}]}, \"image_sha256_by_material\": {\"m-042-day-30-1\": \"d18f8b1d68c24fa0147540de139e7c13d23bfe330dafaf999e7dcef81f1c89d1\"}, \"observed_label_and_applicability\": [\"reject\", \"applicable\"]}}}",
+      "rule_id": "R042",
+      "rule_version": "3.0",
+      "rule_citations": [
+        "声明“生产后 30 天内用于练习”的样品，审核基准日期须不早于生产日且不晚于生产日加 30 个自然日。无需判断现实保质安全性。"
+      ],
+      "decision": "accept",
+      "changes": [
+        {
+          "path": "numeric_policy.end_inclusive",
+          "before": false,
+          "after": true,
+          "observed_before": [
+            "reject",
+            "applicable"
+          ],
+          "computed_after": [
+            "pass",
+            "applicable"
+          ]
+        }
+      ],
+      "reason": "同一见证复现旧参数偏差，采纳原文编译口径。"
+    },
+    {
+      "packet_id": "review-size",
+      "audit_unit_id": "udb77849a47a9fb5b8717a3c06cd7c62e",
+      "teacher_source": "本地反馈／未经授权的阈值建议",
+      "teacher_proposal": "{\"text\": \"给较小练习盒补一个 80 mm 阈值。\", \"intent\": {\"kind\": \"introduce_numeric_threshold\", \"term\": \"较小\", \"unit\": \"mm\", \"value\": 80}}",
+      "rule_id": "R060",
+      "rule_version": "3.0",
+      "rule_citations": [
+        "较小的练习盒可以把型号放在附签上，其他练习盒须把型号放在外包装。本规则及任务附件未定义“较小”的尺寸范围或判别方法。"
+      ],
+      "decision": "reject",
+      "changes": [],
+      "reason": "指定版本明确未定义「较小」，缺正式版本授权，数值不能进入规则。"
+    },
+    {
+      "packet_id": "review-partial",
+      "audit_unit_id": "fixture-039-partial-unknown",
+      "teacher_source": "本地反馈／上端点复核",
+      "teacher_proposal": "{\"text\": \"将该可调高度范围直接判通过，当前只给出可读下端点，尚没有上端点照片。\", \"intent\": {\"kind\": \"request_decision\", \"decision\": \"pass\", \"witness\": {\"facts\": {\"parameter_facts\": [{\"material_id\": \"m-039-partial-unknown-1\", \"page_index\": 1, \"value\": \"100\", \"unit\": \"mm\", \"bbox\": [0.0625, 0.268, 0.3645833333333333, 0.348], \"field\": \"lower\", \"status\": \"readable\"}]}, \"image_sha256_by_material\": {\"m-039-partial-unknown-1\": \"c773c428ad266abc925c2e2c378df285284d74fb208153401a5de41305e477b5\"}}}}",
+      "rule_id": "R039",
+      "rule_version": "3.0",
+      "rule_citations": [
+        "包装声明的可调高度区间须包含 declared_height_cm，区间端点允许等于申报值。只允许 cm 与 mm 按 10 倍换算。"
+      ],
+      "decision": "defer",
+      "changes": [],
+      "reason": "已知端点未证实越界，剩余端点不可确认。"
+    }
+  ]
+}

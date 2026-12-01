@@ -1,0 +1,66 @@
+{
+  "batch": "luna-f08-priority-two-001",
+  "credit": "Real API, original historical result",
+  "joint_correct": 2,
+  "planned": 2,
+  "fully_correct_facts": 1,
+  "sufficient_decisive_crops": 0,
+  "rows": [
+    {
+      "audit_unit_id": "u12dda2fb08df4f368719960dcae29034",
+      "rule_id": "R043",
+      "rule_version": "3.0",
+      "trace_id": "9a6aec913bb14c8d8a36bebfd96a0d03",
+      "artifact_version": "sha256:b25e9860d4e3eabdc9ec5ee5ae918e196bd3e27346991fbc92aafc1bc00d4c3b",
+      "cost_units": null,
+      "label": "reject",
+      "applicability": "applicable",
+      "reason": "完整检查范围内缺少所需非空字段。",
+      "evidence": [
+        {
+          "material_id": "m0a2a89d6d23205d032ebf061",
+          "page_index": 1,
+          "fact": "完整检查范围未见首页材料编号。",
+          "rule_quote": "证明文件首页须有非空“材料编号”字段。不能用文件名、二维码或页脚流水号替代首页字段。",
+          "bbox": [
+            0.035,
+            0.075,
+            0.967,
+            0.86
+          ]
+        }
+      ],
+      "reason_code": "r043_reject",
+      "execution_status": "completed",
+      "latency_ms": 4202.49
+    },
+    {
+      "audit_unit_id": "u5c3f07605bcf130f5e7c7b910dba8682",
+      "rule_id": "R048",
+      "rule_version": "3.0",
+      "trace_id": "d5e519347efa495eb233d19f829c3551",
+      "artifact_version": "sha256:b25e9860d4e3eabdc9ec5ee5ae918e196bd3e27346991fbc92aafc1bc00d4c3b",
+      "cost_units": null,
+      "label": "reject",
+      "applicability": "applicable",
+      "reason": "审核基准日 2029-07-12 已达到任务撤回日 2029-07-12。",
+      "evidence": [
+        {
+          "material_id": "m1803ea72e1ef4c4b2efecea7f96ce671",
+          "page_index": 1,
+          "fact": "签发日：2029-01-01",
+          "rule_quote": "任务提供撤回日期的证明文件，在审核基准日期早于撤回日时可继续按有效期判断；在撤回日当天及之后判为 reject。撤回日合法但早于签发日则判为 ambiguous。",
+          "bbox": [
+            0.09,
+            0.194,
+            0.283,
+            0.245
+          ]
+        }
+      ],
+      "reason_code": "r048_reject",
+      "execution_status": "completed",
+      "latency_ms": 3732.08
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "schema_version": "1.3.1",
+  "action": "no_change",
+  "base_artifact_sha256": "d39befd0218f732c55b02debac207e45e889e82df2abe00996fe2a06ab7c315d",
+  "candidate_engine": "sha256:92c51fa76d7f483000531865d7dd4cfd1304d6a75fe0100d5b3322de21cb45d3",
+  "feedback_id": "rc2-equal-gate",
+  "decisions": [
+    {
+      "packet_id": "plain-threshold",
+      "audit_unit_id": "udb77849a47a9fb5b8717a3c06cd7c62e",
+      "teacher_proposal": "建议给较小练习盒添加 80 mm 阈值。",
+      "teacher_source": "作者自建反馈对照",
+      "rule_id": "R060",
+      "rule_version": "3.0",
+      "rule_citations": [
+        "较小的练习盒可以把型号放在附签上，其他练习盒须把型号放在外包装。本规则及任务附件未定义“较小”的尺寸范围或判别方法。"
+      ],
+      "decision": "reject",
+      "changes": [],
+      "reason": "指定版本未定义「较小」的范围；普通反馈不能新增阈值。"
+    },
+    {
+      "packet_id": "plain-open",
+      "audit_unit_id": "fixture-042-day-30",
+      "teacher_proposal": "建议直接通过。",
+      "teacher_source": "作者自建缺见证对照",
+      "rule_id": "R042",
+      "rule_version": "3.0",
+      "rule_citations": [
+        "声明“生产后 30 天内用于练习”的样品，审核基准日期须不早于生产日且不晚于生产日加 30 个自然日。无需判断现实保质安全性。"
+      ],
+      "decision": "defer",
+      "changes": [],
+      "reason": "普通建议已留痕；缺可复算的结构化见证或正式版本授权，保留当前行为。"
+    }
+  ]
+}

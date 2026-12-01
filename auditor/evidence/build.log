@@ -1,0 +1,5 @@
+bash [package]/run.sh build --rules [package]/src/data/competition-rules.jsonl --config [package]/src/config.terra.json --out [verification directory]/build
+Built 62 rule versions. Artifact SHA256: d39befd0218f732c55b02debac207e45e889e82df2abe00996fe2a06ab7c315d
+
+
+exit 0

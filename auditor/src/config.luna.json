@@ -1,0 +1,6 @@
+{
+  "model": "gpt-6-luna",
+  "token_limit_field": "max_completion_tokens",
+  "response_format_json": false,
+  "request_options": {"reasoning_effort": "none"}
+}

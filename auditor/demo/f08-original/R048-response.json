@@ -1,0 +1,35 @@
+{
+  "id": "chatcmpl-Ennt3kDhFm7GGNXcA9y6mWhZFUFMB",
+  "object": "chat.completion",
+  "created": 1795538545,
+  "model": "gpt-6-luna",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "{\"certificate_facts\":[{\"material_id\":\"m1803ea72e1ef4c4b2efecea7f96ce671\",\"page_index\":1,\"fields\":{\"issued\":{\"status\":\"readable\",\"value\":\"2029-01-01\",\"bbox\":[0.09,0.194,0.283,0.245]},\"start\":{\"status\":\"readable\",\"value\":\"2029-01-01\",\"bbox\":[0.09,0.267,0.336,0.317]},\"end\":{\"status\":\"readable\",\"value\":\"2029-12-31\",\"bbox\":[0.09,0.337,0.336,0.387]}}}]}",
+        "refusal": null,
+        "annotations": []
+      },
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 4872,
+    "completion_tokens": 147,
+    "total_tokens": 5019,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "audio_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "audio_tokens": 0,
+      "accepted_prediction_tokens": 0,
+      "rejected_prediction_tokens": 0
+    }
+  },
+  "service_tier": "default",
+  "system_fingerprint": null
+}

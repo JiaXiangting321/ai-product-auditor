@@ -1,0 +1,182 @@
+{
+  "source": "Public source-image inspection; original-frame normalized xyxy",
+  "pages": [
+    {
+      "audit_unit_id": "uac91f4ce0dc62737d577c5fd11a7404d",
+      "material_id": "m11afd9d901fb40e65077cdcfe99127bd",
+      "page_index": 1,
+      "image_sha256": "b685d0b4ca88823280cd1cc133c1143ad8db0dea4f1241ecbcbcffc0a3bc7e7f",
+      "updates": {
+        "list_bbox": [
+          0.079861,
+          0.194444,
+          0.896528,
+          0.358333
+        ]
+      }
+    },
+    {
+      "audit_unit_id": "u6e21a72241891c3527cfd935c5333af2",
+      "material_id": "m8d02b3eeec7451c604b546e3e9d1d787",
+      "page_index": 1,
+      "image_sha256": "c4c619d5ee843361c6cdce163e3eb406c71829fc8bc9df314a4e897b8de9c883",
+      "updates": {
+        "tables": [
+          {
+            "kind": "list",
+            "coverage": "complete",
+            "bbox": [
+              0.079861,
+              0.194444,
+              0.896528,
+              0.358333
+            ],
+            "records": [
+              {
+                "component": {
+                  "value": "a",
+                  "bbox": null
+                },
+                "model": {
+                  "value": "EDU-268",
+                  "bbox": null
+                },
+                "status": "present",
+                "bbox": [
+                  0.088194,
+                  0.215741,
+                  0.224306,
+                  0.243519
+                ]
+              },
+              {
+                "component": {
+                  "value": "b",
+                  "bbox": null
+                },
+                "model": {
+                  "value": "EDU-753",
+                  "bbox": null
+                },
+                "status": "present",
+                "bbox": [
+                  0.088889,
+                  0.283333,
+                  0.224306,
+                  0.311111
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "audit_unit_id": "u68bac81b7ba652fe53b6874064c2fb3a",
+      "material_id": "m850438c05b64592e005fa1078d7eecfa",
+      "page_index": 1,
+      "image_sha256": "d11abc0f21f510648ad68b564523d8f2fc6fbb4d2092a55284a016e2957d59ba",
+      "updates": {
+        "tables": [
+          {
+            "kind": "list",
+            "coverage": "complete",
+            "bbox": [
+              0.128472,
+              0.180556,
+              0.861806,
+              0.276852
+            ],
+            "records": [
+              {
+                "component": {
+                  "value": "a",
+                  "bbox": null
+                },
+                "model": {
+                  "value": "EDU-753",
+                  "bbox": null
+                },
+                "status": "present",
+                "bbox": [
+                  0.136806,
+                  0.201852,
+                  0.272917,
+                  0.22963
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "audit_unit_id": "u46f4eef4925130c6033afa097059bf3a",
+      "material_id": "m948e000ad3ee0a6932fa46ea68496233",
+      "page_index": 1,
+      "image_sha256": "cf4ed4d3f783a2ef4c03f945e72a6213548a74478765c8a306a4acf1d03f7e0d",
+      "updates": {
+        "list_bbox": [
+          0.163194,
+          0.226852,
+          0.820139,
+          0.390741
+        ],
+        "row_boxes": [
+          [
+            0.171528,
+            0.248148,
+            0.307639,
+            0.275926
+          ],
+          [
+            0.172222,
+            0.307407,
+            0.306944,
+            0.35
+          ]
+        ]
+      }
+    },
+    {
+      "audit_unit_id": "uf2a3e6a350a73203392741fcddc25a7d",
+      "material_id": "m81dd90e4bd2f9f50276c7ce1a647f6f1",
+      "page_index": 1,
+      "image_sha256": "576d4e51076a5613a818f1fde99554bc1dad84ddcaa2557742feeca9f62e833d",
+      "updates": {
+        "unreadable_model_bbox": [
+          0.116667,
+          0.186111,
+          0.275,
+          0.225
+        ]
+      }
+    },
+    {
+      "audit_unit_id": "u5efbbe5106e7225571ac6ab3c4d0664a",
+      "material_id": "mf2fc1e47aed77429889d3a2dc8cfc4f8",
+      "page_index": 1,
+      "image_sha256": "d9d48ff0cb877e1ca27eff2582348d59a9b0f96d13b9b7655af57f285d69962e",
+      "updates": {
+        "unreadable_model_bbox": [
+          0.116667,
+          0.186111,
+          0.275,
+          0.225
+        ]
+      }
+    },
+    {
+      "audit_unit_id": "uf5ae3e503008d3547346b90c12b2fe15",
+      "material_id": "m6920f2d76dcbfdde9866c643bebb6b03",
+      "page_index": 1,
+      "image_sha256": "3d790b60a31ffbaf10c78cd4576058409a31b834f43a16981fa0b565a969f7b0",
+      "updates": {
+        "unreadable_matrix_pair": [
+          "T3",
+          "P253"
+        ]
+      }
+    }
+  ]
+}

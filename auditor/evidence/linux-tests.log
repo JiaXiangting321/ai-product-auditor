@@ -1,0 +1,168 @@
+/usr/bin/python3 -B -m unittest discover -s [package]/src/tests -v
+Built 3 rule versions. Artifact SHA256: 75a09d9fdefd6cf373e72d5d1a9aacaabb538b3cc6a2263487d4357e881443ec
+Wrote 3 predictions, 0 errors.
+Wrote 2 annotations, 0 errors.
+Built 3 rule versions. Artifact SHA256: 5128a8e3ca1ba7c31a6dae461f3412826534b368e53675e28f10577865e56eaa
+Built 62 rule versions. Artifact SHA256: 16fe76cd8ec3a72bff0f0f07e70557bed302fce066fa5820c8742b42c71d0804
+Wrote 1 predictions, 1 errors.
+Wrote 1 predictions, 1 errors.
+Wrote 1 predictions, 0 errors.
+Wrote 1 predictions, 0 errors.
+Wrote 1 predictions, 0 errors.
+Wrote 1 predictions, 0 errors.
+Wrote 1 predictions, 0 errors.
+Wrote 1 predictions, 0 errors.
+Wrote 1 predictions, 0 errors.
+Wrote 1 predictions, 0 errors.
+Wrote 1 predictions, 0 errors.
+Wrote 1 predictions, 0 errors.
+Wrote 1 predictions, 0 errors.
+Wrote 1 predictions, 0 errors.
+Wrote 1 predictions, 0 errors.
+Wrote 1 predictions, 0 errors.
+Wrote 1 predictions, 0 errors.
+Wrote 1 predictions, 0 errors.
+Wrote 1 predictions, 0 errors.
+Wrote 1 predictions, 0 errors.
+Wrote 1 predictions, 0 errors.
+Wrote 1 predictions, 0 errors.
+Wrote 1 predictions, 0 errors.
+Wrote 1 predictions, 0 errors.
+Wrote 1 predictions, 0 errors.
+Wrote 1 predictions, 0 errors.
+Wrote 1 predictions, 0 errors.
+Wrote 1 predictions, 0 errors.
+Wrote 1 predictions, 0 errors.
+Wrote 1 predictions, 0 errors.
+Wrote 1 predictions, 0 errors.
+Built 62 rule versions. Artifact SHA256: 16fe76cd8ec3a72bff0f0f07e70557bed302fce066fa5820c8742b42c71d0804
+Built 3 rule versions. Artifact SHA256: 6fcb70525475f3f4f42dbc9fbe55b3c51dfd57495c9b678e8bd1f0930ca038c2
+{"position": 1, "audit_unit_id": "fixture-0", "status": 200, "execution_status": "completed", "error": null, "evidence": 0, "usage": {"prompt_tokens": 80, "completion_tokens": 12, "total_tokens": 92}, "estimated_plus_reserved_usd": 1.4e-05, "stop": null}
+{"position": 3, "audit_unit_id": "fixture-2", "status": 200, "execution_status": "completed", "error": null, "evidence": 0, "usage": {"prompt_tokens": 80, "completion_tokens": 12, "total_tokens": 92}, "estimated_plus_reserved_usd": 0.0010648, "stop": null}
+{"position": 4, "audit_unit_id": "fixture-3", "status": 200, "execution_status": "completed", "error": null, "evidence": 0, "usage": {"prompt_tokens": 80, "completion_tokens": 12, "total_tokens": 92}, "estimated_plus_reserved_usd": 0.0010788, "stop": null}
+{"position": 5, "audit_unit_id": "fixture-4", "status": 200, "execution_status": "completed", "error": null, "evidence": 0, "usage": {"prompt_tokens": 80, "completion_tokens": 12, "total_tokens": 92}, "estimated_plus_reserved_usd": 0.0010928, "stop": null}
+{"position": 6, "audit_unit_id": "fixture-5", "status": 200, "execution_status": "completed", "error": null, "evidence": 0, "usage": {"prompt_tokens": 80, "completion_tokens": 12, "total_tokens": 92}, "estimated_plus_reserved_usd": 0.0011068, "stop": null}
+{"position": 7, "audit_unit_id": "fixture-6", "status": 200, "execution_status": "completed", "error": null, "evidence": 0, "usage": {"prompt_tokens": 80, "completion_tokens": 12, "total_tokens": 92}, "estimated_plus_reserved_usd": 0.0011208, "stop": null}
+{"position": 8, "audit_unit_id": "fixture-7", "status": 200, "execution_status": "completed", "error": null, "evidence": 0, "usage": {"prompt_tokens": 80, "completion_tokens": 12, "total_tokens": 92}, "estimated_plus_reserved_usd": 0.0011348, "stop": null}
+{"position": 9, "audit_unit_id": "fixture-8", "status": 200, "execution_status": "completed", "error": null, "evidence": 0, "usage": {"prompt_tokens": 80, "completion_tokens": 12, "total_tokens": 92}, "estimated_plus_reserved_usd": 0.0011488, "stop": null}
+{"position": 10, "audit_unit_id": "fixture-9", "status": 200, "execution_status": "completed", "error": null, "evidence": 0, "usage": {"prompt_tokens": 80, "completion_tokens": 12, "total_tokens": 92}, "estimated_plus_reserved_usd": 0.0011628, "stop": null}
+{"position": 11, "audit_unit_id": "fixture-10", "status": 200, "execution_status": "completed", "error": null, "evidence": 0, "usage": {"prompt_tokens": 80, "completion_tokens": 12, "total_tokens": 92}, "estimated_plus_reserved_usd": 0.0011768, "stop": null}
+{"position": 12, "audit_unit_id": "fixture-11", "status": 200, "execution_status": "completed", "error": null, "evidence": 0, "usage": {"prompt_tokens": 80, "completion_tokens": 12, "total_tokens": 92}, "estimated_plus_reserved_usd": 0.0011908, "stop": null}
+{"position": 13, "audit_unit_id": "fixture-12", "status": 200, "execution_status": "completed", "error": null, "evidence": 0, "usage": {"prompt_tokens": 80, "completion_tokens": 12, "total_tokens": 92}, "estimated_plus_reserved_usd": 0.0012048, "stop": null}
+{"position": 14, "audit_unit_id": "fixture-13", "status": 200, "execution_status": "completed", "error": null, "evidence": 0, "usage": {"prompt_tokens": 80, "completion_tokens": 12, "total_tokens": 92}, "estimated_plus_reserved_usd": 0.0012188, "stop": null}
+{"position": 15, "audit_unit_id": "fixture-14", "status": 200, "execution_status": "completed", "error": null, "evidence": 0, "usage": {"prompt_tokens": 80, "completion_tokens": 12, "total_tokens": 92}, "estimated_plus_reserved_usd": 0.0012328, "stop": null}
+{"position": 16, "audit_unit_id": "fixture-15", "status": 200, "execution_status": "completed", "error": null, "evidence": 0, "usage": {"prompt_tokens": 80, "completion_tokens": 12, "total_tokens": 92}, "estimated_plus_reserved_usd": 0.0012468, "stop": null}
+{"position": 17, "audit_unit_id": "fixture-16", "status": 200, "execution_status": "completed", "error": null, "evidence": 0, "usage": {"prompt_tokens": 80, "completion_tokens": 12, "total_tokens": 92}, "estimated_plus_reserved_usd": 0.0012608, "stop": null}
+{"position": 18, "audit_unit_id": "fixture-17", "status": 200, "execution_status": "completed", "error": null, "evidence": 0, "usage": {"prompt_tokens": 80, "completion_tokens": 12, "total_tokens": 92}, "estimated_plus_reserved_usd": 0.0012748, "stop": null}
+{"position": 19, "audit_unit_id": "fixture-18", "status": 200, "execution_status": "completed", "error": null, "evidence": 0, "usage": {"prompt_tokens": 80, "completion_tokens": 12, "total_tokens": 92}, "estimated_plus_reserved_usd": 0.0012888, "stop": null}
+{"position": 20, "audit_unit_id": "fixture-19", "status": 200, "execution_status": "completed", "error": null, "evidence": 0, "usage": {"prompt_tokens": 80, "completion_tokens": 12, "total_tokens": 92}, "estimated_plus_reserved_usd": 0.0013028, "stop": null}
+{"position": 21, "audit_unit_id": "fixture-20", "status": 200, "execution_status": "completed", "error": null, "evidence": 0, "usage": {"prompt_tokens": 80, "completion_tokens": 12, "total_tokens": 92}, "estimated_plus_reserved_usd": 0.0013168, "stop": null}
+{"position": 22, "audit_unit_id": "fixture-21", "status": 200, "execution_status": "completed", "error": null, "evidence": 0, "usage": {"prompt_tokens": 80, "completion_tokens": 12, "total_tokens": 92}, "estimated_plus_reserved_usd": 0.0013308, "stop": null}
+{"position": 23, "audit_unit_id": "fixture-22", "status": 200, "execution_status": "completed", "error": null, "evidence": 0, "usage": {"prompt_tokens": 80, "completion_tokens": 12, "total_tokens": 92}, "estimated_plus_reserved_usd": 0.0013448, "stop": null}
+{"position": 24, "audit_unit_id": "fixture-23", "status": 200, "execution_status": "completed", "error": null, "evidence": 0, "usage": {"prompt_tokens": 80, "completion_tokens": 12, "total_tokens": 92}, "estimated_plus_reserved_usd": 0.0013588, "stop": null}
+{"position": 25, "audit_unit_id": "fixture-24", "status": 200, "execution_status": "completed", "error": null, "evidence": 0, "usage": {"prompt_tokens": 80, "completion_tokens": 12, "total_tokens": 92}, "estimated_plus_reserved_usd": 0.0013728, "stop": null}
+{"position": 26, "audit_unit_id": "fixture-25", "status": 200, "execution_status": "completed", "error": null, "evidence": 0, "usage": {"prompt_tokens": 80, "completion_tokens": 12, "total_tokens": 92}, "estimated_plus_reserved_usd": 0.0013868, "stop": null}
+{"position": 27, "audit_unit_id": "fixture-26", "status": 200, "execution_status": "completed", "error": null, "evidence": 0, "usage": {"prompt_tokens": 80, "completion_tokens": 12, "total_tokens": 92}, "estimated_plus_reserved_usd": 0.0014008, "stop": null}
+{"position": 28, "audit_unit_id": "fixture-27", "status": 200, "execution_status": "completed", "error": null, "evidence": 0, "usage": {"prompt_tokens": 80, "completion_tokens": 12, "total_tokens": 92}, "estimated_plus_reserved_usd": 0.0014148, "stop": null}
+{"position": 29, "audit_unit_id": "fixture-28", "status": 200, "execution_status": "completed", "error": null, "evidence": 0, "usage": {"prompt_tokens": 80, "completion_tokens": 12, "total_tokens": 92}, "estimated_plus_reserved_usd": 0.0014288, "stop": null}
+{"position": 30, "audit_unit_id": "fixture-29", "status": 200, "execution_status": "completed", "error": null, "evidence": 0, "usage": {"prompt_tokens": 80, "completion_tokens": 12, "total_tokens": 92}, "estimated_plus_reserved_usd": 0.0014428, "stop": null}
+{"position": 31, "audit_unit_id": "fixture-30", "status": 200, "execution_status": "completed", "error": null, "evidence": 0, "usage": {"prompt_tokens": 80, "completion_tokens": 12, "total_tokens": 92}, "estimated_plus_reserved_usd": 0.0014568, "stop": null}
+{"position": 32, "audit_unit_id": "fixture-31", "status": 200, "execution_status": "completed", "error": null, "evidence": 0, "usage": {"prompt_tokens": 80, "completion_tokens": 12, "total_tokens": 92}, "estimated_plus_reserved_usd": 0.0014708, "stop": null}
+{"position": 33, "audit_unit_id": "fixture-32", "status": 200, "execution_status": "completed", "error": null, "evidence": 0, "usage": {"prompt_tokens": 80, "completion_tokens": 12, "total_tokens": 92}, "estimated_plus_reserved_usd": 0.0014848, "stop": null}
+{"position": 34, "audit_unit_id": "fixture-33", "status": 200, "execution_status": "completed", "error": null, "evidence": 0, "usage": {"prompt_tokens": 80, "completion_tokens": 12, "total_tokens": 92}, "estimated_plus_reserved_usd": 0.0014988, "stop": null}
+{"position": 35, "audit_unit_id": "fixture-34", "status": 200, "execution_status": "completed", "error": null, "evidence": 0, "usage": {"prompt_tokens": 80, "completion_tokens": 12, "total_tokens": 92}, "estimated_plus_reserved_usd": 0.0015128, "stop": null}
+{"position": 36, "audit_unit_id": "fixture-35", "status": 200, "execution_status": "completed", "error": null, "evidence": 0, "usage": {"prompt_tokens": 80, "completion_tokens": 12, "total_tokens": 92}, "estimated_plus_reserved_usd": 0.0015268, "stop": null}
+
+test_annotation_retains_occlusion_and_invalid_format (test_acceptance.DecisionsTest) ... ok
+test_applicability_precedes_visual_requirements (test_acceptance.DecisionsTest) ... ok
+test_certificate_conflict_with_only_one_comparable_endpoint (test_acceptance.DecisionsTest) ... ok
+test_connection_invalid_date_and_cross_material_number (test_acceptance.DecisionsTest) ... ok
+test_r050_list_and_partial_known_mismatch (test_acceptance.DecisionsTest) ... ok
+test_r050_mismatch_overrides_other_unreadable_cell (test_acceptance.DecisionsTest) ... ok
+test_r050_visible_anchors_and_material_reorder (test_acceptance.DecisionsTest) ... ok
+test_same_label_and_missing_versus_occlusion (test_acceptance.DecisionsTest) ... ok
+test_source_coordinate_conversion (test_acceptance.DecisionsTest) ... ok
+test_tag_only_90_mm_and_version_boundary (test_acceptance.DecisionsTest) ... ok
+test_unknown_void_status_can_make_a_certificate_conflict_decisive (test_acceptance.DecisionsTest) ... ok
+test_unknown_void_status_can_make_a_label_conflict_decisive (test_acceptance.DecisionsTest) ... ok
+test_void_exclusion_and_conflict_precedence (test_acceptance.DecisionsTest) ... ok
+test_build_infer_annotate_and_cache_binding (test_acceptance.PipelineTest) ... 127.0.0.1 - - [26/Nov/2026 15:47:58] "POST /v1/chat/completions HTTP/1.1" 200 -
+127.0.0.1 - - [26/Nov/2026 15:47:58] "POST /v1/chat/completions HTTP/1.1" 200 -
+127.0.0.1 - - [26/Nov/2026 15:47:58] "POST /v1/chat/completions HTTP/1.1" 200 -
+127.0.0.1 - - [26/Nov/2026 15:47:58] "POST /v1/chat/completions HTTP/1.1" 200 -
+127.0.0.1 - - [26/Nov/2026 15:47:58] "POST /v1/chat/completions HTTP/1.1" 200 -
+127.0.0.1 - - [26/Nov/2026 15:47:59] code 422, message Unprocessable Entity
+127.0.0.1 - - [26/Nov/2026 15:47:59] "POST /v1/chat/completions HTTP/1.1" 422 -
+ok
+test_official_token_limit_parameter (test_acceptance.PipelineTest) ... 127.0.0.1 - - [26/Nov/2026 15:48:00] "POST /v1/chat/completions HTTP/1.1" 200 -
+127.0.0.1 - - [26/Nov/2026 15:48:00] "POST /v1/chat/completions HTTP/1.1" 200 -
+ok
+test_legacy_or_wrong_source_cannot_manufacture_structured_decision (test_advanced_pipeline.AdvancedPipelineTest) ... ok
+test_r005_same_different_unknown_and_order (test_advanced_pipeline.AdvancedPipelineTest) ... ok
+test_r021_boundary_missing_split_and_unreadable (test_advanced_pipeline.AdvancedPipelineTest) ... ok
+test_r035_language_and_case_boundary (test_advanced_pipeline.AdvancedPipelineTest) ... ok
+test_r035_pixel_boxes_are_not_mistaken_for_normalized_evidence (test_advanced_pipeline.AdvancedPipelineTest) ... ok
+test_r041_exact_resolution_of_conflicting_label (test_advanced_pipeline.AdvancedPipelineTest) ... ok
+test_r060_package_tag_missing_and_occluded (test_advanced_pipeline.AdvancedPipelineTest) ... ok
+test_reset_records_type_and_errno_without_exception_text (test_advanced_weight.TransportDiagnostic) ... ok
+test_boundary_sign_units_and_material_binding (test_advanced_weight.WeightReview) ... ok
+test_invalid_optional_box_downgrades_only_its_source_citation (test_advanced_weight.WeightReview) ... ok
+test_missing_face_does_not_hide_an_invalid_source (test_advanced_weight.WeightReview) ... ok
+test_review_uses_numeric_result_and_records_original_model_label (test_advanced_weight.WeightReview) ... ok
+test_decisive_evidence_is_reported_separately_and_bound_to_trace (test_candidate_replay.CandidateReplayTest) ... ok
+test_public_arrow_lists_and_occlusion_evidence (test_candidate_replay.CandidateReplayTest) ... ok
+test_no_inferred_values_or_ambiguous_repair (test_carrier_json_recovery.CarrierJsonRecoveryTest) ... ok
+test_single_and_combined_punctuation_changes (test_carrier_json_recovery.CarrierJsonRecoveryTest) ... ok
+test_unreadable_value_stays_unknown_after_repair (test_carrier_json_recovery.CarrierJsonRecoveryTest) ... ok
+test_full_build_review_and_bound_candidate (test_competition.CompetitionTest) ... ok
+test_plugin_isolation_and_empty (test_competition.CompetitionTest) ... ok
+test_explicit_boundary_occlusion_and_separate_records (test_field_validation.PerFieldTest) ... ok
+test_identical_print_cannot_establish_carrier (test_field_validation.PerFieldTest) ... ok
+test_independent_package_sufficient_when_tag_exclusion_unverified (test_field_validation.PerFieldTest) ... ok
+test_missing_inventory_and_wrong_page (test_field_validation.PerFieldTest) ... ok
+test_partial_carrier_preserves_positive_but_cannot_prove_absence (test_field_validation.PerFieldTest) ... ok
+test_r021_recovered_bbox_never_regroups_fields (test_field_validation.PerFieldTest) ... ok
+test_narrow_and_truncated (test_identifier_boxes.IdentifierBoxesTest) ... ok
+test_runtime_retains_unverified_boxes_and_handles_source_failures (test_identifier_boxes.IdentifierBoxesTest) ... ok
+test_valid_box_and_uncertain_matches (test_identifier_boxes.IdentifierBoxesTest) ... ok
+test_explicit_fractional_pixels_and_immutable_input (test_label_coordinates.LabelCoordinatesTest) ... ok
+test_legacy_and_explicit_normalized (test_label_coordinates.LabelCoordinatesTest) ... ok
+test_malformed_field_does_not_erase_other_boxes (test_label_coordinates.LabelCoordinatesTest) ... ok
+test_mixed_units_and_unknown_declared_unit (test_label_coordinates.LabelCoordinatesTest) ... ok
+test_request_declares_unit_and_transmitted_dimensions (test_label_coordinates.LabelCoordinatesTest) ... ok
+test_two_sources_share_id_and_rows_arrive_out_of_order (test_label_coordinates.LabelCoordinatesTest) ... ok
+test_inventory_through_review_and_annotation (test_matrix_and_carriers.CarrierInventoryTest) ... ok
+test_no_guessing_truncation_duplicates_missing_cells_or_ambiguous_axis (test_matrix_and_carriers.MatrixRecoveryTest) ... ok
+test_unequal_dimensions_and_shuffled_cells (test_matrix_and_carriers.MatrixRecoveryTest) ... ok
+test_semantic_support_and_reference_errors (test_plugin_vectors.PluginVectors) ... ok
+test_standard_ratios_and_adversarial_outputs (test_plugin_vectors.PluginVectors) ... ok
+test_explicit_suffix_preserves_magnitude_and_unknown (test_ratio_transcription.RatioTranscriptionTest) ... ok
+test_rejects_malformed_or_conflicting_suffix (test_ratio_transcription.RatioTranscriptionTest) ... ok
+test_printed_first_page_owns_missing_number_evidence (test_rc1_certificate_evidence.CertificateEvidenceTest) ... ok
+test_unverified_date_degrades_to_source_page_without_changing_fact (test_rc1_certificate_evidence.CertificateEvidenceTest) ... ok
+test_external_worker_mutation_is_reported_and_input_stays (test_rc2_regressions.Rc2RegressionTest) ... ok
+test_multilingual_annotations_use_source_and_actual_line (test_rc2_regressions.Rc2RegressionTest) ... ok
+test_plain_feedback_requires_authority_or_evidence (test_rc2_regressions.Rc2RegressionTest) ... ok
+test_r042_prompt_is_specific_and_normalizer_is_shared (test_rc2_regressions.Rc2RegressionTest) ... ok
+test_fault_isolation_resume_reuse_and_rule_change (test_registry.RegistryTest) ... Built 1 rule versions. Artifact SHA256: 5640b575f54b44e97f530a4f4eb03e179691815f6727ea441572ae6b0e4c3b86
+Built 1 rule versions. Artifact SHA256: 611f116f0f72c2aac2eb52ef38c2080eec8077917a6dc8eec807dcad87c55c3c
+Built 1 rule versions. Artifact SHA256: 4c90ceb16970ba93e5a722e61e2cdd39dc9046b5bc3e349eb031303ee986b360
+ok
+test_local_gate_blocks_regression_and_binds_hashes (test_release.ReleaseTest) ... ok
+test_batch_calendar_separator_and_unreadable (test_rule_hardening.HardeningTest) ... ok
+test_legend_compatibility_and_unverified_boxes (test_rule_hardening.HardeningTest) ... ok
+test_primary_is_not_the_compatible_model (test_rule_hardening.HardeningTest) ... ok
+test_wrong_weight_source_still_retains_safe_body_and_exact_field (test_rule_hardening.HardeningTest) ... ok
+test_interruption_preserves_prior_result_and_resumes_without_redelivery (test_transport_recovery.AttemptRecoveryTest) ... ok
+test_direct_loopback_disconnect_timeout_truncated_and_usage (test_transport_recovery.TransportTest) ... ok
+test_https_tunnel_uses_the_same_observation_phases (test_transport_recovery.TransportTest) ... ok
+test_r060_source_page_preserves_unknown_tag_transcription (test_unreadable_regions.UnreadableRegionTest) ... ok
+test_row_moves_with_mask_and_excludes_adjacent_rows (test_unreadable_regions.UnreadableRegionTest) ... ok
+test_unclear_area_returns_page_only (test_unreadable_regions.UnreadableRegionTest) ... ok
+
+----------------------------------------------------------------------
+Ran 74 tests in 5.244s
+
+OK
+
+exit 0

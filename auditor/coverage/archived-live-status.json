@@ -1,0 +1,752 @@
+{
+  "acceptance": "HTTP 200 recorded on actual attempt with noncached gpt-6-luna",
+  "rules": {
+    "B001": [
+      {
+        "archive": "luna-full-001",
+        "audit_unit_id": "uc6adebe94d8dd1bbe360263760a4bdd0",
+        "trace_id": "cdc3113da19d4a86beecfb2f0b233659",
+        "execution_status": "completed",
+        "http_200_events": 2,
+        "request_ids": []
+      },
+      {
+        "archive": "luna-full-001",
+        "audit_unit_id": "u6e8bf232b71ff6e70e628944fbad51ab",
+        "trace_id": "4aace00ef3094064b5f55483b450fa06",
+        "execution_status": "completed",
+        "http_200_events": 2,
+        "request_ids": []
+      },
+      {
+        "archive": "luna-full-001",
+        "audit_unit_id": "u35a1478f37c0fa360b9c52dc0bffd9ec",
+        "trace_id": "e38378ee70ce44db8d65590646a199fe",
+        "execution_status": "completed",
+        "http_200_events": 2,
+        "request_ids": []
+      },
+      {
+        "archive": "luna-full-001",
+        "audit_unit_id": "u5efbbe5106e7225571ac6ab3c4d0664a",
+        "trace_id": "2a73a3bf6c96447ebba6663935c3e5a7",
+        "execution_status": "error",
+        "http_200_events": 1,
+        "request_ids": []
+      },
+      {
+        "archive": "luna-full-001",
+        "audit_unit_id": "uacad3509c7458635ad08e059c417da11",
+        "trace_id": "4c1fd4b2a70f4c75a17f1d68a8b5eaea",
+        "execution_status": "completed",
+        "http_200_events": 2,
+        "request_ids": []
+      },
+      {
+        "archive": "luna-full-001",
+        "audit_unit_id": "u3a3d5fd62ff5da3a356dc0298488938e",
+        "trace_id": "62706eea4fac43ed82f1b58eaa7e5411",
+        "execution_status": "completed",
+        "http_200_events": 2,
+        "request_ids": []
+      },
+      {
+        "archive": "luna-full-001",
+        "audit_unit_id": "u906c2da6d594aad38b8b41b9974af698",
+        "trace_id": "937ec35099194d029a1f66fcc618cff0",
+        "execution_status": "completed",
+        "http_200_events": 2,
+        "request_ids": []
+      },
+      {
+        "archive": "luna-full-001",
+        "audit_unit_id": "ua9df5148546838d9e1ba5e1f51fd00de",
+        "trace_id": "2103a64a7a43432b941f5bd92f5af203",
+        "execution_status": "completed",
+        "http_200_events": 2,
+        "request_ids": []
+      },
+      {
+        "archive": "luna-full-001",
+        "audit_unit_id": "u43262e78e45325ad844bb28d7b4613dd",
+        "trace_id": "10b1c2c1c587459b9cf67403b0e1747a",
+        "execution_status": "completed",
+        "http_200_events": 2,
+        "request_ids": []
+      },
+      {
+        "archive": "luna-full-001",
+        "audit_unit_id": "u1e7f62eb7d9f05912ca7a05a2b4beed8",
+        "trace_id": "6761d5a52ba34843a3d8deaa327afd2a",
+        "execution_status": "completed",
+        "http_200_events": 2,
+        "request_ids": []
+      },
+      {
+        "archive": "luna-full-001",
+        "audit_unit_id": "udd7ef1fe4f683a85bcfdff9fc74a0074",
+        "trace_id": "da3aa5bdc4414f3d93ddd82c89561387",
+        "execution_status": "completed",
+        "http_200_events": 2,
+        "request_ids": []
+      },
+      {
+        "archive": "luna-full-001",
+        "audit_unit_id": "u9408e5d18fcf94aae8fe74c3b696eaba",
+        "trace_id": "9d7bf7fa1f15421784c8cdd41a4335c3",
+        "execution_status": "completed",
+        "http_200_events": 2,
+        "request_ids": []
+      },
+      {
+        "archive": "luna-full-001",
+        "audit_unit_id": "u3311ff1c32feb6a14602486a5184b104",
+        "trace_id": "7e58b787cdca4d92a635c42f46e20042",
+        "execution_status": "completed",
+        "http_200_events": 2,
+        "request_ids": []
+      },
+      {
+        "archive": "luna-full-001",
+        "audit_unit_id": "uf2a3e6a350a73203392741fcddc25a7d",
+        "trace_id": "717ee0715af241cab7ed8675c4f42f1a",
+        "execution_status": "completed",
+        "http_200_events": 2,
+        "request_ids": []
+      },
+      {
+        "archive": "luna-full-001",
+        "audit_unit_id": "u463143f504a9b3bb8fb5fb712fd216b5",
+        "trace_id": "9ccaafb67f0440f7b321dc0de5073af9",
+        "execution_status": "completed",
+        "http_200_events": 2,
+        "request_ids": []
+      },
+      {
+        "archive": "luna-full-001",
+        "audit_unit_id": "u589f46ba447ce26938d368c87122871a",
+        "trace_id": "16d3da573b5c471392d69336fa7c221a",
+        "execution_status": "completed",
+        "http_200_events": 2,
+        "request_ids": []
+      },
+      {
+        "archive": "luna-full-001",
+        "audit_unit_id": "ud5b9c34d79020154ed1df6b10b81b388",
+        "trace_id": "d2cd2837eb7549d88d3e8c71f7645d9e",
+        "execution_status": "completed",
+        "http_200_events": 2,
+        "request_ids": []
+      },
+      {
+        "archive": "luna-full-001",
+        "audit_unit_id": "u30afcc842eaf7f1127eeb334cf9962ce",
+        "trace_id": "a52168d1d172429f972ad103c2ecfe6f",
+        "execution_status": "completed",
+        "http_200_events": 2,
+        "request_ids": []
+      }
+    ],
+    "R050": [
+      {
+        "archive": "luna-full-001",
+        "audit_unit_id": "u68bac81b7ba652fe53b6874064c2fb3a",
+        "trace_id": "9c7e6232b330437a857b3842d73f4151",
+        "execution_status": "completed",
+        "http_200_events": 1,
+        "request_ids": []
+      },
+      {
+        "archive": "luna-full-001",
+        "audit_unit_id": "u46f4eef4925130c6033afa097059bf3a",
+        "trace_id": "36b5e22ce05347a495b53fd0687c61da",
+        "execution_status": "completed",
+        "http_200_events": 1,
+        "request_ids": []
+      },
+      {
+        "archive": "luna-full-001",
+        "audit_unit_id": "u6e21a72241891c3527cfd935c5333af2",
+        "trace_id": "a063534e8c90429baa1403a226a26dcb",
+        "execution_status": "completed",
+        "http_200_events": 1,
+        "request_ids": []
+      },
+      {
+        "archive": "luna-full-001",
+        "audit_unit_id": "uac91f4ce0dc62737d577c5fd11a7404d",
+        "trace_id": "e4802cb2cd7442a0ab33f5fd5fd86f83",
+        "execution_status": "completed",
+        "http_200_events": 1,
+        "request_ids": []
+      },
+      {
+        "archive": "luna-full-001",
+        "audit_unit_id": "u32a765f6440a3403303a0b145b6dc3a6",
+        "trace_id": "528b47675f7348bf88bdb9c20c0a5268",
+        "execution_status": "completed",
+        "http_200_events": 1,
+        "request_ids": []
+      },
+      {
+        "archive": "luna-full-001",
+        "audit_unit_id": "u39d21b031bea2aff8149b77526419171",
+        "trace_id": "150bd586bb034fa79cac805ca465ecc5",
+        "execution_status": "completed",
+        "http_200_events": 1,
+        "request_ids": []
+      },
+      {
+        "archive": "luna-full-001",
+        "audit_unit_id": "ufc0dd6b9b6bbe78e80956bf9029fa692",
+        "trace_id": "eb6145ef28904f429c4a18f9f9c1bc16",
+        "execution_status": "error",
+        "http_200_events": 1,
+        "request_ids": []
+      },
+      {
+        "archive": "luna-full-001",
+        "audit_unit_id": "uf5ae3e503008d3547346b90c12b2fe15",
+        "trace_id": "858e066b526347c687c5a896e09ac644",
+        "execution_status": "completed",
+        "http_200_events": 1,
+        "request_ids": []
+      }
+    ],
+    "R021": [
+      {
+        "archive": "luna-advanced-36-001",
+        "audit_unit_id": "udf8f1afde39ab803cc45b8e03023e683",
+        "trace_id": "b85b78b0f12d49c5905f118504c181c4",
+        "execution_status": "completed",
+        "http_200_events": 1,
+        "request_ids": [],
+        "historical_evidence_review": [
+          "luna-business-six-001/evidence-reviews.jsonl"
+        ]
+      },
+      {
+        "archive": "luna-business-six-001",
+        "audit_unit_id": "udf8f1afde39ab803cc45b8e03023e683",
+        "trace_id": "5b0dd221484245a9924c4a871352a88b",
+        "execution_status": "completed",
+        "http_200_events": 1,
+        "request_ids": [
+          "req_3175f580248c41f6aaf67adac7990d91"
+        ],
+        "historical_evidence_review": [
+          "luna-business-six-001/evidence-reviews.jsonl"
+        ]
+      }
+    ],
+    "R010": [
+      {
+        "archive": "luna-advanced-36-001",
+        "audit_unit_id": "u724a4c3ba490ef18dce8647e3d42fa37",
+        "trace_id": "398267cc1ec1498b8dbbaf067e4332e1",
+        "execution_status": "completed",
+        "http_200_events": 1,
+        "request_ids": [],
+        "historical_evidence_review": [
+          "luna-advanced-36-001/evidence-reviews.jsonl"
+        ]
+      },
+      {
+        "archive": "luna-advanced-36-001",
+        "audit_unit_id": "ube0f8028a8a1ed021d3023191d788147",
+        "trace_id": "0b819cd9597f4e45a7cdac3437025806",
+        "execution_status": "completed",
+        "http_200_events": 1,
+        "request_ids": [],
+        "historical_evidence_review": [
+          "luna-advanced-36-001/evidence-reviews.jsonl"
+        ]
+      },
+      {
+        "archive": "luna-advanced-36-001",
+        "audit_unit_id": "u452af85c10b6584f281516541ded4d30",
+        "trace_id": "332a948b1beb413e97adc50858552aba",
+        "execution_status": "completed",
+        "http_200_events": 1,
+        "request_ids": [],
+        "historical_evidence_review": [
+          "luna-advanced-36-001/evidence-reviews.jsonl"
+        ]
+      }
+    ],
+    "R005": [
+      {
+        "archive": "luna-advanced-36-001",
+        "audit_unit_id": "uad647940352aa145a21fec18265ee486",
+        "trace_id": "5e3a248d576d4d988e6c6f9c2ad15b2d",
+        "execution_status": "completed",
+        "http_200_events": 1,
+        "request_ids": [],
+        "historical_evidence_review": [
+          "luna-advanced-36-001/evidence-reviews.jsonl",
+          "luna-protection-six-001/evidence-reviews.jsonl"
+        ]
+      },
+      {
+        "archive": "luna-advanced-36-001",
+        "audit_unit_id": "u17f44a82b05c59f1e26fa8ae1db5b87f",
+        "trace_id": "f8f6a08c96cc46669f88b56b71569f8f",
+        "execution_status": "completed",
+        "http_200_events": 1,
+        "request_ids": [],
+        "historical_evidence_review": [
+          "luna-advanced-36-001/evidence-reviews.jsonl",
+          "luna-protection-six-001/evidence-reviews.jsonl"
+        ]
+      },
+      {
+        "archive": "luna-advanced-36-001",
+        "audit_unit_id": "ud5a5b7e7c8fe4345b4e76ce590fc3f62",
+        "trace_id": "ddd591346bf64dad8832d0508cdbada0",
+        "execution_status": "completed",
+        "http_200_events": 1,
+        "request_ids": [],
+        "historical_evidence_review": [
+          "luna-business-six-001/evidence-reviews.jsonl"
+        ]
+      },
+      {
+        "archive": "luna-business-six-001",
+        "audit_unit_id": "ud5a5b7e7c8fe4345b4e76ce590fc3f62",
+        "trace_id": "e24173e42c1c4cd182660f0be22acd12",
+        "execution_status": "completed",
+        "http_200_events": 1,
+        "request_ids": [
+          "req_c0bea795651c45249158d1ca9f5f218e"
+        ],
+        "historical_evidence_review": [
+          "luna-business-six-001/evidence-reviews.jsonl"
+        ]
+      },
+      {
+        "archive": "luna-protection-six-001",
+        "audit_unit_id": "uad647940352aa145a21fec18265ee486",
+        "trace_id": "65061a5ae6464818b469037a9f841b70",
+        "execution_status": "completed",
+        "http_200_events": 1,
+        "request_ids": [
+          "req_bfa220edd4c643c28b517f118f808adb"
+        ],
+        "historical_evidence_review": [
+          "luna-advanced-36-001/evidence-reviews.jsonl",
+          "luna-protection-six-001/evidence-reviews.jsonl"
+        ]
+      },
+      {
+        "archive": "luna-protection-six-001",
+        "audit_unit_id": "u17f44a82b05c59f1e26fa8ae1db5b87f",
+        "trace_id": "ee5b7945a6094fe69a8127ecb4dd062a",
+        "execution_status": "completed",
+        "http_200_events": 1,
+        "request_ids": [
+          "req_4880634fc9a747d28324324a61eca4f5"
+        ],
+        "historical_evidence_review": [
+          "luna-advanced-36-001/evidence-reviews.jsonl",
+          "luna-protection-six-001/evidence-reviews.jsonl"
+        ]
+      }
+    ],
+    "R041": [
+      {
+        "archive": "luna-advanced-36-001",
+        "audit_unit_id": "u14129f61966bfaacbad5c11c46f15163",
+        "trace_id": "ea7de40a0834458d9efa2dc0ee8d4b17",
+        "execution_status": "completed",
+        "http_200_events": 1,
+        "request_ids": [],
+        "historical_evidence_review": [
+          "luna-business-six-001/evidence-reviews.jsonl"
+        ]
+      },
+      {
+        "archive": "luna-advanced-36-001",
+        "audit_unit_id": "ub99c3fe0483bf8ca9b08912458ccd3f5",
+        "trace_id": "b50bdee7b6054bf7bbd6e5b015ae06c0",
+        "execution_status": "completed",
+        "http_200_events": 1,
+        "request_ids": [],
+        "historical_evidence_review": [
+          "luna-advanced-36-001/evidence-reviews.jsonl",
+          "luna-protection-six-001/evidence-reviews.jsonl"
+        ]
+      },
+      {
+        "archive": "luna-business-six-001",
+        "audit_unit_id": "u14129f61966bfaacbad5c11c46f15163",
+        "trace_id": "0097e6291d7d4a2cbbe336ca22398e0b",
+        "execution_status": "completed",
+        "http_200_events": 1,
+        "request_ids": [
+          "req_c1a48f41d38f423bb50ddc36d4dc344a"
+        ],
+        "historical_evidence_review": [
+          "luna-business-six-001/evidence-reviews.jsonl"
+        ]
+      },
+      {
+        "archive": "luna-protection-six-001",
+        "audit_unit_id": "ub99c3fe0483bf8ca9b08912458ccd3f5",
+        "trace_id": "799ab78dea41465da7ed89a2163c58ef",
+        "execution_status": "completed",
+        "http_200_events": 1,
+        "request_ids": [
+          "req_9b3decb5ca28441bb866db84a26c779d"
+        ],
+        "historical_evidence_review": [
+          "luna-advanced-36-001/evidence-reviews.jsonl",
+          "luna-protection-six-001/evidence-reviews.jsonl"
+        ]
+      }
+    ],
+    "R048": [
+      {
+        "archive": "luna-advanced-36-001",
+        "audit_unit_id": "u8aa22e0319ec0e0363c3c319e031fd06",
+        "trace_id": "8c811ad6cbcc4e95b23ab42a1c9e76c9",
+        "execution_status": "completed",
+        "http_200_events": 1,
+        "request_ids": [],
+        "historical_evidence_review": [
+          "luna-advanced-36-001/evidence-reviews.jsonl"
+        ]
+      },
+      {
+        "archive": "luna-advanced-36-001",
+        "audit_unit_id": "u5c3f07605bcf130f5e7c7b910dba8682",
+        "trace_id": "30f0d72c366c4002a7f1f464ef9c238a",
+        "execution_status": "completed",
+        "http_200_events": 1,
+        "request_ids": [],
+        "historical_evidence_review": [
+          "luna-advanced-36-001/evidence-reviews.jsonl",
+          "luna-f08-priority-two-001/evidence-reviews.jsonl"
+        ]
+      },
+      {
+        "archive": "luna-f08-priority-two-001",
+        "audit_unit_id": "u5c3f07605bcf130f5e7c7b910dba8682",
+        "trace_id": "d5e519347efa495eb233d19f829c3551",
+        "execution_status": "completed",
+        "http_200_events": 1,
+        "request_ids": [
+          "req_6de3d310933e45389976c50fa6fbdc3e"
+        ],
+        "historical_evidence_review": [
+          "luna-advanced-36-001/evidence-reviews.jsonl",
+          "luna-f08-priority-two-001/evidence-reviews.jsonl"
+        ]
+      }
+    ],
+    "R035": [
+      {
+        "archive": "luna-advanced-36-001",
+        "audit_unit_id": "u73820032c6461475b019c9557333a540",
+        "trace_id": "7e99d12c9bdc41b2b0b609b4dbd80d43",
+        "execution_status": "completed",
+        "http_200_events": 1,
+        "request_ids": [],
+        "historical_evidence_review": [
+          "luna-advanced-36-001/evidence-reviews.jsonl",
+          "luna-protection-six-001/evidence-reviews.jsonl"
+        ]
+      },
+      {
+        "archive": "luna-advanced-36-001",
+        "audit_unit_id": "u4681920aca631b890823a1ccc9cf268d",
+        "trace_id": "0249d13c896f4faf9e8085c897526382",
+        "execution_status": "completed",
+        "http_200_events": 1,
+        "request_ids": [],
+        "historical_evidence_review": [
+          "luna-r035-one-001/evidence-reviews.jsonl"
+        ]
+      },
+      {
+        "archive": "luna-advanced-36-001",
+        "audit_unit_id": "u4481c34e4e563def6794532f4893549c",
+        "trace_id": "abf98955ca1b45a3af28416bac3cffb5",
+        "execution_status": "completed",
+        "http_200_events": 1,
+        "request_ids": [],
+        "historical_evidence_review": [
+          "luna-advanced-36-001/evidence-reviews.jsonl",
+          "luna-protection-six-001/evidence-reviews.jsonl"
+        ]
+      },
+      {
+        "archive": "luna-advanced-36-001",
+        "audit_unit_id": "uc919f737cae5c83ee99e5ddbb153c63c",
+        "trace_id": "92384135006f40d39b91eb8c2a2167b3",
+        "execution_status": "completed",
+        "http_200_events": 1,
+        "request_ids": [],
+        "historical_evidence_review": [
+          "luna-advanced-36-001/evidence-reviews.jsonl",
+          "luna-protection-six-001/evidence-reviews.jsonl"
+        ]
+      },
+      {
+        "archive": "luna-business-six-001",
+        "audit_unit_id": "u4681920aca631b890823a1ccc9cf268d",
+        "trace_id": "38a381a293244c94a9650d27026bb022",
+        "execution_status": "error",
+        "http_200_events": 1,
+        "request_ids": [
+          "req_60ca272c9a6b429aa0480360c3c7be94"
+        ],
+        "historical_evidence_review": [
+          "luna-r035-one-001/evidence-reviews.jsonl"
+        ]
+      },
+      {
+        "archive": "luna-r035-one-001",
+        "audit_unit_id": "u4681920aca631b890823a1ccc9cf268d",
+        "trace_id": "15ed5ab55d96489e830aa3a38b931383",
+        "execution_status": "completed",
+        "http_200_events": 1,
+        "request_ids": [
+          "req_834a9d1279274db39caba690a7ddecda"
+        ],
+        "historical_evidence_review": [
+          "luna-r035-one-001/evidence-reviews.jsonl"
+        ]
+      },
+      {
+        "archive": "luna-protection-six-001",
+        "audit_unit_id": "u73820032c6461475b019c9557333a540",
+        "trace_id": "1f4edffd21ac431ba9942311b9a2f540",
+        "execution_status": "completed",
+        "http_200_events": 1,
+        "request_ids": [
+          "req_abac7208fafa44cd8f809dc22d05ff07"
+        ],
+        "historical_evidence_review": [
+          "luna-advanced-36-001/evidence-reviews.jsonl",
+          "luna-protection-six-001/evidence-reviews.jsonl"
+        ]
+      },
+      {
+        "archive": "luna-protection-six-001",
+        "audit_unit_id": "u4481c34e4e563def6794532f4893549c",
+        "trace_id": "0123af1980f04ff5b6fb1061c93450e4",
+        "execution_status": "completed",
+        "http_200_events": 1,
+        "request_ids": [
+          "req_fe47bbd8860c44928123bc516ddb48e6"
+        ],
+        "historical_evidence_review": [
+          "luna-advanced-36-001/evidence-reviews.jsonl",
+          "luna-protection-six-001/evidence-reviews.jsonl"
+        ]
+      },
+      {
+        "archive": "luna-protection-six-001",
+        "audit_unit_id": "uc919f737cae5c83ee99e5ddbb153c63c",
+        "trace_id": "24bbd0b561d14cd0a294eff8524a1ff8",
+        "execution_status": "completed",
+        "http_200_events": 1,
+        "request_ids": [
+          "req_f85ac49745744627ad5c7f342cfb03a3"
+        ],
+        "historical_evidence_review": [
+          "luna-advanced-36-001/evidence-reviews.jsonl",
+          "luna-protection-six-001/evidence-reviews.jsonl"
+        ]
+      }
+    ],
+    "R026": [
+      {
+        "archive": "luna-advanced-36-001",
+        "audit_unit_id": "ub526b028f8c28232cec2cbf65898f5bc",
+        "trace_id": "6831463c72ea464d8052adbd8a1bec8d",
+        "execution_status": "completed",
+        "http_200_events": 1,
+        "request_ids": [],
+        "historical_evidence_review": [
+          "luna-advanced-36-001/evidence-reviews.jsonl"
+        ]
+      },
+      {
+        "archive": "luna-advanced-36-001",
+        "audit_unit_id": "uc7dd7e3b7d027feb69d162603fed912e",
+        "trace_id": "4f924ab6733b489f896611d29d7bc7f4",
+        "execution_status": "completed",
+        "http_200_events": 1,
+        "request_ids": [],
+        "historical_evidence_review": [
+          "luna-advanced-36-001/evidence-reviews.jsonl"
+        ]
+      }
+    ],
+    "R014": [
+      {
+        "archive": "luna-advanced-36-001",
+        "audit_unit_id": "ud9f5b911e66ece0b5752ee5f207d4a05",
+        "trace_id": "188d7b6d7c4543f08e389cfc5203ff56",
+        "execution_status": "completed",
+        "http_200_events": 1,
+        "request_ids": [],
+        "historical_evidence_review": [
+          "luna-advanced-36-001/evidence-reviews.jsonl"
+        ]
+      },
+      {
+        "archive": "luna-advanced-36-001",
+        "audit_unit_id": "uc1beaa46aee4a579ee599c37f462f014",
+        "trace_id": "82bf8041b04240eb9a6b3e085e123110",
+        "execution_status": "completed",
+        "http_200_events": 1,
+        "request_ids": [],
+        "historical_evidence_review": [
+          "luna-advanced-36-001/evidence-reviews.jsonl"
+        ]
+      }
+    ],
+    "R060": [
+      {
+        "archive": "luna-advanced-36-001",
+        "audit_unit_id": "ub47be305bbb79d76267c663ac4492091",
+        "trace_id": "699629615be140d2bc50623130b44f69",
+        "execution_status": "completed",
+        "http_200_events": 1,
+        "request_ids": [],
+        "historical_evidence_review": [
+          "luna-r060-two-001/evidence-reviews.jsonl"
+        ]
+      },
+      {
+        "archive": "luna-advanced-36-001",
+        "audit_unit_id": "udb77849a47a9fb5b8717a3c06cd7c62e",
+        "trace_id": "1ad94c313a5342a89dc67f62834b88d0",
+        "execution_status": "completed",
+        "http_200_events": 1,
+        "request_ids": [],
+        "historical_evidence_review": [
+          "luna-r060-two-001/evidence-reviews.jsonl"
+        ]
+      },
+      {
+        "archive": "luna-business-six-001",
+        "audit_unit_id": "ub47be305bbb79d76267c663ac4492091",
+        "trace_id": "64b8110d14bd407a8f8dacb34445ee0a",
+        "execution_status": "error",
+        "http_200_events": 1,
+        "request_ids": [
+          "req_71a9328f074b4222bff8e61ad64d9639"
+        ],
+        "historical_evidence_review": [
+          "luna-r060-two-001/evidence-reviews.jsonl"
+        ]
+      },
+      {
+        "archive": "luna-r060-two-001",
+        "audit_unit_id": "ub47be305bbb79d76267c663ac4492091",
+        "trace_id": "489a8f3b85c449798476cb9f98950c9f",
+        "execution_status": "completed",
+        "http_200_events": 1,
+        "request_ids": [
+          "req_3e33a6976b644ab38110799d75b8fc0b"
+        ],
+        "historical_evidence_review": [
+          "luna-r060-two-001/evidence-reviews.jsonl"
+        ]
+      },
+      {
+        "archive": "luna-r060-two-001",
+        "audit_unit_id": "udb77849a47a9fb5b8717a3c06cd7c62e",
+        "trace_id": "00a8e54e17f44c3d950e6ecc64e0e40b",
+        "execution_status": "completed",
+        "http_200_events": 1,
+        "request_ids": [
+          "req_8a1bfddaec334b5f9e9e1284622ae08a"
+        ],
+        "historical_evidence_review": [
+          "luna-r060-two-001/evidence-reviews.jsonl"
+        ]
+      }
+    ],
+    "R039": [
+      {
+        "archive": "luna-f07-three-001",
+        "audit_unit_id": "fixture-039-partial-unknown",
+        "trace_id": "a64e06c3de1b454ca1778a49cf1d68e9",
+        "execution_status": "completed",
+        "http_200_events": 1,
+        "request_ids": [
+          "req_d80fabbdfaee4e0cbef39da148521d1f"
+        ],
+        "historical_evidence_review": [
+          "luna-f07-three-001/evidence-reviews.jsonl"
+        ]
+      }
+    ],
+    "R040": [
+      {
+        "archive": "luna-f07-three-001",
+        "audit_unit_id": "fixture-040-missing",
+        "trace_id": "629136f6cd3c4f1ab3134ebad12a6479",
+        "execution_status": "error",
+        "http_200_events": 1,
+        "request_ids": [
+          "req_08c93153ebfa41d6ac4021755ca74576"
+        ]
+      },
+      {
+        "archive": "luna-r040-pair-001",
+        "audit_unit_id": "ud44e8c596056467ca54e3aafeaa127e5",
+        "trace_id": "add7fc128e054808acaaa8a89be5262d",
+        "execution_status": "completed",
+        "http_200_events": 1,
+        "request_ids": [
+          "req_21269eaefa964dce95d92bd9f4b99b07"
+        ],
+        "historical_evidence_review": [
+          "luna-r040-pair-001/evidence-reviews.jsonl"
+        ]
+      },
+      {
+        "archive": "luna-r040-pair-001",
+        "audit_unit_id": "uee70b6bb87f647429bd4256fe355a885",
+        "trace_id": "72bfbd27f4e94dec8bb97f3d1a3af9c9",
+        "execution_status": "error",
+        "http_200_events": 1,
+        "request_ids": [
+          "req_c74c098aa106481f93f86b002b61d6d1"
+        ]
+      }
+    ],
+    "R042": [
+      {
+        "archive": "luna-f07-three-001",
+        "audit_unit_id": "fixture-042-day-30",
+        "trace_id": "d6c6fd762c0844b6a4d425e167d730f6",
+        "execution_status": "completed",
+        "http_200_events": 1,
+        "request_ids": [
+          "req_4b13a6c79ec94c4e83f72986d63cbcb7"
+        ]
+      }
+    ],
+    "R043": [
+      {
+        "archive": "luna-f08-priority-two-001",
+        "audit_unit_id": "u12dda2fb08df4f368719960dcae29034",
+        "trace_id": "9a6aec913bb14c8d8a36bebfd96a0d03",
+        "execution_status": "completed",
+        "http_200_events": 1,
+        "request_ids": [
+          "req_399296ba171e400193a5dd5082942530"
+        ],
+        "historical_evidence_review": [
+          "luna-f08-priority-two-001/evidence-reviews.jsonl"
+        ]
+      }
+    ]
+  }
+}

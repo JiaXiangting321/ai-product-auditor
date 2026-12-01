@@ -1,0 +1,116 @@
+{
+  "boundaries": {
+    "fixture-037-equal": "F07",
+    "fixture-037-last-digit": "F07",
+    "fixture-037-wrong-unit": "F07",
+    "fixture-037-no-declaration": "F07",
+    "fixture-038-equal": "F07",
+    "fixture-038-net-larger": "F07",
+    "fixture-038-zero": "F07",
+    "fixture-038-mixed": "F07",
+    "fixture-038-reversed-role-order": "F07",
+    "fixture-039-lower": "F07",
+    "fixture-039-upper": "F07",
+    "fixture-039-over": "F07",
+    "fixture-039-partial-known-violation": "F07",
+    "fixture-039-partial-unknown": "F07",
+    "fixture-040-exact": "F07",
+    "fixture-040-low": "F07",
+    "fixture-040-high": "F07",
+    "fixture-040-outlier": "F07",
+    "fixture-040-missing": "F07",
+    "fixture-041-boundary": "F07",
+    "fixture-041-above-boundary": "F07",
+    "fixture-041-zero": "F07",
+    "fixture-041-reordered": "F07",
+    "fixture-042-same-day": "F07",
+    "fixture-042-day-30": "F07",
+    "fixture-042-day-31": "F07",
+    "fixture-042-before": "F07",
+    "fixture-042-leap-production": "F07",
+    "fixture-037-equal-invariance": "F07",
+    "fixture-038-net-larger-invariance": "F07",
+    "fixture-039-upper-invariance": "F07",
+    "fixture-040-exact-invariance": "F07",
+    "fixture-041-boundary-invariance": "F07",
+    "fixture-042-day-30-invariance": "F07",
+    "f08-r043-nonempty-home": "F08",
+    "f08-r043-blank-home": "F08",
+    "f08-r043-footer-and-qr": "F08",
+    "f08-r043-covered-home": "F08",
+    "f08-r043-page-two-only": "F08",
+    "f08-r043-later-page-does-not-fill-home": "F08",
+    "f08-r044-first-day": "F08",
+    "f08-r044-last-day": "F08",
+    "f08-r044-day-after": "F08",
+    "f08-r044-invalid-date": "F08",
+    "f08-r044-inverted": "F08",
+    "f08-r044-unreadable-end": "F08",
+    "f08-r044-missing-end": "F08",
+    "f08-r044-two-pages-no-unproven-join": "F08",
+    "f08-r045-normalized-complete": "F08",
+    "f08-r045-zero-vs-o": "F08",
+    "f08-r045-wildcard": "F08",
+    "f08-r045-series": "F08",
+    "f08-r045-all-models": "F08",
+    "f08-r045-partial-list": "F08",
+    "f08-r046-void-with-valid-dates": "F08",
+    "f08-r046-unclear-mark": "F08",
+    "f08-r046-explicit-not-void": "F08",
+    "f08-r046-range-with-no-mark": "F08",
+    "f08-r046-clear-mark-priority": "F08",
+    "f08-r047-same-version": "F08",
+    "f08-r047-newer-is-not-substitute": "F08",
+    "f08-r047-string-is-exact": "F08",
+    "f08-r047-unreadable-version": "F08",
+    "f08-r047-unknown-required-version": "F08",
+    "f08-r048-before-and-valid": "F08",
+    "f08-r048-before-and-expired": "F08",
+    "f08-r048-on-withdrawal": "F08",
+    "f08-r048-after-withdrawal": "F08",
+    "f08-r048-withdraw-before-issuance": "F08",
+    "f08-r048-issue-unreadable": "F08",
+    "f08-r048-withdraw-date-illegal": "F08",
+    "f08-r048-withdrawal-unsupplied": "F08"
+  },
+  "historical": {
+    "udf8f1afde39ab803cc45b8e03023e683": {
+      "batch": "luna-business-six-001",
+      "archive_task": "udf8f1afde39ab803cc45b8e03023e683"
+    },
+    "uad647940352aa145a21fec18265ee486": {
+      "batch": "luna-protection-six-001",
+      "archive_task": "uad647940352aa145a21fec18265ee486"
+    },
+    "ub99c3fe0483bf8ca9b08912458ccd3f5": {
+      "batch": "luna-protection-six-001",
+      "archive_task": "ub99c3fe0483bf8ca9b08912458ccd3f5"
+    },
+    "u73820032c6461475b019c9557333a540": {
+      "batch": "luna-protection-six-001",
+      "archive_task": "u73820032c6461475b019c9557333a540"
+    },
+    "u4481c34e4e563def6794532f4893549c": {
+      "batch": "luna-protection-six-001",
+      "archive_task": "u4481c34e4e563def6794532f4893549c"
+    },
+    "uc919f737cae5c83ee99e5ddbb153c63c": {
+      "batch": "luna-protection-six-001",
+      "archive_task": "uc919f737cae5c83ee99e5ddbb153c63c"
+    },
+    "archive-fixture-039-partial-unknown": {
+      "batch": "luna-f07-three-001",
+      "archive_task": "fixture-039-partial-unknown"
+    },
+    "archive-fixture-040-missing": {
+      "batch": "luna-f07-three-001",
+      "archive_task": "fixture-040-missing"
+    },
+    "archive-fixture-042-day-30": {
+      "batch": "luna-f07-three-001",
+      "archive_task": "fixture-042-day-30"
+    }
+  },
+  "gateway_rules": 43,
+  "quality_scoring": "Only independently stored specialized and demonstration references"
+}

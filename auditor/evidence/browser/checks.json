@@ -1,0 +1,332 @@
+[
+  {
+    "material": "m1b6c1f3622616109dcc0f7987ff90e25",
+    "page": 1,
+    "width": 1181,
+    "height": 88,
+    "coordinates": [
+      "8%",
+      "21%",
+      "82%",
+      "8%"
+    ],
+    "selected": "背面标称重量 750 g",
+    "runtime": "applicable · 视觉请求 0 次 · 8 ms · sha256:92c51fa76d7f483000531865d7dd4cfd1304d6a75fe0100d5b3322de21cb45d3",
+    "location": "包装实拍 1 · 源页 1 · 已定位到图中区域",
+    "rule": "R041 · 3.0",
+    "label": "pass",
+    "audit_unit_id": "u14129f61966bfaacbad5c11c46f15163",
+    "exported_bbox": [
+      0.08,
+      0.21,
+      0.9,
+      0.29
+    ],
+    "pixel_xyxy": [
+      115,
+      226,
+      1296,
+      314
+    ],
+    "crop": "evidence-u14129f61-1-crop.png",
+    "screenshot": "evidence-u14129f61-1.png",
+    "exact_source_pixels": true,
+    "rule_text": "包装正面与背面标称重量换算为 g 后，相差不得超过较大值的 1%。两个值均须大于零，恰好 1% 允许。"
+  },
+  {
+    "material": "md3d4e23c8e67dd4ad1441c751bd28b83",
+    "page": 1,
+    "width": 1181,
+    "height": 88,
+    "coordinates": [
+      "8%",
+      "21%",
+      "82%",
+      "8%"
+    ],
+    "selected": "正面标称重量 742.5 g",
+    "runtime": "applicable · 视觉请求 0 次 · 8 ms · sha256:92c51fa76d7f483000531865d7dd4cfd1304d6a75fe0100d5b3322de21cb45d3",
+    "location": "包装实拍 2 · 源页 1 · 已定位到图中区域",
+    "rule": "R041 · 3.0",
+    "label": "pass",
+    "audit_unit_id": "u14129f61966bfaacbad5c11c46f15163",
+    "exported_bbox": [
+      0.08,
+      0.21,
+      0.9,
+      0.29
+    ],
+    "pixel_xyxy": [
+      115,
+      226,
+      1296,
+      314
+    ],
+    "crop": "evidence-u14129f61-2-crop.png",
+    "screenshot": "evidence-u14129f61-2.png",
+    "exact_source_pixels": true,
+    "rule_text": "包装正面与背面标称重量换算为 g 后，相差不得超过较大值的 1%。两个值均须大于零，恰好 1% 允许。"
+  },
+  {
+    "material": "mbecbb3adb80ae545e4f87c78c9119afb",
+    "page": 1,
+    "width": 366,
+    "height": 33,
+    "coordinates": [
+      "8.95833%",
+      "28.1481%",
+      "25.4167%",
+      "3.05556%"
+    ],
+    "selected": "材料编号为QLAB-753826。",
+    "runtime": "applicable · 视觉请求 0 次 · 612 ms · sha256:92c51fa76d7f483000531865d7dd4cfd1304d6a75fe0100d5b3322de21cb45d3",
+    "location": "包装实拍 1 · 源页 1 · 已定位到图中区域",
+    "rule": "R005 · 3.0",
+    "label": "pass",
+    "audit_unit_id": "u17f44a82b05c59f1e26fa8ae1db5b87f",
+    "exported_bbox": [
+      0.08958333333333333,
+      0.2814814814814815,
+      0.34375,
+      0.31203703703703706
+    ],
+    "pixel_xyxy": [
+      129,
+      304,
+      495,
+      337
+    ],
+    "crop": "evidence-u17f44a82-1-crop.png",
+    "screenshot": "evidence-u17f44a82-1.png",
+    "exact_source_pixels": true,
+    "rule_text": "待核验字段在主视图被可见遮挡物覆盖时，须提供同一字段无遮挡的补充视图。已明确遮挡且未补图判为 reject；补图是否同一字段不能确认判为 ambiguous。"
+  },
+  {
+    "material": "m74eedcc88b79f802cc76e4a2997e5d5b",
+    "page": 1,
+    "width": 366,
+    "height": 33,
+    "coordinates": [
+      "8.95833%",
+      "28.1481%",
+      "25.4167%",
+      "3.05556%"
+    ],
+    "selected": "材料编号为QLAB-753826。",
+    "runtime": "applicable · 视觉请求 0 次 · 612 ms · sha256:92c51fa76d7f483000531865d7dd4cfd1304d6a75fe0100d5b3322de21cb45d3",
+    "location": "包装实拍 2 · 源页 1 · 已定位到图中区域",
+    "rule": "R005 · 3.0",
+    "label": "pass",
+    "audit_unit_id": "u17f44a82b05c59f1e26fa8ae1db5b87f",
+    "exported_bbox": [
+      0.08958333333333333,
+      0.2814814814814815,
+      0.34375,
+      0.31203703703703706
+    ],
+    "pixel_xyxy": [
+      129,
+      304,
+      495,
+      337
+    ],
+    "crop": "evidence-u17f44a82-2-crop.png",
+    "screenshot": "evidence-u17f44a82-2.png",
+    "exact_source_pixels": true,
+    "rule_text": "待核验字段在主视图被可见遮挡物覆盖时，须提供同一字段无遮挡的补充视图。已明确遮挡且未补图判为 reject；补图是否同一字段不能确认判为 ambiguous。"
+  },
+  {
+    "material": "m8e598ba7d07396e6e4c2b42d26dfbe2d",
+    "page": 1,
+    "width": 129,
+    "height": 32,
+    "coordinates": [
+      "9%",
+      "21.6%",
+      "8.9%",
+      "2.9%"
+    ],
+    "selected": "可读原文“保持干燥”。",
+    "runtime": "applicable · 视觉请求 0 次 · 4 ms · sha256:92c51fa76d7f483000531865d7dd4cfd1304d6a75fe0100d5b3322de21cb45d3",
+    "location": "包装实拍 1 · 源页 1 · 已定位到图中区域",
+    "rule": "R035 · 3.0",
+    "label": "pass",
+    "audit_unit_id": "u4681920aca631b890823a1ccc9cf268d",
+    "exported_bbox": [
+      0.09,
+      0.216,
+      0.179,
+      0.245
+    ],
+    "pixel_xyxy": [
+      129,
+      233,
+      258,
+      265
+    ],
+    "crop": "evidence-u4681920a-1-crop.png",
+    "screenshot": "evidence-u4681920a-1.png",
+    "exact_source_pixels": true,
+    "rule_text": "language_mode 为中文时须有“保持干燥”；为英文时须有“Keep dry”；为双语时两句都须有。英文大小写按原文精确比较。"
+  },
+  {
+    "material": "m2ad6bbcfeaa7e45f4d33fb56b62d6b9e",
+    "page": 1,
+    "width": 244,
+    "height": 55,
+    "coordinates": [
+      "10.7639%",
+      "17.1296%",
+      "16.9444%",
+      "5.09259%"
+    ],
+    "selected": "外包装的型号字段为EDU-753。",
+    "runtime": "applicable · 视觉请求 0 次 · 278 ms · sha256:92c51fa76d7f483000531865d7dd4cfd1304d6a75fe0100d5b3322de21cb45d3",
+    "location": "包装实拍 1 · 源页 1 · 已定位到图中区域",
+    "rule": "R060 · 3.0",
+    "label": "pass",
+    "audit_unit_id": "udb77849a47a9fb5b8717a3c06cd7c62e",
+    "exported_bbox": [
+      0.1076388888888889,
+      0.1712962962962963,
+      0.27708333333333335,
+      0.2222222222222222
+    ],
+    "pixel_xyxy": [
+      155,
+      185,
+      399,
+      240
+    ],
+    "crop": "evidence-udb77849a-1-crop.png",
+    "screenshot": "evidence-udb77849a-1.png",
+    "exact_source_pixels": true,
+    "rule_text": "较小的练习盒可以把型号放在附签上，其他练习盒须把型号放在外包装。本规则及任务附件未定义“较小”的尺寸范围或判别方法。"
+  },
+  {
+    "material": "m0a2a89d6d23205d032ebf061",
+    "page": 1,
+    "width": 244,
+    "height": 55,
+    "coordinates": [
+      "10.7639%",
+      "17.1296%",
+      "16.9444%",
+      "5.09259%"
+    ],
+    "selected": "完整检查范围未见首页材料编号。请在整张首页核实检查范围。",
+    "runtime": "applicable · 视觉请求 0 次 · 3 ms · sha256:92c51fa76d7f483000531865d7dd4cfd1304d6a75fe0100d5b3322de21cb45d3",
+    "location": "证明文件 2 · 源页 1 · 仅可定位到源页",
+    "rule": "R043 · 3.0",
+    "label": "reject",
+    "audit_unit_id": "u12dda2fb08df4f368719960dcae29034",
+    "exported_bbox": null,
+    "pixel_xyxy": null,
+    "crop": "evidence-u12dda2fb-1-source.png",
+    "screenshot": "evidence-u12dda2fb-1.png",
+    "exact_source_pixels": true,
+    "rule_text": "证明文件首页须有非空“材料编号”字段。不能用文件名、二维码或页脚流水号替代首页字段。"
+  },
+  {
+    "material": "m1803ea72e1ef4c4b2efecea7f96ce671",
+    "page": 1,
+    "width": 291,
+    "height": 56,
+    "coordinates": [
+      "8.95833%",
+      "19.3519%",
+      "20.2083%",
+      "5.18519%"
+    ],
+    "selected": "签发日：2029-01-01",
+    "runtime": "applicable · 视觉请求 0 次 · 321 ms · sha256:92c51fa76d7f483000531865d7dd4cfd1304d6a75fe0100d5b3322de21cb45d3",
+    "location": "证明文件 1 · 源页 1 · 已定位到图中区域",
+    "rule": "R048 · 3.0",
+    "label": "reject",
+    "audit_unit_id": "u5c3f07605bcf130f5e7c7b910dba8682",
+    "exported_bbox": [
+      0.08958333333333333,
+      0.1935185185185185,
+      0.2916666666666667,
+      0.24537037037037038
+    ],
+    "pixel_xyxy": [
+      129,
+      209,
+      420,
+      265
+    ],
+    "crop": "evidence-u5c3f0760-1-crop.png",
+    "screenshot": "evidence-u5c3f0760-1.png",
+    "exact_source_pixels": true,
+    "rule_text": "任务提供撤回日期的证明文件，在审核基准日期早于撤回日时可继续按有效期判断；在撤回日当天及之后判为 reject。撤回日合法但早于签发日则判为 ambiguous。"
+  },
+  {
+    "material": "m1803ea72e1ef4c4b2efecea7f96ce671",
+    "page": 1,
+    "width": 355,
+    "height": 55,
+    "coordinates": [
+      "9%",
+      "26.7%",
+      "24.6%",
+      "5%"
+    ],
+    "selected": "有效起始日：2029-01-01",
+    "runtime": "applicable · 视觉请求 0 次 · 321 ms · sha256:92c51fa76d7f483000531865d7dd4cfd1304d6a75fe0100d5b3322de21cb45d3",
+    "location": "证明文件 1 · 源页 1 · 已定位到图中区域",
+    "rule": "R048 · 3.0",
+    "label": "reject",
+    "audit_unit_id": "u5c3f07605bcf130f5e7c7b910dba8682",
+    "exported_bbox": [
+      0.09,
+      0.267,
+      0.336,
+      0.317
+    ],
+    "pixel_xyxy": [
+      129,
+      288,
+      484,
+      343
+    ],
+    "crop": "evidence-u5c3f0760-2-crop.png",
+    "screenshot": "evidence-u5c3f0760-2.png",
+    "exact_source_pixels": true,
+    "rule_text": "任务提供撤回日期的证明文件，在审核基准日期早于撤回日时可继续按有效期判断；在撤回日当天及之后判为 reject。撤回日合法但早于签发日则判为 ambiguous。"
+  },
+  {
+    "material": "m1803ea72e1ef4c4b2efecea7f96ce671",
+    "page": 1,
+    "width": 355,
+    "height": 55,
+    "coordinates": [
+      "9%",
+      "33.7%",
+      "24.6%",
+      "5%"
+    ],
+    "selected": "有效截止日：2029-12-31",
+    "runtime": "applicable · 视觉请求 0 次 · 321 ms · sha256:92c51fa76d7f483000531865d7dd4cfd1304d6a75fe0100d5b3322de21cb45d3",
+    "location": "证明文件 1 · 源页 1 · 已定位到图中区域",
+    "rule": "R048 · 3.0",
+    "label": "reject",
+    "audit_unit_id": "u5c3f07605bcf130f5e7c7b910dba8682",
+    "exported_bbox": [
+      0.09,
+      0.337,
+      0.336,
+      0.387
+    ],
+    "pixel_xyxy": [
+      129,
+      363,
+      484,
+      418
+    ],
+    "crop": "evidence-u5c3f0760-3-crop.png",
+    "screenshot": "evidence-u5c3f0760-3.png",
+    "exact_source_pixels": true,
+    "rule_text": "任务提供撤回日期的证明文件，在审核基准日期早于撤回日时可继续按有效期判断；在撤回日当天及之后判为 reject。撤回日合法但早于签发日则判为 ambiguous。"
+  }
+]

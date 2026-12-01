@@ -1,0 +1,5 @@
+/usr/bin/python3 -B [package]/tools/browser_check.py --artifacts [verification directory]/build --run [verification directory]/demo --out [verification directory]/browser
+10 Firefox clicks matched the actual exported evidence pixels
+
+
+exit 0

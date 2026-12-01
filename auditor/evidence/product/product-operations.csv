@@ -1,0 +1,17 @@
+id,entry,action,expected,actual,evidence,result,method
+P-TASK-01,registry import / status,导入规则包,60 进阶 ID 与 B001 两版本,分列 60 进阶和 2 基础版本,import-status.json,通过,CLI 实操
+P-TASK-02,registry import / status,重复导入,版本集合及数量一致,62 个版本，无重复,repeat-import.json,通过,CLI 实操
+P-TASK-03,registry import,导入两条有效与一条坏行,有效行可用，坏行有行号,2 条有效，第 2 行报错,mixed-import.json,通过,CLI 实操
+P-TASK-04,registry build --rule,单条建设 R050,任务可查且产物可加载,加载 R050 产物并核对任务 ID 与引擎摘要,single-status.json,通过,CLI 实操
+P-TASK-05,registry status,批量建设后逐项查产物,建设状态覆盖全部规则并可核对摘要,62 项均 built，逐项与磁盘 SHA-256 相符,batch-status.json,通过,CLI 实操
+P-TASK-06,registry errors,在隔离副本损坏单条产物后筛选,只列失败 job 与有错导入,只返回 1 个 build_failed 和第 2 行导入错误,errors.json,通过,CLI 实操
+P-TASK-07,证据页 → 运行审核 → 点击证据,点击 R005 两页、R060、R035、双面重量,对应源页与框内内容一致,10 次点击均与导出框和源页一致，其中 1 次为整页引用,../browser/checks.json,通过,Firefox 浏览器实操
+P-TASK-08,证据页 → 规则原文,展开 R005、R060、R035 和 R041 的原文,显示任务指定版本和实际加载文本,6 个规则版本与构建产物逐字相同,../browser/checks.json,通过,Firefox 浏览器实操
+P-TASK-09,compare_runs.py,比较临时缺陷基线和反馈候选,同规则和单位，定位修复,R042 第 30 天由错转对,comparison.json,通过,CLI 实操
+P-TASK-10,registry build / retry,重跑全批并显式重试一个失败任务,0 个重复任务，旧错误可回查,全批复用 62 项；同 ID 修复 1 次、再次复用，保留错误与坏产物,retry-verification.json,通过,CLI 实操
+P-TASK-11,registry build,第二个新任务登记后发 SIGTERM，再恢复,沿同 ID 续建，保留完成项,终止前 2 项完成、1 项 running；恢复沿原 ID 执行第 2 次，已完成 2 项哈希一致,resume-verification.json,通过,CLI 实操
+P-TASK-12,registry export + infer / evaluate 输出,导出建设台账、预测、迹线、评分,可按 ID 查产物和输出,60 条台账逐项匹配任务，三类导出均核对 SHA-256,export/ledger.csv,通过,CLI 实操
+P-TASK-13,releases activate,加载通过门槛的反馈候选，并尝试激活负对照,只允许通过门槛的候选,激活后独立进程加载候选引擎；多 1 个保护错误的候选被拒,../feedback/rehearsal.json,通过,CLI 实操
+P-TASK-14,releases rollback,回滚后新进程加载,实际引擎哈希与临时基线相同,基线构建、引擎和运行时哈希逐项匹配,../feedback/rehearsal.json,通过,CLI 实操
+P-TASK-15,evaluation_plugins.py --config,禁用证据插件，保持结论插件,禁用插件 0 次,evidence 0 次，conclusion 1 次并返回正确率,plugins-report.json,通过,CLI 实操
+P-TASK-16,app.py serve --recorded + 管理 CLI,两次起停产品，重新检查规则、任务、发布指针、插件,持久对象 ID 和配置相同,不同 PID 返回同任务 ID、轨迹及引擎；规则、建设 ID、版本和插件哈希一致,restart-verification.json,通过,本机产品重启 / CLI 实操

@@ -1,0 +1,18 @@
+{"audit_unit_id": "u14129f61966bfaacbad5c11c46f15163", "rule_id": "R041", "rule_version": "3.0", "label": "pass", "applicability": "applicable", "evidence": [{"material_id": "md3d4e23c8e67dd4ad1441c751bd28b83", "page_index": 1, "visible_facts": [{"readable": true, "text": "正面标称重量 742.5 g", "bbox": [0.11, 0.22, 0.47, 0.28]}]}, {"material_id": "m1b6c1f3622616109dcc0f7987ff90e25", "page_index": 1, "visible_facts": [{"readable": true, "text": "背面标称重量 750 g", "bbox": [0.11, 0.22, 0.47, 0.28]}]}]}
+{"audit_unit_id": "u17f44a82b05c59f1e26fa8ae1db5b87f", "rule_id": "R005", "rule_version": "3.0", "label": "pass", "applicability": "applicable"}
+{"audit_unit_id": "u4681920aca631b890823a1ccc9cf268d", "rule_id": "R035", "rule_version": "3.0", "label": "pass", "applicability": "applicable"}
+{"audit_unit_id": "udb77849a47a9fb5b8717a3c06cd7c62e", "rule_id": "R060", "rule_version": "3.0", "label": "pass", "applicability": "applicable"}
+{"audit_unit_id": "ud44e8c596056467ca54e3aafeaa127e5", "rule_id": "R040", "rule_version": "3.0", "label": "pass", "applicability": "applicable"}
+{"audit_unit_id": "uee70b6bb87f647429bd4256fe355a885", "rule_id": "R040", "rule_version": "3.0", "label": "ambiguous", "applicability": "applicable"}
+{"audit_unit_id": "u12dda2fb08df4f368719960dcae29034", "rule_id": "R043", "rule_version": "3.0", "label": "reject", "applicability": "applicable"}
+{"audit_unit_id": "u5c3f07605bcf130f5e7c7b910dba8682", "rule_id": "R048", "rule_version": "3.0", "label": "reject", "applicability": "applicable", "evidence": [{"material_id": "m1803ea72e1ef4c4b2efecea7f96ce671", "page_index": 1, "visible_facts": [{"readable": true, "text": "签发日：2029-01-01", "bbox": [0.095, 0.2, 0.29, 0.236]}, {"readable": true, "text": "有效起始日：2029-01-01", "bbox": [0.095, 0.272, 0.328, 0.308]}, {"readable": true, "text": "有效截止日：2029-12-31", "bbox": [0.095, 0.342, 0.328, 0.378]}]}]}
+{"audit_unit_id": "fixture-042-day-30", "rule_id": "R042", "rule_version": "3.0", "label": "pass", "applicability": "applicable"}
+{"audit_unit_id": "uac91f4ce0dc62737d577c5fd11a7404d", "rule_id": "R050", "rule_version": "3.0", "label": "pass", "applicability": "applicable"}
+{"audit_unit_id": "u6e21a72241891c3527cfd935c5333af2", "rule_id": "R050", "rule_version": "3.0", "label": "reject", "applicability": "applicable"}
+{"audit_unit_id": "u68bac81b7ba652fe53b6874064c2fb3a", "rule_id": "R050", "rule_version": "3.0", "label": "reject", "applicability": "applicable"}
+{"audit_unit_id": "u46f4eef4925130c6033afa097059bf3a", "rule_id": "R050", "rule_version": "3.0", "label": "ambiguous", "applicability": "applicable"}
+{"audit_unit_id": "uf5ae3e503008d3547346b90c12b2fe15", "rule_id": "R050", "rule_version": "3.0", "label": "reject", "applicability": "applicable"}
+{"audit_unit_id": "u463143f504a9b3bb8fb5fb712fd216b5", "rule_id": "B001", "rule_version": "3.0", "label": "pass", "applicability": "applicable"}
+{"audit_unit_id": "uacad3509c7458635ad08e059c417da11", "rule_id": "B001", "rule_version": "3.1", "label": "reject", "applicability": "applicable"}
+{"audit_unit_id": "uf2a3e6a350a73203392741fcddc25a7d", "rule_id": "B001", "rule_version": "3.0", "label": "ambiguous", "applicability": "applicable"}
+{"audit_unit_id": "ud5b9c34d79020154ed1df6b10b81b388", "rule_id": "B001", "rule_version": "3.1", "label": "reject", "applicability": "applicable"}

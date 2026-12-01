@@ -1,0 +1,44 @@
+[
+  {
+    "annotation_id": "public-annotation-1",
+    "value": "型号:EDU-753",
+    "status": "value",
+    "label": "pass",
+    "material_id": "m3b1c834ad3bf498cc7d110de18fccfc5",
+    "page_index": 1,
+    "value_ok": true,
+    "status_ok": true,
+    "label_ok": true,
+    "source_ok": true,
+    "iou": 0.564576806722689,
+    "threshold": 0.5
+  },
+  {
+    "annotation_id": "public-annotation-2",
+    "value": null,
+    "status": "unreadable",
+    "label": "ambiguous",
+    "material_id": "m81dd90e4bd2f9f50276c7ce1a647f6f1",
+    "page_index": 1,
+    "value_ok": true,
+    "status_ok": true,
+    "label_ok": true,
+    "source_ok": true,
+    "iou": 0.6864726104602563,
+    "threshold": 0.5
+  },
+  {
+    "annotation_id": "public-annotation-3",
+    "value": "材料编号:QLAB-75382",
+    "status": "invalid_value",
+    "label": "reject",
+    "material_id": "m5567a84dcf9281ad66fa65375349d2be",
+    "page_index": 1,
+    "value_ok": true,
+    "status_ok": true,
+    "label_ok": true,
+    "source_ok": true,
+    "iou": 0.6106344269662928,
+    "threshold": 0.5
+  }
+]

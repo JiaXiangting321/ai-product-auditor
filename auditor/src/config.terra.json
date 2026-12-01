@@ -1,0 +1,12 @@
+{
+  "model": "gpt-6.1-terra",
+  "timeout_seconds": 90,
+  "max_tokens": 10000,
+  "token_limit_field": "max_completion_tokens",
+  "image_detail": "high",
+  "response_format_json": false,
+  "request_options": {
+    "reasoning_effort": "none"
+  },
+  "cache": true
+}

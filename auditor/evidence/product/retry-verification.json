@@ -1,0 +1,55 @@
+{
+  "repeated_batch": {
+    "built": 0,
+    "reused": 62,
+    "failed": 0
+  },
+  "repaired": {
+    "id": "de8e820a4742a5b2743822199b32b732954225305a3a1a0c359599b92f743155",
+    "rule": "R060@3.0",
+    "status": "built",
+    "attempts": 3,
+    "dependencies": {
+      "advanced.py": "9d54ccdcd8864926872dbc471067e590fdbe3bf33fb6cabb0d36da6f3fd59574",
+      "advanced_facts.py": "99c99ab3aadd3661a47b881b29f8be6a6308208795284262a45f417b11117c4d",
+      "annotation_facts.py": "00f7b65fda87ff4c31d126c563699ca5ad011d2c30eb9f404b1c5cb07f587abf",
+      "app.py": "fdc97ed43542dc2874247f2f079d0fac0515179cc9ce6b75f5bb17451f67ceb9",
+      "decisions.py": "ddd6405e1846125fba324e1fb918ee511ad57114cd52571b2d1e0399046b73c9",
+      "field_validation.py": "16c41d517f906703d465df83048df28b1232294fd6453045c81c5cfe915fd31b",
+      "protocol/artifact_hash.py": "cd2d7b1a3671582a2cc48b2e1e6eeaa2b3977349ecaf36c92433775b52330b18",
+      "protocol/contracts.py": "125a3e2df13ff35984e2ef1bb48e8210b32069692366bf691e65f17c5866d391",
+      "response_diagnostics.py": "9ace3f8b6ac59adb0c71625ec3fcf9c9c05bc2a6a28eeff27c08e3834d39c1c5",
+      "review_identifier_boxes.py": "b54245fa175bf8a6e40ff91941cb202bc38bb52b266fb4ba9a9a91a10b46e434",
+      "server.py": "5e2dbafeb3e2bcad312003e86f3d177518c11852feec0a164c8648c420ecca9c",
+      "transport.py": "e8954c968786b6e046a446aaf2ccc563783bbe349d45e3a41a0b1e416b3112ba",
+      "vision.py": "9b80ae59e77401dae771c1454309352f71e2210a9c3d0ec4094540da9b63529e",
+      "web/app.js": "8781260667dd22992c89a495e23aae7ce8a843172f711e04ddc84f51d54992fc",
+      "web/index.html": "5313ce3d59d872e09a1c2075ff8e352178c06c7fb78772e7c0dbc9555de19e40",
+      "web/style.css": "21c45f980a7c6a9be27268148ba857d9af9b9f343bd63f370f1bc90464e59d1d",
+      "data/规则总则.md": "2068ae055d2dd745e05de8bf41975babe59612c2dbd7e95d4bf9d4dbd94a86f1",
+      "data/规则口径补充说明.md": "9827b79b0bfd600b2b9f086ab541cdc58bc89de6226b3befe3bb1d156d3bf7df"
+    },
+    "source_rule_sha256": "7b1f28bdaa619b910146b5492570256295af794f3d2ccd63a262c712a2c01f93",
+    "failed_attempts": [
+      {
+        "attempts": 2,
+        "reason": "Artifact manifest does not match its frozen engine",
+        "code": "build_failed"
+      }
+    ],
+    "recoverable_previous_artifact": "failed-artifacts/de8e820a4742a5b2743822199b32b732954225305a3a1a0c359599b92f743155-attempt-2",
+    "sha256": "875063f73015634508aeac1f9318b82672addc72f296738533b72eaca83155ed",
+    "artifact_version": "sha256:4e09c930954e4bf4122d9077433acbaf6b0dbf782719f9568d236489089c4159",
+    "seconds": 0.006301
+  },
+  "retry": {
+    "built": 1,
+    "reused": 0,
+    "failed": 0
+  },
+  "repeat": {
+    "built": 0,
+    "reused": 1,
+    "failed": 0
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "schema_version": "1.3.1",
+  "feedback_id": "rc2-equal-gate",
+  "base_artifact_sha256": "d39befd0218f732c55b02debac207e45e889e82df2abe00996fe2a06ab7c315d",
+  "items": [
+    {
+      "packet_id": "plain-threshold",
+      "audit_unit_id": "udb77849a47a9fb5b8717a3c06cd7c62e",
+      "teacher_proposal": "建议给较小练习盒添加 80 mm 阈值。",
+      "teacher_source": "作者自建反馈对照"
+    },
+    {
+      "packet_id": "plain-open",
+      "audit_unit_id": "fixture-042-day-30",
+      "teacher_proposal": "建议直接通过。",
+      "teacher_source": "作者自建缺见证对照"
+    }
+  ]
+}

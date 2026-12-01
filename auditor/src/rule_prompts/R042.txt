@@ -1,0 +1,1 @@
+field 为 window_claim 或 production_date。window_claim 抄录条件所用声明的原文，production_date 抄录原生产日；两个字段的 unit 均为 null。仅在声明检查范围完整且确认没有该类声明时，才将 window_claim 标 missing。

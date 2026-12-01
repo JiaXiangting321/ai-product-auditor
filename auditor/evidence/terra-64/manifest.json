@@ -1,0 +1,20 @@
+{
+  "local_send_ceiling_usd": 0.9,
+  "model": "gpt-6.1-terra",
+  "base_url": "https://api.openai.com/v1",
+  "candidate": "rc2-rule-hardening-006",
+  "source_tree_sha256": "bcb8fa224585b60fe2e1bbad6b2c31e8128c3c872be9f2104ae22117eeb207a1",
+  "proxy": "system proxy allowed",
+  "parent_rc2_zip_sha256": "9138a4cef24afbf22f14518511c9f3003372850ee38b284be96075add1fa39d0",
+  "build_sha256": "16fe76cd8ec3a72bff0f0f07e70557bed302fce066fa5820c8742b42c71d0804",
+  "input_sha256": "96ef0116ad40d1e8303c6da4249cbdeebef571ad3ecc1ba49b82daafcac081e5",
+  "artifact_version": "sha256:23613241eec293267ef1f053c81f0fcc9d4cad9b863881a90a63917e7a60a6df",
+  "units": 64,
+  "retry": false,
+  "initial_cache": "empty",
+  "planned_requests": 80,
+  "planned_pages": 89,
+  "planning_upper_usd": 4.806459,
+  "per_request_output_limit": 10000,
+  "started": "2026-11-26T07:33:04.837509+00:00"
+}
